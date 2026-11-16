@@ -1,24 +1,24 @@
 zotero_key,doi,item_type,title,authors,year,venue,folders
+W9D3UXHM,10.5281/ZENODO.10286752,preprint,Aligning Data Management Plans with Community Standards using FAIR Implementation Profiles,"Wang, K. Singh",2023,Zenodo,Scientific outputs
 TERV4B3A,10.48550/ARXIV.2502.20945,preprint,Metadata-driven Table Union Search: Leveraging Semantics for Restricted Access Data Integration,"Martorana, Kuhn, van Ossenbruggen",2025,arXiv,Scientific outputs
 YIBXZE4U,,webpage,Subjective Well-Being After Disability Onset: The Buffering Role of Individual and Partner Personality - ProQuest,,,,Scientific outputs
-W9D3UXHM,10.5281/ZENODO.10286752,dataset,Aligning Data Management Plans with Community Standards using FAIR Implementation Profiles,"Wang, K. Singh",2023,Zenodo,Scientific outputs
 T2CGJ7LW,10.1038/s41598-023-47556-0,journalArticle,Disease avoidance threatens social cohesion in a large-scale social networking experiment,Nunner et al.,2023,Scientific Reports,Scientific outputs
 54G4FPZC,10.3233/SW-2012-0081,journalArticle,TheSoz: A SKOS representation of the thesaurus for the social sciences,Zapilko et al.,2013,Semantic Web,Scientific outputs
 ASLNAS43,10.1016/j.alcr.2022.100490,journalArticle,The wage penalty for informal caregivers from a life course perspective,"Raiber, Visser, Verbakel",2022,Advances in Life Course Research,Scientific outputs
-BHM34R99,10.5281/zenodo.20758265,journalArticle,ilaluna/LIVING-SICSS: Final release,"Lunardelli, RDaveML, tomiris-gilazh",2026,Zenodo,SICSS
+BHM34R99,10.5281/zenodo.20758265,computerProgram,ilaluna/LIVING-SICSS: Final release,,2026,,SICSS
+KKI8LXNU,10.5281/zenodo.18152866,report,Utility of Croissant metadata in the ODISSEI Portal: An assessment of the current implementation: SSHOC-NL T4.2 Deliverable 2025-D10,"Braukmann, Huis in 't Veld",2026,,SSHOC-NL
+F77ADVHY,10.5281/zenodo.17136092,report,Coordinating the European Research Area: the role of ERICs and national stakeholders - strengthening the Social Sciences and Humanities: Coordinating the European Research Area: the role of ERICs and national stakeholders – strengthening the Social Sciences and Humanities,Dijkstra et al.,2025,Zenodo,SSHOC-NL
+Q63WAQUV,10.5281/ZENODO.15261773,report,Comparing FAIR Assessment Tools and their Alignment with FAIR Implementation Profiles using Digital Humanities Datasets,Windhouwer et al.,2025,,SSHOC-NL
+LLP9XCTQ,10.5281/ZENODO.16411471,book,"Book of Abstracts, DARIAH AE 2025 | The Past","Digital Research Infrastructure for the Arts and Humanities, Ferguson, Tavares",2025,Zenodo,SSHOC-NL
 A7KHHNUN,10.26481/dis.20261030ck,thesis,Analytical mass spectrometry-based approaches for biofilm-associated infections and orthopaedic applications,Christel,2026,maastricht university,SSHOC-NL
 PXZ9XXLC,10.26481/dis.20261026ks,thesis,Interfacing with 3D heritage: sustainable three-dimensional scholarship and research interfaces,Kelly Gillikin,2026,maastricht university,SSHOC-NL
 XLT2YH3D,10.1515/bfp-2026-0030,journalArticle,Lost in Research Infrastructures – Reflections on European Research Infrastructures in the Humanities,"Rißler-Pipka, Kurzawe",2026,Bibliothek Forschung und Praxis,SSHOC-NL
 72BPVB43,10.48550/arXiv.2608.10946,preprint,MARS: A framework for modelling register-based social networks,"Hamilton, Epure, Takes",2026,arXiv,SSHOC-NL
 DE6BBR3D,10.5334/johd.571,journalArticle,"Dataset Context(ualisation) in Documentation: Best Practices, Recommendations and Open Questions",Alkemade et al.,2026,Journal of Open Humanities Data,SSHOC-NL
 AB4KVAJ9,10.48550/arXiv.2605.28481,preprint,"Co-creation of AI technology, empowering curators of cultural heritage information and guarding research commons",Scharnhorst et al.,2026,arXiv,SSHOC-NL
-LLP9XCTQ,10.5281/ZENODO.16411471,preprint,"Book of Abstracts, DARIAH AE 2025 | The Past","Digital Research Infrastructure for the Arts and Humanities, Ferguson, Tavares",2025,Zenodo,SSHOC-NL
-KKI8LXNU,10.5281/zenodo.18152866,book,Utility of Croissant metadata in the ODISSEI Portal: An assessment of the current implementation: SSHOC-NL T4.2 Deliverable 2025-D10,"Braukmann, Huis in 't Veld",2026,,SSHOC-NL
 3X3262PG,,journalArticle,SSHOC-NL KG: Towards a Knowledge Graph for Social Sciences and Humanities,"Valdestilhas, Siebes, van Ossenbruggen",,,SSHOC-NL
-F77ADVHY,10.5281/zenodo.17136092,book,Coordinating the European Research Area: the role of ERICs and national stakeholders - strengthening the Social Sciences and Humanities: Coordinating the European Research Area: the role of ERICs and national stakeholders – strengthening the Social Sciences and Humanities,Dijkstra et al.,2025,Zenodo,SSHOC-NL
 77RUWQKL,,blogPost,Blogs Archives -,,2025,,SSHOC-NL
 Q5WEQCIT,10.48550/ARXIV.2505.11633,preprint,Chatting with Papers: A Hybrid Approach Using LLMs and Knowledge Graphs,Tykhonov et al.,2025,arXiv,SSHOC-NL
-Q63WAQUV,10.5281/ZENODO.15261773,dataset,Comparing FAIR Assessment Tools and their Alignment with FAIR Implementation Profiles using Digital Humanities Datasets,Windhouwer et al.,2025,Zenodo,SSHOC-NL
 IGMA6HMP,10.5281/zenodo.15528339,report,SSHOC-NL Socio-Economic History Community FAIR Implementation Report,"Wang, Maineri",2025,Zenodo,SSHOC-NL
 NHP8R939,10.48550/arXiv.2505.11633,preprint,Chatting with Papers: A Hybrid Approach Using LLMs and Knowledge Graphs,Tykhonov et al.,2025,arXiv,SSHOC-NL
 MRMR3A9U,10.48550/arXiv.2504.05976,preprint,A Knowledge Base for Arts and Inclusion -- The Dataverse data archival platform as a knowledge base management system enabling multimodal accessibility,Johansson et al.,2025,arXiv,SSHOC-NL
@@ -58,6 +58,12 @@ D5CAKRFF,,book,"Metadata and Semantic Research: 17th Research Conference, MTSR 2
 JNP7FA5E,,blogPost,"Controlled vocabularies for the social sciences: what they are, and why we need them",Maineri,2022,,FAIR Support
 PE8XY8CA,,blogPost,I love PIDs - and so should you,Braukmann,2022,,FAIR Support
 VX4DUQLI,10.5281/zenodo.6524821,report,Assessing FAIR Data Support Needs Amongst Data Supporters in the ODISSEI Community,"Maineri, Morselli, Braukmann",2022,Zenodo,FAIR Support
+8I83QVNK,10.31235/osf.io/7jtb2,preprint,Using a network of the whole population of the Netherlands to measure exposure to differing educational backgrounds,Laan et al.,2021,,Other
+UJCUCNS4,10.5281/zenodo.14169625,presentation,Unlocking Potential with the Dataverse Data Platform,,2024,,Other
+WZDLZ7D3,10.5281/zenodo.14507120,presentation,The Next Generation of Data Management with Artificial Intelligence,,2024,,Other
+8PNB8IVH,10.21203/rs.3.rs-1967510/v1,preprint,Realtime user ratings as a strategy for combatting misinformation: An experimental study,"Stein, Frey, de Rijt",2022,,Other
+8YMDWRBB,10.5281/zenodo.10694246,blogPost,"Ontologies for the social sciences: what they are, and why we need them","Cammarata, Maineri",2024,,Other
+D7FVCLDC,10.5281/ZENODO.16411471,book,"Book of Abstracts, DARIAH AE 2025 | The Past","Digital Research Infrastructure for the Arts and Humanities, Ferguson, Tavares",2025,Zenodo,Other
 CNAPKY3Z,10.48550/arXiv.2609.01194,preprint,Births are difficult to predict even with rich survey and full-population register data,Sivak et al.,2026,arXiv,Other
 FV6B6QPY,,webpage,Subjective Well-Being After Disability Onset: The Buffering Role of Individual and Partner Personality - ProQuest,,,,Other
 KX82ECLF,10.23889/ijpds.v11i5.3745,journalArticle,Towards FAIR infrastructures of administrative microdata: the Netherlands Integrated Data Infrastructure of Inequality in Organizations (NIDIO),"Lippenyi, Janietz",2026,International Journal of Population Data Science,Other
@@ -67,7 +73,6 @@ LYHKAJXQ,,journalArticle,"A Comment on ""Discontinuities in the age-victimisatio
 G9UHQYDD,,webpage,Analyzing Sequential Patterns: From Textual Narratives to Human Life-Course Modeling - ProQuest,,,,Other
 FE83ZUWF,10.1177/19485506251414824,journalArticle,Socioeconomic and Immigration Disparities in Ostracism: A Study of Statistical Outliers,Ren et al.,2026,Social Psychological and Personality Science,Other
 L7GF26N4,,journalArticle,OECD’s Methods of Legitimation and Self-Authorisation in Water Governance,Mukhtarov et al.,2026,,Other
-D7FVCLDC,10.5281/ZENODO.16411471,preprint,"Book of Abstracts, DARIAH AE 2025 | The Past","Digital Research Infrastructure for the Arts and Humanities, Ferguson, Tavares",2025,Zenodo,Other
 TN8XVCU2,10.1080/13501763.2025.2596122,journalArticle,A sentence-based approach to measuring EU regulatory activity,Brandsma et al.,2025,Journal of European Public Policy,Other
 KPDYIYIH,10.48550/arXiv.2509.22136,preprint,"Persistent Gaps, Partial Gains: A Population-Level Study of COVID-19 Learning Inequalities in the Netherlands","Alrouh, Emery, Schreijer",2025,arXiv,Other
 TXIE4XSG,10.3368/jhr.0424-13521R2,journalArticle,Exposure to Natives and Cultural Assimilation,Achard,2025,Journal of Human Resources,Other
@@ -85,8 +90,6 @@ LSJZZ2RH,,journalArticle,Time to Give: Poor Health as a Trigger for Inter-Vivos 
 I2GPZBAJ,10.48550/arXiv.2502.02321,preprint,Fostering Data Communities -- perspective from a Data Archive Service Provider,"Morselli, Touber, Scharnhorst",2025,arXiv,Other
 N9TA6FAD,,thesis,FINDABILITY OF CULTURAL HERITAGE DATASETS,Makhija,2024,foaf:name,Other
 6U8IGX7E,10.48550/arXiv.2501.05590,preprint,Negative Ties Highlight Hidden Extremes in Social Media Polarization,Candellone et al.,2025,arXiv,Other
-WZDLZ7D3,10.5281/zenodo.14507120,journalArticle,The Next Generation of Data Management with Artificial Intelligence,"Tykhonov, Rijsselberg, Endarto",2024,,Other
-UJCUCNS4,10.5281/zenodo.14169625,journalArticle,Unlocking Potential with the Dataverse Data Platform,Tykhonov,2024,,Other
 4GP4SGNJ,10.1177/05390184241297742,journalArticle,The potential of benchmark challenges in the social sciences,Pankowska et al.,2024,Social Science Information,Other
 ZCMP6483,10.1038/s41598-024-82646-7,journalArticle,Assessing COVID-19 transmission through school and family networks using population-level registry data from the Netherlands,Garcia-Bernardo et al.,2024,Scientific Reports,Other
 H7GJ3IPD,,webpage,"Families, households, networks: Rethinking the relational structure of families through large-scale network data","Nicolás Soler, Tom Emery, Agnieszka Kanas",,,Other
@@ -94,11 +97,9 @@ XPT8FHQ6,10.48550/arXiv.2411.12451,preprint,Empirical Privacy Evaluations of Gen
 Q96Q2T3S,,webpage,Assessing Mobile Instant Messenger Networks with Donated Data,Corten et al.,,,Other
 Z3FXMNHG,,webpage,"Essential Workers and Wage Inequality: Wage Diﬀerentials before and during the Covid-19 Pandemic, 2006 to 2022",Janietz,,,Other
 GC8YQGII,10.26481/dis.20241003lv,thesis,"Healthy schools, flourishing students: exploring the role of schools in shaping students’ lifestyle, health, and educational performance",Vonk,2024,maastricht university,Other
-8YMDWRBB,10.5281/zenodo.10694246,journalArticle,"Ontologies for the social sciences: what they are, and why we need them","Cammarata, Maineri",2024,Zenodo,Other
 RLF6N66C,,journalArticle,Fulfilling data access obligations: How could (and should) platforms facilitate data donation studies?,Hase et al.,2024,Internet Policy Review,Other
 QJJWKF5G,10.3390/ijerph21081073,journalArticle,"School Health Promotion, the Body Mass Index z-Score, and Psychosocial Health in Primary Schools of the Netherlands",Vonk et al.,2024,International Journal of Environmental Research and Public Health,Other
 7JWEA9T8,10.1186/s12889-024-18546-2,journalArticle,School health promotion and fruit and vegetable consumption in secondary schools: a repeated cross-sectional multilevel study,Vonk et al.,2024,BMC Public Health,Other
-LEGWXP6D,10.1007/s00148-024-01029-4,journalArticle,"Less for more? Cuts to child benefits, family adjustments, and long-run child outcomes in larger families",Mari,2024,Journal of Population Economics,Other; MAD/MAG
 TNHVD7HP,10.1057/s41269-024-00346-6,journalArticle,"Introduction: extremes and divides in electoral politics, the Dutch 2021 elections in particular",Sipma et al.,2024,Acta Politica,Other
 9AAAYA5J,,preprint,"To democratize research with sensitive data, we should make synthetic data more accessible",van Kesteren,2024,arXiv,Other
 JRWEVQNJ,,preprint,The Impact of School and Family Networks on COVID-19 Infections Among Dutch Students: A Study Using Population-Level Registry Data,Garcia-Bernardo et al.,2024,arXiv,Other
@@ -116,23 +117,20 @@ VPE73MIB,10.1093/esr/jcac054,journalArticle,Are classrooms equalizers or amplifi
 7UB8QVFR,10.1038/s41467-022-32003-x,journalArticle,Estimating effects of parents’ cognitive and non-cognitive skills on offspring education using polygenic scores,Demange et al.,2022,Nature Communications,Other
 WK2U7AP7,10.1001/jamapsychiatry.2018.1581,journalArticle,Association Between Population Density and Genetic Risk for Schizophrenia,Colodro-Conde et al.,2018,JAMA Psychiatry,Other
 XQE4BZSZ,10.1093/esr/jcac026,journalArticle,A Whole Population Network and Its Application for the Social Sciences,van der Laan et al.,2022,European Sociological Review,Other
-8PNB8IVH,10.21203/rs.3.rs-1967510/v1,manuscript,Realtime user ratings as a strategy for combatting misinformation: An experimental study,"Stein, Frey, de Rijt",2022,,Other
 YF86EHEW,,preprint,Improving Correlation Capture in Generating Imbalanced Data using Differentially Private Conditional GANs,"Sun, van Soest, Dumontier",2022,arXiv,Other
 9MKB96G5,,preprint,Correcting inferences for volunteer-collected data with geospatial sampling bias,"Lugtig, van Kesteren, Timmers",2022,arXiv,Other
-8I83QVNK,10.31235/osf.io/7jtb2,manuscript,Using a network of the whole population of the Netherlands to measure exposure to differing educational backgrounds,Laan et al.,2021,,Other
 VVDE3HSY,,preprint,"A Comment on ""Discontinuities in the age-victimisation profile and the determinants of victimisation""","Bernasco, Moneva, Steenbeek",,,CBS replication games
 K4DYB6PP,,preprint,"A comment on: ""Increasing the Retirement Age: Policy Effects and Underlying Mechanisms""","Prudon, Veerhoek, Wang",,,CBS replication games
 MDXGZADX,,preprint,"A comment on ""Do Doctors Improve the Health Care of Their Parents? Evidence from Admission Lotteries"" by Artmann et al. (2022)","Bäckmann, Bles, Vitt",,,CBS replication games
 KCF53XQF,,preprint,"A comment on ""What Happens to Workers at Firms that Automate?""","Wang, Atav, Bekkers",,,CBS replication games
+X8SZ55AT,10.5281/zenodo.14622246,presentation,ODISSEI and Semantic search with multilingually in data repositories,,2024,,Portal
+3N2FWSD9,10.5281/zenodo.11044890,report,Memo The ODISSEI Portal  The DANS Data Station Social Sciences and Humanities,Braukmann,2024,Zenodo,Portal
 UMNW3R6F,10.48550/ARXIV.2502.20945,preprint,Metadata-driven Table Union Search: Leveraging Semantics for Restricted Access Data Integration,"Martorana, Kuhn, van Ossenbruggen",2025,arXiv,Portal
 GK3LESXT,10.1016/j.ecoinf.2026.103983,journalArticle,A FAIR-compliant metadata template for ecosystem digital twins,Rashidi et al.,2026,Ecological Informatics,Portal
 7AGW3E6U,10.48550/arXiv.2602.00234,preprint,Fragmentation of a longitudinal population-scale social network: Decreasing structural social cohesion in the Netherlands,Bokányi et al.,2026,arXiv,Portal
-BDMVCGSL,,manuscript,"Intelligent lockdown, intelligent effects? The impact of the Dutch COVID-19 ‘intelligent lockdown’ on gendered work and family dynamics among parents","Yerkes, Mara et al.",,,Portal; LISS grants
-X8SZ55AT,10.5281/zenodo.14622246,journalArticle,ODISSEI and Semantic search with multilingually in data repositories,Tykhonov,2024,Zenodo,Portal
 LKT3KFHQ,,preprint,Column Vocabulary Association (CVA): semantic interpretation of dataless tables,Martorana et al.,2024,arXiv,Portal
 JS2S2FR8,10.3233/SSW240006,bookSection,Zero-Shot Topic Classification of Column Headers: Leveraging LLMs for Metadata Enrichment,Martorana et al.,2024,Studies on the Semantic Web,Portal
 MN5NAZA3,,journalArticle,Zero-Shot Topic Classiﬁcation of Column Headers: Leveraging LLMs for Metadata Enrichment,Martorana et al.,,,Portal
-3N2FWSD9,10.5281/zenodo.11044890,journalArticle,Memo The ODISSEI Portal  The DANS Data Station Social Sciences and Humanities,Braukmann,2024,Memo The ODISSEI Portal  The DANS Data Station Social Sciences and Humanities,Portal
 DU5UPPI5,10.1016/j.ssresearch.2024.103005,journalArticle,Occupations and careers within organizations: Do organizations facilitate unequal wage growth?,Janietz,2024,Social Science Research,Portal
 LSWP2PRD,,preprint,Text classification of column headers with a controlled vocabulary: leveraging LLMs for metadata enrichment,Martorana et al.,2024,arXiv,Portal
 NIUW8ALA,10.1145/3587259.3627559,conferencePaper,Advancing data sharing and reusability for restricted access data on the Web: introducing the DataSet-Variable Ontology,Martorana et al.,2023,Proceedings of the 12th Knowledge Capture Conference 2023,Portal
@@ -140,18 +138,24 @@ NIUW8ALA,10.1145/3587259.3627559,conferencePaper,Advancing data sharing and reus
 23WF2JLG,10.7717/peerj-cs.1038,journalArticle,Aligning restricted access data with FAIR: a systematic review,Martorana et al.,2022,PeerJ Computer Science,Portal
 2IBCZB9S,10.5281/zenodo.4302096,conferencePaper,The ODISSEI Portal: Linking Survey and Administrative Data,Emery et al.,2020,,Portal
 NHIFLIDT,,conferencePaper,Connecting the Dots: Transparent FAIRiﬁcation of Restricted Data,Martorana,2021,Proceedings of the Doctoral Consortium at ISWC 2021,Portal
+QYNGIHYP,,preprint,Secure Platform for Processing Sensitive Data on Shared HPC Systems,Scheerman et al.,2021,,OSSC
 IVUMT5NN,10.23889/ijpds.v9i5.2752,journalArticle,ODISSEI Secure Supercomputer - a breakthrough in complex data linkage and applications.,Karpinska,2024,International Journal of Population Data Science,OSSC
-QYNGIHYP,,manuscript,Secure Platform for Processing Sensitive Data on Shared HPC Systems,Scheerman et al.,2021,,OSSC
 L6GNRMDR,10.1080/24694452.2017.1411245,journalArticle,Multiscale Measures of Population: Within- and between-City Variation in Exposure to the Sociospatial Context,"Petrović, van Ham, Manley",2018,Annals of the American Association of Geographers,OSSC
 UI5R3HJD,10.1017/thg.2021.18,journalArticle,Safe Linkage of Cohort and Population-Based Register Data in a Genomewide Association Study on Health Care Expenditure,de Zeeuw et al.,2021,Twin Research and Human Genetics,OSSC
 3C88KWPF,,thesis,Multiscale spatial contexts and neighbourhood effects,Petrović,2020,Delft University of Technology,OSSC
+BDMVCGSL,,preprint,"Intelligent lockdown, intelligent effects? The impact of the Dutch COVID-19 ‘intelligent lockdown’ on gendered work and family dynamics among parents","Yerkes, Mara et al.",,,LISS grants
+2MZIX3WU,10.1177/09589287231164343,preprint,Psychological Barriers to Take-Up of Healthcare and Child Support Benefits in the Netherlands,Simonse et al.,2022,,LISS grants
+6YPVQJSR,10.13140/RG.2.2.16658.73929/1,preprint,Validating the Survey Attitude Scale (SAS): Are Measurements Comparable Among Different Samples of Highly Qualified from German Higher Education?,Fiedler et al.,2022,Unpublished,LISS grants
+IXE9S55T,10.31234/osf.io/8dq4x,journalArticle,Lay beliefs in physiognomy explain overreliance on facial impressions,Jaeger et al.,2019,,LISS grants
+VVE9ELEZ,10.31235/osf.io/hf32q,preprint,Inequality in homeschooling during the Corona crisis in the Netherlands. First results from the LISS Panel.,Bol,2020,SocArXiv,LISS grants
+JRNTIX3D,10.1111/jopy.70084,journalArticle,Identifying Robust Longitudinal Transactions Between Loneliness and the Big Five Personality Traits,"Schellenberg, Bleidorn, Haehner",2025,,LISS grants
+8JQDK93R,10.31234/osf.io/qwm8t_v1,preprint,Emotional and Cognitive Empathy as Predictors of the Levels and Changes in Well-being and Health,Weidmann et al.,2025,,LISS grants
 WZHD2H76,,journalArticle,Disambiguating Information Interventions: Recovering Beliefs and Ambiguity Attitudes from Virtual Twins,"Baillon, Capozza, Moghani",,,LISS grants
 7GRAKK26,,preprint,The Unequal Toll of Loneliness on Electoral Participation: Longitudinal Evidence from The Netherlands,"Marolla, Bertero, Vezzoni",2026,SocArXiv,LISS grants
 QUYKJXBW,10.1111/lcrp.70070,journalArticle,May we tighten the screws? An experiment on public acceptance of pressure during police interrogations,"de Keijser, Horselenberg, Vredeveldt",,Legal and Criminological Psychology,LISS grants
 82A8U7B4,10.1111/lcrp.70070,journalArticle,May we tighten the screws? An experiment on public acceptance of pressure during police interrogations,"de Keijser, Horselenberg, Vredeveldt",,Legal and Criminological Psychology,LISS grants
 7VZZV4DB,10.1007/s11205-026-03825-9,journalArticle,"A Gendered Aftermath? Medium-Term Implications of COVID-19 for Affective Well-Being Among Mothers and Fathers in Finland, Germany, Italy, and the Netherlands","Bertogg, Nazio, Piolatto",2026,Social Indicators Research,LISS grants
 V52KIPHF,10.1080/13501763.2025.2611890,journalArticle,Bias perceptions and trust in public service institutions,"van Elsas, Meijers, Sipma",2026,Journal of European Public Policy,LISS grants
-8JQDK93R,10.31234/osf.io/qwm8t_v1,book,Emotional and Cognitive Empathy as Predictors of the Levels and Changes in Well-being and Health,Weidmann et al.,2025,,LISS grants
 7DRZ8FCK,10.13140/RG.2.2.16658.73929/1,journalArticle,Validating the Survey Attitude Scale (SAS): Are Measurements Comparable Among Different Samples of Highly Qualified from German Higher Education?,Fiedler et al.,2022,Unpublished,LISS grants
 NLJUFMFK,10.6102/ZIS325_EXZ,journalArticle,The Survey Attitude Scale,De Leeuw et al.,2022,ZIS - The Collection of Items and Scales for the Social Sciences,LISS grants
 TPDUWAIX,10.1007/978-3-030-47256-6_2,bookSection,Towards Survey Response Rate Theories That No Longer Pass Each Other Like Strangers in the Night,Dillman,2020,Understanding Survey Methodology,LISS grants
@@ -160,7 +164,6 @@ SUF98FNT,10.1093/ijpor/edn006,journalArticle,Measuring Public Opinions About Sur
 ZXATZ9ZA,10.2478/jos-2020-0025,journalArticle,Survey Nonresponse Trends and Fieldwork Effort in the 21st Century: Results of an International Study across Countries and Surveys,"Luiten, Hox, De Leeuw",2020,Journal of Official Statistics,LISS grants
 6IQRPD7Y,10.1186/s42409-019-0012-x,journalArticle,"Development of an international survey attitude scale: measurement equivalence, reliability, and predictive validity",De Leeuw et al.,2019,Measurement Instruments for the Social Sciences,LISS grants
 KKNVGC2V,10.2478/jos-2020-0024,journalArticle,Preface,"De Leeuw, Luiten, Stoop",2020,Journal of Official Statistics,LISS grants
-NUEVDW6K,10.13140/RG.2.2.16658.73929/1,journalArticle,Validating the Survey Attitude Scale (SAS): Are Measurements Comparable Among Different Samples of Highly Qualified from German Higher Education?,Fiedler et al.,2022,Unpublished,LISS grants
 JIU2INA3,10.6102/ZIS325_EXZ,journalArticle,The Survey Attitude Scale,De Leeuw et al.,2022,ZIS - The Collection of Items and Scales for the Social Sciences,LISS grants
 NNGPBSB2,10.1007/978-3-030-47256-6_2,bookSection,Towards Survey Response Rate Theories That No Longer Pass Each Other Like Strangers in the Night,Dillman,2020,Understanding Survey Methodology,LISS grants
 9RERA6CK,10.1086/297838,journalArticle,Does the Payment of Incentives Create Expectation Effects?,"Singer, Hoewyk, Maher",1998,Public Opinion Quarterly,LISS grants
@@ -168,7 +171,6 @@ CJP6Z4A8,10.1093/ijpor/edn006,journalArticle,Measuring Public Opinions About Sur
 6WM6KRR6,10.1186/s42409-019-0012-x,journalArticle,"Development of an international survey attitude scale: measurement equivalence, reliability, and predictive validity",De Leeuw et al.,2019,Measurement Instruments for the Social Sciences,LISS grants
 QDKT58FT,10.2478/jos-2020-0024,journalArticle,Preface,"De Leeuw, Luiten, Stoop",2020,Journal of Official Statistics,LISS grants
 TBDSIKFC,10.2478/jos-2020-0025,journalArticle,Survey Nonresponse Trends and Fieldwork Effort in the 21st Century: Results of an International Study across Countries and Surveys,"Luiten, Hox, De Leeuw",2020,Journal of Official Statistics,LISS grants
-JRNTIX3D,10.13140/RG.2.2.14604.37768,book,Identifying Robust Longitudinal Transactions Between Loneliness and the Big Five Personality Traits,"Schellenberg, Bleidorn, Haehner",2025,,LISS grants
 IUL6RSVV,10.1017/S1475676525100194,journalArticle,Citizen perceptions of ideological bias in public service institutions: A cross-institutional analysis in five countries,"Van Elsas, Sipma, Meijers",2025,European Journal of Political Research,LISS grants
 NGR5X97Q,10.1093/pnasnexus/pgaf256,journalArticle,"Ingroup preferences, segregation, and intergroup contact in neighborhoods and civic organizations",Dederichs et al.,2025,PNAS Nexus,LISS grants
 HHXQD7RU,10.1016/j.lanepe.2025.101434,journalArticle,Effect of a national mental health campaign on population mental resilience in the Netherlands: a retrospective longitudinal cohort analysis using a dynamical systems perspective,Wal et al.,2025,The Lancet Regional Health – Europe,LISS grants
@@ -197,7 +199,6 @@ N46F6YAZ,10.1080/14616696.2023.2207108,journalArticle,Strategies of informal car
 FHV7MZSA,10.1332/239788221X16890880355113,journalArticle,Informal care trajectories over the lifecourse in the Netherlands,"Verbakel, Visser, Raiber",2023,International Journal of Care and Caring,LISS grants
 6UMNG6TG,10.1177/09589287231164343,journalArticle,Psychological barriers to take-up of healthcare and child support benefits in the Netherlands,Simonse et al.,2023,Journal of European Social Policy,LISS grants
 LE6SJJVU,10.1177/01461672221140355,journalArticle,Greed: What Is It Good for?,"Hoyer, Zeelenberg, Breugelmans",2022,Personality and Social Psychology Bulletin,LISS grants
-2MZIX3WU,,manuscript,Psychological Barriers to Take-Up of Healthcare and Child Support Benefits in the Netherlands,Simonse et al.,2022,,LISS grants
 R87U367S,10.1111/gwao.12951,journalArticle,The influence of the COVID-19 pandemic on changes in perceived work pressure for Dutch mothers and fathers,"André, van der Zwan",2022,"Gender, Work & Organization",LISS grants
 GPKZMVRG,10.1007/s12144-021-02467-z,journalArticle,Further tests of the scarcity and luxury hypotheses in dispositional greed: Evidence from two large-scale Dutch and American samples,"Hoyer, Zeelenberg, Breugelmans",2021,Current Psychology,LISS grants
 NBBJU2N9,10.31219/osf.io/yshkt,preprint,Who's Afraid of Policy Experiments?,Dur et al.,2023,OSF Preprints,LISS grants
@@ -216,11 +217,31 @@ H9XHPUVW,10.1007/s12498-021-1360-z,journalArticle,"Coronacrisis zorgt voor toege
 HV7B4RJK,10.1111/gwao.12725,journalArticle,Are the gender gaps in informal caregiving intensity and burden closing due to the COVID-19 pandemic? Evidence from the Netherlands,"Raiber, Verbakel",2021,"Gender, Work & Organization",LISS grants
 U3A8RQSB,10.1177/00323217211049299,journalArticle,Are Populists Politically Intolerant? Citizens’ Populist Attitudes and Tolerance of Various Political Antagonists,"Bos, Wichgers, van Spanje",2021,Political Studies,LISS grants
 D7GE8YYZ,10.31219/osf.io/zq483,preprint,Strategies of Informal Caregivers to Adapt Paid Work,"Raiber, Visser, Verbakel",2022,OSF Preprints,LISS grants
-VVE9ELEZ,10.31235/osf.io/hf32q,report,Inequality in homeschooling during the Corona crisis in the Netherlands. First results from the LISS Panel.,Bol,2020,SocArXiv,LISS grants
 NXCPRJ2A,,report,On the Road to a New Childcare System? Barriers to  Childcare Use in the Netherlands,"Seibel, Yerkes",2022,Universiteit Utrecht,LISS grants
 A3CXLPPN,10.3990/1.9789036552196,report,Bij- en omscholing en automatisering in Nederland: kansen en beperkingen,Jansen et al.,2021,University of Twente,LISS grants
 JMTQ5XJB,10.14765/zzf.dok-2297,journalArticle,Nostalgia and Populism. An Empirical Psychological Perspective,"Wildschut, Sedikides, Smeekes",2021,Zeithistorische Forschungen – Studies in Contemporary History,LISS grants
-IXE9S55T,10.31234/osf.io/8dq4x,manuscript,Lay beliefs in physiognomy explain overreliance on facial impressions,Jaeger et al.,2019,,LISS grants
+HZWECRIH,,preprint,Which Diseases Should We Cure? It Depends On Who You Ask,Crego et al.,2022,,MAD/MAG
+TMV5PBJ7,,preprint,Wealth and consumption over the life cycle with pension plans and durable goods,Kastelein,2021,,MAD/MAG
+MKAR7V8L,,preprint,Wage markups and buyer power in intermediate input markets,Treuren,2022,,MAD/MAG
+KA7ML6NB,,report,The Economic Value of Eliminating Diseases,Crego et al.,2022,"CentER, Center for Economic Research",MAD/MAG
+82MDSDF4,10.1257/app.20230438,journalArticle,Tax incentives for high skilled migrants: evidence from a preferential tax scheme in the Netherlands,"Timm, Giuliodori, Muller",2022,,MAD/MAG
+5TCGLSCR,10.2139/ssrn.4232711,preprint,Tax incentives for high skilled migrants: evidence from a preferential tax scheme in the Netherlands,"Timm, Giuliodori, Muller",2022,,MAD/MAG
+2ZZUAINH,10.1007/s00148-024-01029-4,preprint,"Less for more? Cuts to child benefits, family adjustments, and long-run child outcomes in larger families",Mari,2023,,MAD/MAG
+IJZU8W8B,10.2139/ssrn.4765030,preprint,Household Finance under the Shadow of Cancer,Kárpáti,2022,,MAD/MAG
+LIVD5XGB,10.2139/ssrn.3767265,preprint,Eco-Innovation and Employment: A Task-Based Analysis,Elliott et al.,2021,,MAD/MAG
+A32GJLRT,10.1016/j.jhealeco.2023.102831,journalArticle,Does informal care delay nursing home entry? Evidence from Dutch linked survey and administrative data,"Bergeot, Tenand",2021,,MAD/MAG
+KNYAVC9P,10.1016/j.jhealeco.2023.102831,preprint,Does informal care delay nursing home entry? Evidence from Dutch linked survey and administrative data,"Bergeot, Tenand",2021,,MAD/MAG
+WEJCH58K,,preprint,Comparing imputation methods using expenditure surveys and unlinkable administrative data: an application to household consumption behaviour in the Netherlands,Kastelein,2020,,MAD/MAG
+R2VZJYPS,,preprint,Cities and Tasks,"Koster, Ozgen",2021,,MAD/MAG
+9G4J5767,10.1016/j.jue.2021.103386,journalArticle,Cities and Tasks,"Koster, Ozgen",2021,,MAD/MAG
+DCXIW6SU,10.67929/ecgi-fin-796-2021,journalArticle,The Global Financial Crisis and Employee Mental Health,"Karpati, Renneboog",2020,,MAD/MAG
+DBCSGCZD,10.2139/ssrn.3735777,preprint,The Global Financial Crisis and Employee Mental Health,"Karpati, Renneboog",2020,,MAD/MAG
+E4T53DFI,10.1101/2023.01.26.23285029,journalArticle,Evaluating the causal relationship between educational attainment and mental health,Demange et al.,2023,Psychiatry and Clinical Psychology,MAD/MAG
+HWYV2NTE,10.1101/2023.01.26.23285029,preprint,Evaluating the causal relationship between educational attainment and mental health,Demange et al.,2023,Psychiatry and Clinical Psychology,MAD/MAG
+D93TID97,10.1101/2020.09.15.296236,journalArticle,Estimating effects of parents’ cognitive and non-cognitive skills on offspring education using polygenic scores,Demange et al.,2021,,MAD/MAG
+A5WHSV4Z,10.1101/2020.09.15.296236,preprint,Estimating effects of parents’ cognitive and non-cognitive skills on offspring education using polygenic scores,Demange et al.,2021,,MAD/MAG
+H3WCJXZM,10.1017/S0022109023000595,journalArticle,Corporate Financial Frictions and Employee Mental Health,"Karpati, Renneboog",2021,,MAD/MAG
+N65SQZHE,10.2139/ssrn.3772659,manuscript,Corporate Financial Frictions and Employee Mental Health,"Karpati, Renneboog",2021,,MAD/MAG
 P7RHVV4A,,journalArticle,From Grants to Loans: Mental Health and Adaptive Responses to the 2015 Dutch Student Finance Reform,"Aksunger, Janssens, Pradhan",,,MAD/MAG
 JASADEK2,10.1016/j.envres.2026.124968,journalArticle,"Heat stress and active travel, an eight-year national analysis in The Netherlands",Hogeweij et al.,2026,Environmental Research,MAD/MAG
 89LKPIHR,10.48550/arXiv.2603.29059,preprint,Embeddings of Nation-Level Social Networks,Pial et al.,2026,arXiv,MAD/MAG
@@ -232,26 +253,17 @@ I65W87BM,10.1038/s44220-024-00245-x,journalArticle,Educational attainment and ps
 KVZ26UIK,10.1177/00031224241252079,journalArticle,Doing Gender: Partners’ Gender and Labor Market Behavior,"Jaspers, Mazrekaj, Machado",2024,American Sociological Review,MAD/MAG
 ZQWFAA26,10.3390/ijerph21060767,journalArticle,Does School Health Promotion Have Additional Value for Educational Performance? A Repeated Cross-Sectional Multilevel Study,Vonk et al.,2024,International Journal of Environmental Research and Public Health,MAD/MAG
 ZKDPFZ23,10.1038/s41539-024-00225-x,journalArticle,Gene-environment interaction analysis of school quality and educational inequality,"Stienstra, Knigge, Maas",2024,npj Science of Learning,MAD/MAG
-HWYV2NTE,10.1101/2023.01.26.23285029,report,Evaluating the causal relationship between educational attainment and mental health,Demange et al.,2023,Psychiatry and Clinical Psychology,MAD/MAG
 X967NUH4,10.1016/j.scitotenv.2022.155276,journalArticle,"Daily space-time activities, multiple environmental exposures, and anxiety symptoms: A cross-sectional mobile phone-based sensing study",Lan et al.,2022,Science of The Total Environment,MAD/MAG
 YC9VVAN2,10.1186/s12889-023-16123-7,journalArticle,School health promotion and the consumption of water and sugar-sweetened beverages in secondary schools: a cross-sectional multilevel study,Vonk et al.,2023,BMC Public Health,MAD/MAG
 5MFI3LTE,10.1016/j.lanepe.2023.100749,journalArticle,Diversity in the pathway from medical student to specialist in the Netherlands: a retrospective cohort study,Mulder et al.,2023,The Lancet Regional Health - Europe,MAD/MAG
 9ZGBL86G,10.1371/journal.pone.0292805,journalArticle,Inequality of opportunity in selection procedures limits diversity in higher education: An intersectional study of Dutch selective higher education programs,Mulder et al.,2023,PLOS ONE,MAD/MAG
 TNTEWSZR,10.1111/fare.12922,journalArticle,Financial contributions to stepchildren: The role of gender and postdivorce family structure,"Arat, Poortman",2023,Family Relations,MAD/MAG
 6DU836VK,10.15195/v10.a14,journalArticle,"Money, Birth, Gender: Explaining Unequal Earnings Trajectories following Parenthood","Machado, Jaspers",2023,Sociological Science,MAD/MAG
-HZWECRIH,,manuscript,Which Diseases Should We Cure? It Depends On Who You Ask,Crego et al.,2022,,MAD/MAG
-IJZU8W8B,,manuscript,Household Finance under the Shadow of Cancer,Kárpáti,2022,,MAD/MAG
-KNYAVC9P,,manuscript,Does informal care delay nursing home entry? Evidence from Dutch linked survey and administrative data,"Bergeot, Tenand",2021,,MAD/MAG
-2ZZUAINH,,manuscript,"Less for more? Cuts to child benefits, family adjustments, and long-run child outcomes in larger families",Mari,2023,,MAD/MAG
 G3C6QZ3X,10.26116/MW8B-NA04,thesis,On the Behavioral Effects of Tax Policy,Massenz,2023,CentER,MAD/MAG
 N57GP9UZ,10.1016/j.annepidem.2023.04.012,journalArticle,Examining neighborhood effects on mental health utilizing a novel two-stage modelling approach,Boderie et al.,2023,Annals of Epidemiology,MAD/MAG
 QSBQS7RE,10.1016/j.cities.2023.104194,journalArticle,Age as effect modifier of the associations between the physical environment and adults' neighborhood walking in the Netherlands,"Wang, Ettema, Helbich",2023,Cities,MAD/MAG
 585PSQ8A,,thesis,Inequalities in education for democracy: Governance and supply of educational opportunities in the civic domain,Mennes,2023,,MAD/MAG
 J8EZK9DG,10.1080/14036096.2022.2149617,journalArticle,A Capability Approach to Evaluating well-being and Equality in Housing: Clear Conceptual Difference but Unclear Practical Difference?,Kimhur,2022,"Housing, Theory and Society",MAD/MAG
-KA7ML6NB,,manuscript,The Economic Value of Eliminating Diseases,Crego et al.,2022,"CentER, Center for Economic Research",MAD/MAG
-TMV5PBJ7,,manuscript,Wealth and consumption over the life cycle with pension plans and durable goods,Kastelein,2021,,MAD/MAG
-5TCGLSCR,,manuscript,Tax incentives for high skilled migrants: evidence from a preferential tax scheme in the Netherlands,"Timm, Giuliodori, Muller",2022,,MAD/MAG
-MKAR7V8L,,manuscript,Wage markups and buyer power in intermediate input markets,Treuren,2022,,MAD/MAG
 H5GGFX2Z,10.1111/bjir.12718,journalArticle,Flexible labour market and trade unions: Surprising career paths of Dutch sub-Saharan Africans,Confurius et al.,2022,British Journal of Industrial Relations,MAD/MAG
 GJ7EDE2L,10.1371/journal.pone.0261078,journalArticle,Physical and psychological health at adolescence and home care use later in life,Bijwaard et al.,2021,PLOS ONE,MAD/MAG
 WDNJJFWL,10.31235/osf.io/twjaq,preprint,"Money, childbearing, gender: explaining within-couple inequality after parenthood","Machado, Jaspers",2022,SocArXiv,MAD/MAG
@@ -271,13 +283,7 @@ FIHASPLN,10.1016/j.jebo.2022.08.028,journalArticle,Estimating the health value a
 BIJSAHTT,10.1177/17461979221084109,journalArticle,Are schools’ qualification and civic outcomes related? The role of schools’ student composition and tracking,Mennes et al.,2022,"Education, Citizenship and Social Justice",MAD/MAG
 NAMJV26F,,thesis,"Essays in household finance: Pension funding, housing and consumption over the life cycle",Kastelein,2022,,MAD/MAG
 DRDN5VNX,,thesis,"Essays in industrial economics: labor market imperfections, cartel stability, and public interest cartels",Treuren,2021,Rozenberg Publishers,MAD/MAG
-DBCSGCZD,10.2139/ssrn.3735777,manuscript,The Global Financial Crisis and Employee Mental Health,"Karpati, Renneboog",2020,,MAD/MAG
-H3WCJXZM,10.2139/ssrn.3772659,manuscript,Corporate Financial Frictions and Employee Mental Health,"Karpati, Renneboog",2021,,MAD/MAG
-A5WHSV4Z,10.1101/2020.09.15.296236,manuscript,Estimating effects of parents’ cognitive and non-cognitive skills on offspring education using polygenic scores,Demange et al.,2021,,MAD/MAG
 4PHK4FCD,,report,Syrische statushouders op weg in Nederland. De ontwikkeling van hun positie en leefsituatie,,2020,Sociaal en Cultureel Planbureau,MAD/MAG
 9C9WN88R,,report,Samen of gescheiden naar school. De betekenis van sociale scheiding en ontmoeting,"Vogels, Turkenburg, Herweijer",2021,Sociaal en Cultureel Planbureau,MAD/MAG
 M7VU3QIG,,report,Sociaal domein op koers? Verwachtingen en resultaten van vijf jaar decentraal beleid,"Kromhout, Echtelt, Feijten",2020,Sociaal en Cultureel Planbureau,MAD/MAG
-R2VZJYPS,,manuscript,Cities and Tasks,"Koster, Ozgen",2021,,MAD/MAG
-WEJCH58K,,manuscript,Comparing imputation methods using expenditure surveys and unlinkable administrative data: an application to household consumption behaviour in the Netherlands,Kastelein,2020,,MAD/MAG
-LIVD5XGB,,manuscript,Eco-Innovation and Employment: A Task-Based Analysis,Elliott et al.,2021,,MAD/MAG
 AS36YFAD,,manuscript,From Subsidies to Loans: The Effects of a National Student Finance Reform on the Choices of Secondary School Students,"de Gendre, Kabatek",2021,,MAD/MAG
