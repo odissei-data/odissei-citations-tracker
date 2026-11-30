@@ -1,11 +1,598 @@
 zotero_key,doi,item_type,title,authors,year,venue,folders
-W9D3UXHM,10.5281/ZENODO.10286752,preprint,Aligning Data Management Plans with Community Standards using FAIR Implementation Profiles,"Wang, K. Singh",2023,Zenodo,Scientific outputs
-TERV4B3A,10.48550/ARXIV.2502.20945,preprint,Metadata-driven Table Union Search: Leveraging Semantics for Restricted Access Data Integration,"Martorana, Kuhn, van Ossenbruggen",2025,arXiv,Scientific outputs
-YIBXZE4U,,webpage,Subjective Well-Being After Disability Onset: The Buffering Role of Individual and Partner Personality - ProQuest,,,,Scientific outputs
+TERV4B3A,10.48550/ARXIV.2502.20945,preprint,Metadata-driven Table Union Search: Leveraging Semantics for Restricted Access Data Integration,"Martorana, Kuhn, van Ossenbruggen",2025,arXiv,Scientific outputs; Other; Portal
 T2CGJ7LW,10.1038/s41598-023-47556-0,journalArticle,Disease avoidance threatens social cohesion in a large-scale social networking experiment,Nunner et al.,2023,Scientific Reports,Scientific outputs
-54G4FPZC,10.3233/SW-2012-0081,journalArticle,TheSoz: A SKOS representation of the thesaurus for the social sciences,Zapilko et al.,2013,Semantic Web,Scientific outputs
-ASLNAS43,10.1016/j.alcr.2022.100490,journalArticle,The wage penalty for informal caregivers from a life course perspective,"Raiber, Visser, Verbakel",2022,Advances in Life Course Research,Scientific outputs
+ASLNAS43,10.1016/j.alcr.2022.100490,journalArticle,The wage penalty for informal caregivers from a life course perspective,"Raiber, Visser, Verbakel",2022,Advances in Life Course Research,Scientific outputs; LISS grants
+TBF4EN38,,webpage,Subjective Well-Being After Disability Onset: The Buffering Role of Individual and Partner Personality - ProQuest,,,,Scientific outputs; LISS panel general; Other
+W9D3UXHM,10.5281/ZENODO.10286752,preprint,Aligning Data Management Plans with Community Standards using FAIR Implementation Profiles,"Wang, K. Singh",2023,Zenodo,Scientific outputs
 BHM34R99,10.5281/zenodo.20758265,computerProgram,ilaluna/LIVING-SICSS: Final release,,2026,,SICSS
+ZUC4QDUR,,journalArticle,Self-report and administrative adversity measures can have opposite associations with adult cognition: Evidence from 10 years of data,"Walasek, Vermeent, Frankenhuis",2026,OSF,LISS panel general
+RMHPH6VG,10.1111/psj.70115,journalArticle,Democratic Values in Citizen Participation: What Citizens Prioritize in Participation,"Sipma, Hendriks",2026,Policy Studies Journal,LISS panel general
+PZ6HRETD,10.1007/s11673-024-10368-6,journalArticle,Retrospective Radiology Research: Do We Need Informed Patient Consent?,Ongena et al.,2024,Journal of Bioethical Inquiry,LISS panel general; LISS grants
+PCMK6HCC,10.1016/j.socec.2024.102319,journalArticle,A longitudinal study on the association between financial scarcity and feelings of societal exclusion,Noordewier et al.,2025,Journal of Behavioral and Experimental Economics,LISS panel general; LISS grants
+M6YCX7BU,,thesis,Pre-training Graph Neural Networks to Predict Women’s Fertility Intentions from Ego-Network Surveys,Niewiadomski,2025,,LISS panel general
+TVYECGSX,10.21203/rs.3.rs-6999017/v1,preprint,Physical sporting activity impact on long-term BMI trajectories in adults: a longitudinal observational study,Lubbe et al.,2025,,LISS panel general
+IIJ4YNIA,10.1371/journal.pone.0302633,journalArticle,"Gender inequality in work location, childcare and work-life balance: Phase-specific differences throughout the COVID-19 pandemic",Yerkes et al.,2024,PLOS ONE,LISS panel general; LISS grants
+SIEQ8MIV,10.1016/j.dib.2024.110346,journalArticle,"Data of the multi-wave population-based prospective Victims in Modern Society (VICTIMS) study on potential traumatic events, social support, mental health, coping self-efficacy and services use","van der Velden, Contino, Das",2024,Data in Brief,LISS panel general; LISS grants
+UZZ2UDYU,10.1080/07036337.2024.2352765,journalArticle,Filling the EU information deficit mitigates negative EU attitudes among the least knowledgeable. Evidence from a population-based survey experiment,"van den Hoogen, de Koster, van der Waal",2024,Journal of European Integration,LISS panel general; LISS grants
+W5732AFT,10.18174/649869,journalArticle,Sociaal-economische effecten van het Programma Stikstofreductie en Natuurverbetering op de landbouw en agroketen : Gevolgen voor materiële welvaart en werkgelegenheid,"van Berkum, Hoste, Verhoog",2024,,LISS panel general
+LFIL69R9,10.21203/rs.3.rs-4212991/v1,journalArticle,Does personality affect the allocation of resources within households?,Fernández,,,LISS panel general
+7AGW3E6U,10.48550/arXiv.2602.00234,preprint,Fragmentation of a longitudinal population-scale social network: Decreasing structural social cohesion in the Netherlands,Bokányi et al.,2026,arXiv,LISS panel general; Portal
+IKNIJ7W9,10.5553/benm/138900692025052002003,journalArticle,"Steun voor de rechtsstaat, zolang hij meewerkt","van Noije, den Ridder",2025,Beleid en Maatschappij,LISS panel general
+ALK4ZGSH,10.1016/j.avb.2025.102106,journalArticle,Estimating risk on filicide: A comparison of risk factors between fatal and non-fatal parental violence against children,van Berkel et al.,2025,Aggression and Violent Behavior,LISS panel general
+DEQF2NSN,10.2218/ijdc.v19i1.1048,journalArticle,Improving the Transparency of Data Access Conditions in the SSH Domain: Recommendations based on a small-scale analysis of the conditions applied to restricted access datasets,"Thorpe, Braukmann, Maineri",2025,International Journal of Digital Curation,LISS panel general; Other; Portal
+ASTJIYIY,10.1016/j.crbeha.2025.100191,journalArticle,Examining associations of general susceptibility to misinformation and health behaviors in the Netherlands,"Roozenbeek, van Meurs, Schmid",2025,Current Research in Behavioral Sciences,LISS panel general
+NWKQIKEH,10.1038/s41598-025-21452-1,journalArticle,Trust in institutions and misinformation susceptibility both independently explain vaccine skepticism,Roozenbeek et al.,2025,Scientific Reports,LISS panel general
+UYAI5HSP,10.1057/s41269-025-00391-9,journalArticle,How populist parties fuel science skepticism: Evidence from a 15-year panel study,Rekker,2025,Acta Politica,LISS panel general
+ZPCIJFIX,10.1177/09500170251348856,journalArticle,Wage Premium or Wage Penalty? Gendered Long-term Wage Development of Family Caregivers,Raiber et al.,2025,"Work, Employment and Society",LISS panel general; Other
+PTHMY9G8,10.1017/s1475676525100194,journalArticle,Citizen perceptions of ideological bias in public service institutions: A cross-institutional analysis in five countries,"van Elsas, Sipma, Meijers",,European Journal of Political Research,LISS panel general; LISS grants
+Y45IR8WE,10.1007/s10728-025-00533-2,journalArticle,Construct Validity of the Measurement Tools PH42 and I.ROC12 to Measure Positive Health in a General Population,van Druten et al.,2025,Health Care Analysis,LISS panel general
+GX72R9KE,10.1016/j.lanepe.2025.101434,journalArticle,Effect of a national mental health campaign on population mental resilience in the Netherlands: a retrospective longitudinal cohort analysis using a dynamical systems perspective,van der Wal et al.,2025,The Lancet Regional Health - Europe,LISS panel general; LISS grants
+E59J689R,10.1080/20008066.2025.2514888,journalArticle,Does the emotional burden of participating in trauma-related surveys discourage future participation? A population-based study,Van Der Velden et al.,2025,European Journal of Psychotraumatology,LISS panel general; LISS grants
+TNHVD7HP,10.1057/s41269-024-00346-6,journalArticle,"Introduction: extremes and divides in electoral politics, the Dutch 2021 elections in particular",Sipma et al.,2024,Acta Politica,LISS panel general; Other
+RAQKUMC2,10.1177/02697580231215839,journalArticle,"Risk factors for fraud victimization: The role of socio-demographics, personality, mental, general, and cognitive health, activities, and fraud knowledge","Koning, Junger, Veldkamp",2024,International Review of Victimology,LISS panel general
+69FLWUPT,10.2139/ssrn.4991798,journalArticle,Work Meaning and the Flexibility Puzzle,"De Schouwer, Kesternich",2024,SSRN Electronic Journal,LISS panel general
+F8PYCXJY,10.1080/13229400.2023.2181849,journalArticle,Fathers stepping up? A cross-national comparison of fathers’ domestic labour and parents’ satisfaction with the division of domestic labour during the COVID-19 pandemic,Petts et al.,2023,Journal of Family Studies,LISS panel general; LISS grants
+42LCD969,10.1111/gwao.12951,journalArticle,The influence of the COVID‐19 pandemic on changes in perceived work pressure for Dutch mothers and fathers,"André, van der Zwan",2023,"Gender, Work &amp; Organization",LISS panel general; LISS grants
+WL2PXLPX,10.1080/02699931.2025.2525475,journalArticle,Positivity effects in self-defining memories in men and women across adulthood: different patterns between self-rated affect and content-coded meaning,"Liao, Westerhof",,Cognition and Emotion,LISS panel general
+7AEIXHZU,10.2139/ssrn.4763666,journalArticle,Partial Retirement Opportunities and the Labor Supply of Older Individuals,Kantarcı,,,LISS panel general
+EF65ZUXE,10.31219/osf.io/rcvnt,journalArticle,Separated by Degrees: Social Closure by Education Levels Strengthens Contemporary Political Divides,"de Jong, Kamphorst",,,LISS panel general
+X6HG8WJV,10.1016/j.janxdis.2023.102796,journalArticle,Pre-event attachment anxiety and avoidance predict posttraumatic stress symptom severity – Results from a longitudinal population-based study,Wittmann et al.,2024,Journal of Anxiety Disorders,LISS panel general
+U27SB375,10.1177/08944393241254463,journalArticle,Nonparticipation Bias in Accelerometer-Based Studies and the Use of Propensity Scores,"Antoun, Wenz",2025,Social Science Computer Review,LISS panel general
+DLIJD8PV,10.1111/jomf.12950,journalArticle,Extending theoretical explanations for gendered divisions of care during the <scp>COVID</scp>‐19 pandemic,"André, Remery, Yerkes",2025,Journal of Marriage and Family,LISS panel general; LISS grants
+K4SEUKQU,10.1111/soin.12574,journalArticle,What Role Do Occupational Differences Play in Subjective Working Conditions Throughout the COVID‐19 Pandemic?,Zwan et al.,2024,Sociological Inquiry,LISS panel general; LISS grants
+FHV7MZSA,10.1332/239788221X16890880355113,journalArticle,Informal care trajectories over the lifecourse in the Netherlands,"Verbakel, Visser, Raiber",2023,International Journal of Care and Caring,LISS panel general; LISS grants
+EDWA43CF,10.1177/00332941241300949,journalArticle,The Influence of the Big Five Personality Factors on Mental Health Before and During the COVID-19 Pandemic: A Prospective Study,van der Velden et al.,2024,Psychological Reports,LISS panel general; LISS grants
+2JI4P7V9,10.31235/osf.io/h8mnj_v1,journalArticle,Stable or Variable Distrust? Disentangling the Relationship between Political Trust and Electoral Behavior,"van Alebeek, van der Meer, Hakhverdian",,,LISS panel general
+VQNS8NZU,10.31234/osf.io/v3pwc,journalArticle,Using Within-Person Change in Three Large Panel Studies to Estimate Personality Age Trajectories,"Seifert, Rohrer, Schmukle",,,LISS panel general
+DP2TCENR,10.31235/osf.io/axz8c,journalArticle,Care for thy neighbor. A study of neighbors’ caregiving intentions by likelihood of reciprocity and previous caregiving experience in the Netherlands,"Ramaekers, Raiber",,,LISS panel general
+HMRGNRA3,10.1093/jeea/jvaf037,journalArticle,Prospect Theory for Intertemporal Choice,"Lampe, Weber",2025,Journal of the European Economic Association,LISS panel general; Other
+3KJJTYEH,10.1177/0143831X251331749,journalArticle,"Why are employees most susceptible to automation least likely to retrain? Automation risks and inequalities in learning intention, perceived opportunities, and learning participation among employee groups",Jansen et al.,2025,Economic and Industrial Democracy,LISS panel general; LISS grants
+NGR5X97Q,10.1093/pnasnexus/pgaf256,journalArticle,"Ingroup preferences, segregation, and intergroup contact in neighborhoods and civic organizations",Dederichs et al.,2025,PNAS Nexus,LISS panel general; LISS grants
+YXSPTPJK,10.4103/nah.nah_107_24,journalArticle,Longitudinal Analysis of the Influence of Personality on Noise Annoyance and Bidirectional Effects between Noise and Health Outcomes,Cassens et al.,2025,Noise and Health,LISS panel general
+XICGPH2V,10.1017/pls.2025.10004,journalArticle,"Poor mental health does not always reduce political participation: Wrong assumption, wrong samples, or wrong measures?",Bernardi et al.,2025,Politics and the Life Sciences,LISS panel general
+A9GFGLU5,10.1186/s12877-025-06231-x,journalArticle,Two-thirds of older people is interested in information meetings on end-of life care to stimulate advance care planning: a national survey,Bergman et al.,2025,BMC Geriatrics,LISS panel general
+AC5QUFY3,10.26481/umarep.2024005,journalArticle,Leren en ontwikkelen in Nederland,Künn et al.,2024,,LISS panel general
+QE4HI89A,10.1111/aphw.12529,journalArticle,"Eat healthy, feel better: Are differences in employees' longitudinal healthy‐eating trajectories reflected in better psychological well‐being?",Koch et al.,2024,Applied Psychology: Health and Well-Being,LISS panel general
+A5KCLUP6,10.17104/9783406799402,journalArticle,Die Insel,Grillmeier,2023,,LISS panel general
+BBVYIQ5H,10.5553/bk/092733872022031001009,journalArticle,Wees eerlijk over terugtredende overheid,van der Knaap,2022,Bestuurskunde,LISS panel general
+FLXTNESQ,10.59490/mg.108,journalArticle,"Verbind klimaat en biodiversiteit&lt;subtitle&gt;Voor de samenleving, economie en natuur",,,,LISS panel general
+CWNJR5V3,10.1080/10705511.2026.2744205,journalArticle,Assessing the Robustness of Growth Mixture Models with Distal Outcomes Across Different Time Coding Approaches,Liu et al.,2026,Structural Equation Modeling: A Multidisciplinary Journal,LISS panel general
+PDXCALWL,10.21203/rs.3.rs-10394607/v1,preprint,Mental Health Risk and Resilience in Parenthood: Protocol for a Six-Wave Longitudinal Cohort Study of Parents and Parent Dyads,Everaert et al.,2026,In Review,LISS panel general
+DM8J52QT,10.1016/j.jmh.2026.100476,journalArticle,Beyond Dissatisfaction: How Healthcare System Knowledge Shapes Migrants’ Cross-Border Healthcare Utilization,"Seibel, Arsenijevic",2026,Journal of Migration and Health,LISS panel general
+VZC3Y7S2,,journalArticle,Public Attitudes and Chairmanship in International Organizations,"Vanderschommen, Huysmans, van Gruisen",,,LISS panel general
+V6NNYXME,10.1007/s10433-026-00958-1,journalArticle,Positive informal caregiving experiences: do they buffer negative outcomes and when do they emerge?,,2026,European Journal of Ageing,LISS panel general
+9FGJQT3D,10.1111/jssr.70116,journalArticle,Why Religion Persists After Religious Upbringing: Personality‐Linked Values and Religious Retention in a Secular Panel Study,"Naqvi, Naqvi",,,LISS panel general
+3JB6778D,10.2139/ssrn.5134004,report,Willingness to Compete in Dirty Competitions,"Buser, Sangi",2025,SSRN,LISS panel general
+7LK8I487,,report,Inflation Expectations in the Context of Climate Change and the Green Transition,Galatia et al.,2026,,LISS panel general
+9M9DWEKB,,report,Households’ Spending over the Life-Cycle:,"Been, Suari-Andreu, Knoef",,,LISS panel general
+NC4856CK,,thesis,How does working from home impact individual  health?,,,,LISS panel general
+TDMR2VI3,10.21203/rs.3.rs-10682202/v1,preprint,Occupational Underutilization and the Social Concentration of Political Disaffection,Colloca,2026,In Review,LISS panel general
+QW38BRNN,,journalArticle,"Nelson, Margaret K. Like Family: Narratives of Fictive Kinship. New Brunswick, NJ: Rutgers University Press, 2020, 244 pages",Kretser,2022,Anthropologica,LISS panel general
+Q2L476DG,10.1016/j.cosrev.2023.100571,journalArticle,A survey of the European Open Science Cloud services for expanding the capacity and capabilities of multidisciplinary scientific applications,Calatrava et al.,2023,Computer Science Review,LISS panel general
+AIHIZ8CJ,10.2139/ssrn.6837280,journalArticle,How Is Voter Movement Among Parties Structured? A Gravity Model of Voter Flow,"Gunderson, Marks",,,LISS panel general
+NM62L4YN,,journalArticle,Too competitive to care? The overall explanatory power of personality for occupational gender segregation,Buser,,,LISS panel general
+GR4VB3FD,,journalArticle,When Politics Meets Household Finance: The Role of Government Dissatisfaction,Peijnenburg,,,LISS panel general
+N5ISC7HW,,journalArticle,Multidimensional Well-being Measurement Beyond Standard Preference Assumptions,Burone,,,LISS panel general
+ZGF2TGIZ,,journalArticle,When AI Does the Work: Does Attribution Shape Meaning and Effort?,"Nikolova, Milanova, Wang",,,LISS panel general
+D2DI58VQ,,journalArticle,Jobs or The Planet? Investigating Pro-Environmental Attitudes under Labour Market Insecurity: The Role of Religiosity and Values,Siauciulyte,,,LISS panel general
+Z7A3T38T,,journalArticle,Urban versus Rural Labor Patterns - A Gendered Moderation Tobit model of Hours Worked,de Jong,,,LISS panel general
+ICBC3WQM,,journalArticle,Parental Leave in the Netherlands: Effects on Gendered Economic Inequalities,Freidhof,,,LISS panel general
+HWERWQ9C,,journalArticle,Intergenerational Effects of Experiencing Early Parental Divorce: Associations With,Claus,,,LISS panel general
+6FN3BHLC,,journalArticle,What Makes Life Meaningful?,"Berendsen, Dur, Kesternich",,,LISS panel general
+PD8UKQKJ,,journalArticle,"Urbanicity-Based Contextual Sport-Participation Rates, Social Embeddedness, and Individual Sport Participation in the Netherlands: A Longitudinal Analysis Using the LISS Panel",Daamen,,,LISS panel general
+4R9VEEKF,,journalArticle,Private Information in the Family,"Bellue, Doepke, Tertilt",2026,CRC TR 224 Discussion Paper Series,LISS panel general
+XK7Z4D6Q,,webpage,https://scholar.google.com/scholar_url?url=https://gmwpublic.studenttheses.ub.rug.nl/6867/1/Thesis-Noa-Chouchena.pdf&hl=en&sa=X&d=7247346316955605560&ei=2OC0aqCtFJHuieoP88rlsA4&scisig=ACTRDVHWnBueIY64HmqungkpU9xM&oi=scholaralrt&hist=PTX-OlwAAAAJ:8733101508733615444:ACTRDVFbkzXPzEUS8k49-OWmRWHW&html=&pos=0&folt=kw-top,,,,LISS panel general
+KQDZCKB8,10.2196/89446,journalArticle,"Identifying Subgroups in Acceptance and Intended Use of Digital Technologies and the Role of Economic, Cultural, Social, and Person Capital: Latent Class Analysis","Wagenaar, van Egmond, Bierbooms",2026,Journal of Medical Internet Research,LISS panel general
+IGPHEFJW,10.4121/8B039956-3898-45BC-A87E-86F011791F38.V1,journalArticle,"Data and code underlying the publication: ""Why inequality does not always lead to segregation: the role of social housing in the Netherlands""",San Millán Tejedor,2026,4TU.ResearchData Data Set,LISS panel general
+MYBARH4P,10.4121/9C99EFAE-E684-41B7-A272-BD83FA0CA96B,journalArticle,"Survey Dataset Underlying the PhD Dissertation ""Environmental Justice Dimension of Heatwaves in Temperate Cities: Reconceptualising Urban Heat Vulnerability through Investigating Behavioural Adaptation""",Ahmed,2026,4TU.ResearchData Data Set,LISS panel general
+DBTC24GS,10.1057/s41599-026-09024-8,journalArticle,Trajectory of life satisfaction during the COVID-19 pandemic mitigation period: the effects of personality and changes in optimism,"Bi, Cheng, Zhang",2026,Humanities and Social Sciences Communications,LISS panel general
+5SK7QK3K,10.1027/1015-5759/a000963,journalArticle,Improving the Measurement of Financial Literacy by Modeling Noncorrect Responses,Storme et al.,2026,European Journal of Psychological Assessment,LISS panel general
+FIP9FMY2,10.1371/journal.pone.0353935,journalArticle,Physically aggressive conspiracy believers often faced various psycho-social problems: Findings from a longitudinal population-based study,Velden et al.,2026,PLOS ONE,LISS panel general
+WXMCR4VC,10.1177/17499755261469993,journalArticle,"‘Tastes Refined, Friends Defined?’ How Cultural Participation and Educational Belonging Shape Educational Network Diversity",Lucas et al.,2026,Cultural Sociology,LISS panel general
+FLRSGRMT,10.48550/arXiv.2608.25072,preprint,The complex relationship between anti-immigrant sentiment and exposure in the Netherlands,Meylahn et al.,2026,arXiv,LISS panel general
+92KHIFLY,10.1080/09585192.2026.2719546,journalArticle,"Not just invited to the party, but also asked to dance: how inclusive work practices foster organizational commitment over time","Gürbüz, Heijden",2026,The International Journal of Human Resource Management,LISS panel general
+KYAKQX4K,10.1016/j.ssmmh.2025.100470,journalArticle,Mental health trajectories surrounding retirement: A longitudinal perspective,"Li, Murray, Booth",2025,SSM - Mental Health,LISS panel general
+JPYQ8TQ4,,journalArticle,Breukelaar_masterthesis2526,,,,LISS panel general
+7NPZAKKZ,,journalArticle,vanGils_masterthesis2526,,,,LISS panel general
+7PJ9VTMV,,webpage,Google Scholar,,,,LISS panel general
+B3LRK7QI,,webpage,Google Scholar,,,,LISS panel general
+6B77PPGA,,webpage,Google Scholar,,,,LISS panel general
+L6TKT2XL,,webpage,Google Scholar,,,,LISS panel general
+C82P9D39,,book,"Retirement Saving, Investment, and Spending: New Lessons from Behavioral Research","Mitchell, Roussanov",2026,Oxford University Press,LISS panel general
+G7FS5EGJ,10.1002/cam4.72027,journalArticle,"Sex-, Age-, Lifestyle-, and Comorbidity-Specific Reference Values for Serum Cytokines in the Dutch General Population: Results From the PROFILES Registry",Schoormans et al.,2026,Cancer Medicine,LISS panel general
+Z9UK8IIM,,book,"Italian Online Probability Panel. Ideazione, realizzazione e contesto del primo panel probabilistico online in Italia",Cerbara et al.,2026,FrancoAngeli Series – Open Access,LISS panel general
+NNG7MKC9,10.33540/3608,thesis,Care on the Margins: Centring the experiences of marginalised and/or minoritised working carers and parents across Europe,Zamanbin,2026,Utrecht University,LISS panel general
+KZ7K35BY,,webpage,DSpace,,,,LISS panel general
+HFYVE6RN,10.3233/SHTI260628,journalArticle,Predicting COVID-19 Vaccination Decision-Making Profiles Among Dutch Adults: From Survey to National Administrative Data,Abreu et al.,2026,Studies in Health Technology and Informatics,LISS panel general
+UKFN9GIA,10.1016/j.actpsy.2026.106955,journalArticle,"Different minds, shared struggles: Personality and self-beliefs across neurodivergent conditions","Curșeu, van Rijswijk",2026,Acta Psychologica,LISS panel general
+FS8STAV6,10.1016/j.actpsy.2026.107136,journalArticle,Do potentially traumatic events experienced by people in one's social circle affect one's own mental health and emotional support?: Findings from a prospective population-based study,van der Velden et al.,2026,Acta Psychologica,LISS panel general
+37LNMM6V,,book,Longitudinal changes in the perceived impact of societal transitions,Abrahams et al.,2026,,LISS panel general
+UREXQZ73,10.1016/j.genhosppsych.2026.05.008,journalArticle,Pre-existing diabetes mellitus is associated with an increased risk for high PTSD symptom levels. Results of a prospective population-based study,van der Velden et al.,2026,General Hospital Psychiatry,LISS panel general
+4AJ5IVLG,10.1016/j.ejrad.2026.112823,journalArticle,Public preferences for biopsy risk disclosure in the Netherlands,Kwee et al.,2026,European Journal of Radiology,LISS panel general
+6LFD6F2X,10.1057/s41269-026-00417-w,journalArticle,“With a little help from my friends”? The role of social interaction in immigrants' perception of their ability to understand politics in the Netherlands,Papageorgiou,2026,Acta Politica,LISS panel general
+FJN5VVJV,10.1016/j.jpainsymman.2026.02.012,journalArticle,Four Groups of Advance Care Planning Engagement among Older People: a Latent Class Analysis,Bergman et al.,2026,Journal of Pain and Symptom Management,LISS panel general
+7LXFUEXJ,,journalArticle,"Incomplete Preferences, Well-Being Measurement, and the Identification of the Worst-Off","Burone, Decancq",,,LISS panel general
+LBUCA3L6,,webpage,"Hourly wages and wage security in domestic work: the role of household, worker and relationship characteristics | International Journal of Sociology and Social Policy | Emerald Publishing",,,,LISS panel general
+VT4EK9CU,,journalArticle,The Role of Stress and Conscientiousness in Financial Risk-Taking: A Moderation Analysis,Gerdes,,,LISS panel general
+F3J5Y2WX,,journalArticle,Trusted research environments: analysis of characteristics and data availability,"Weise, Rauber",2024,International Journal of Digital Curation,LISS panel general
+YDWCPTK7,,book,Like family: Narratives of fictive kinship,Nelson,2020,Rutgers University Press,LISS panel general
+MYQ2CIIM,,journalArticle,Quantifying welfare costs of relative income concerns: a revealed preference approach,"Cherchye, Cosaert",,,LISS panel general
+EMZD6SJI,,book,"Minding The Voting Gap : Testing the links between national and ethnic identities, efficacy and voting among Dutch citizens with a foreign background",Christoffersson,2025,,LISS panel general
+E7TERFCE,10.1177/08902070251383955/v2/review2,journalArticle,"Review for ""Big Five personality traits and voting: A systematic review, meta-analysis, and mega-analysis""",,2025,,LISS panel general
+RWWZRDQK,10.52783/eel.v15i1.2781,journalArticle,"""The Impact of Remote Work on Employee Productivity and Work-Life Balance""",,2025,European Economic Letters,LISS panel general
+4A89THQY,10.1037/sgd0000655.supp,journalArticle,"Supplemental Material for Disparities in COVID-19-Related Trauma and Internalizing Symptoms Across Sexual Orientation, Race/Ethnicity, and Their Intersection During the Pandemic",,2025,Psychology of Sexual Orientation and Gender Diversity,LISS panel general
+R9CB4L28,10.1108/ijse-02-2023-0111/v6/review1,journalArticle,"Review for ""Does Financial Literacy Influence Financial Planning? A Study among Working Women in India""",,2025,,LISS panel general
+SQSS2YIM,10.4135/9781529697179,journalArticle,Using Longitudinal Latent Class Analysis to Detect Mixed Trajectories of Change in Panel Data,,2024,,LISS panel general
+TQ8E47RJ,10.5040/9781839979552.ch-011,journalArticle,Ten Secrets of Happy Neurodiverse Couples,,2024,Armchair Conversations on Love and Autism,LISS panel general
+ALLGCY99,10.5040/9798216429418.ch-3,journalArticle,Statistical Analysis of Electoral Support for Right-Wing Populist Parties,,2024,The Rise of Right-Wing Populist Parties and Reversal of Economic Reforms in Developing Democracies,LISS panel general
+E6837SRX,10.21436/inbor.114738965,journalArticle,Onderzoeksprogramma 2021‐2025 voor het uitvoeren van radaronderzoek naar de effecten van windturbines op vogels en vleermuizen: Resultaten validaties juli 2023 tot juni 2024.,,2024,,LISS panel general
+T82XK47T,10.5553/tvk/1871-41022024020003001,journalArticle,De burger centraal – er wordt aan gewerkt,,2024,Tijdschrift voor Klachtrecht,LISS panel general
+25AQTFVA,10.1037/apl0001065.supp,journalArticle,Supplemental Material for Retaining Retirement-Eligible Older Workers Through Training Participation: The Joint Implications of Individual Growth Need and Organizational Climates,,2023,Journal of Applied Psychology,LISS panel general
+LL3ASS5J,10.1377/forefront.20240730.607302,journalArticle,Federal Appeals Court Upholds Graphic Warning Labels For Cigarettes,,2024,Forefront Group,LISS panel general
+8YU6DKRT,10.32388/tluhwd,journalArticle,Belief about social support for a behaviour,,2024,Definitions,LISS panel general
+SIUILJ63,10.55203/ckwk5401,journalArticle,Working with groups opposing violence against women,,2023,,LISS panel general
+XKKGS8FJ,10.14738/assrj.102.13983,journalArticle,Examining the Effect of Perceived Price Fairness on Revisit Intention of Local Guests Sharia Hotel: Customer Satisfaction as Mediation,,2023,Advances in Social Sciences Research Journal,LISS panel general
+FE7J3FM5,10.5040/9781718236011.ch-015,journalArticle,Bouncing Back,,2023,Achieving Excellence,LISS panel general
+SCP3M9XW,10.1093/ww/9780199540884.013.u300089,journalArticle,"Van Mierlo, Freddie, MP (Lib Dem) Henley and Thame, since 2024",,,Who's Who,LISS panel general
+A95PZ3NJ,10.1177/25152459231177713/v1/review3,journalArticle,"Review for ""Beyond the Mean: Can We Improve the Predictive Power of Psychometric Scales?""",,2022,,LISS panel general
+JZ4Z3TFR,10.32388/b7k0qx.2,journalArticle,Need for a sense of belonging and attachment,,,Definitions,LISS panel general
+GYS85PW4,10.1787/d8698ef5-en,journalArticle,Detailed aid statistics: Total official flows (Edition 2022),,,OECD International Development Statistics,LISS panel general
+2U754TVZ,10.1007/s11150-024-09713-w,journalArticle,The long-run effects of recessions on fertility,Zimmer,,Review of Economics of the Household,LISS panel general
+FYXCICAP,10.31219/osf.io/7k4ct,journalArticle,"Time to get attention: The effect of temporal focus on health, income and happiness","Zheng, Gu, van Soest",,,LISS panel general
+SNEU56PX,10.2139/ssrn.5382533,journalArticle,Explaining the Trust Paradox: How Foreign Media Strengthens Government Confidence via Political-Economic Awareness-and for Whom-in China,"Zhao, Liu",,,LISS panel general
+5DHGDQMT,10.2139/ssrn.4966062,journalArticle,The Governance Role of Big Data Tax Enforcement: Evidence from Related Party Transactionthe Governance Role of Big Data Tax Enforcement: Evidence from Related Party Transaction,Zhang et al.,,,LISS panel general
+44RNBZF2,10.1177/00323217231173800,journalArticle,Populist Democrats? Unpacking the Relationship Between Populist and Democratic Attitudes at the Citizen Level,"Zaslove, Meijers",2024,Political Studies,LISS panel general
+DZIC44W6,10.5553/tvv/.000089,journalArticle,Onveiliger met WhatsApp-buurtpreventie? Verschillen in veiligheidsbeleving tussen deelnemers en niet-deelnemers,Zoutendijk,2025,Tijdschrift voor Veiligheid,LISS panel general
+Y2LX5YHL,10.2139/ssrn.5170382,journalArticle,Greed is Good? Greed and the Disposition Effect,Yu et al.,,,LISS panel general
+QEPABG8F,10.56028/aehssr.9.1.302.2024,journalArticle,The Role of Social Media in Shaping Fertility Intentions Among Young Women in East Asian Cultures,Yang,2024,"Advances in Education, Humanities and Social Science Research",LISS panel general
+AQUFRXL8,10.1177/08944393241269406,journalArticle,Understanding Narratives of Uncertainty in Fertility Intentions of Dutch Women: A Neural Topic Modeling Approach,Xu et al.,2025,Social Science Computer Review,LISS panel general
+YL9FGCJY,10.64628/ab.7sn59w7qf,journalArticle,Peru’s gastronomic boom risks excluding the Indigenous people whose food it celebrates,Zakrzewska,,,LISS panel general
+9K6WKAYF,10.1016/j.jad.2022.11.038,journalArticle,Corrigendum: Curiosity does help to protect against anxiety and depression symptoms but not conversely,"Zainal, Newman",2023,Journal of Affective Disorders,LISS panel general
+E47AMXEC,10.21203/rs.3.rs-7906385/v1,journalArticle,Relationships Between Informal Caregiver Burden and Psychological Distress Among Primary Family Caregivers of Stroke Patients,"YILMAZ, Dalkiran",,,LISS panel general
+TCJSL55H,10.31234/osf.io/68hpb,journalArticle,Longitudinal within-person variability around personality trajectories,"Wright, Jackson",,,LISS panel general
+7ZZRW57I,10.1111/jopy.12802,journalArticle,The associations between life events and person‐centered personality consistency,"Wright, Jackson",2024,Journal of Personality,LISS panel general
+87PWNP9K,10.64628/aa.ervvnf3wk,journalArticle,"HILDA finds working from home boosts women’s job satisfaction more than men’s, and that has a downside","Wooden, Lass, Vera-Toscano",,,LISS panel general
+GF5DVMN6,10.52922/ti77468,journalArticle,Online dating app facilitated sexual violence victimisation among people with disability,"Wolbers, Boxall",2024,,LISS panel general
+XGKQ8S6Y,10.61173/d85c3x20,journalArticle,"Modeling Income: A Regression-Based Econometric Analysis of How Age, Gender, and Education Influence Income",Xie,2025,Finance &amp; Economics,LISS panel general
+35NDBIBS,10.1080/03601277.2025.2518164,journalArticle,How does volunteering affect the life satisfaction of older adults? Evidence from a national survey in China,"Wu, Cai",,Educational Gerontology,LISS panel general
+V5WA8ZUG,10.1108/ijebr-12-2022-1070,journalArticle,COVID-19 vaccination: lower intention and coverage among entrepreneurs compared to employees,"Wismans, van der Zwan, Thurik",2023,International Journal of Entrepreneurial Behavior &amp; Research,LISS panel general
+X9NDETQY,10.31219/osf.io/2kpjb,journalArticle,Unemployment and Redistributive Attitudes during and after the Impressionable Years,Wehl,2023,,LISS panel general
+BUUYVJDP,10.64628/ab.5p9kvwut9,journalArticle,Using your phone at work can help to balance your home life – new research,Whelan,2024,,LISS panel general
+T9WG3W2X,10.38139/ts.2022.28,journalArticle,De aantrekkingskracht van diverse buurten: sociale sortering en culturele repertoires in de scene(s) van de Brusselse wijken Matonge en Molenbeek,"Weytjens, Kuipers",,Tijdschrift Sociologie,LISS panel general
+378YXIZI,10.1177/01461672251315200,journalArticle,Hungry Ghosts Eat Casino Chips: Associations Between Dispositional Greed and Gambling,"Weller, Zeelenberg, Summers",,Personality and Social Psychology Bulletin,LISS panel general
+INZH46LT,10.1080/10967494.2023.2189334,journalArticle,Morally motivated public service: An empirical examination of the moral theory of public service motivation,"Wang, van Witteloostuijn, Heine",2024,International Public Management Journal,LISS panel general
+8UY6NKLH,10.1080/13669877.2022.2128392,journalArticle,Effects of comparative information when communicating personalized risks of treatment outcomes: an experimental study,Vromans et al.,2023,Journal of Risk Research,LISS panel general
+X45YSMMW,10.1186/s12889-024-18669-6,journalArticle,"“R” you getting this? Factors contributing to the public’s understanding, evaluation, and use of basic reproduction numbers for infectious diseases",Vromans et al.,,BMC Public Health,LISS panel general
+F29TUQCV,10.21203/rs.3.rs-5414037/v1,journalArticle,Chiseling the Graph: An Edge-Sculpting Method for Explaining Graph Neural Networks,Wang et al.,,,LISS panel general
+QE7LNRHF,10.2139/ssrn.5274226,journalArticle,Study of the Relationship Between Social Media Sentiment and the Stock Market Herd Effect,Wang,,,LISS panel general
+2URA28N7,10.2139/ssrn.4441744,journalArticle,The Effect of Immigration on the Wage of Natives a Model with Endogenous Labour Supply,"Walsh, Badaoui",,,LISS panel general
+GF2J7AJI,10.31235/osf.io/4bevh_v1,journalArticle,"Identifying Subgroups in Acceptance and Use of Digital Technologies to Support Physical Health: The Role of Economic, Cultural, Social and Personal Capital","Wagenaar, van Egmond, Bierbooms",,,LISS panel general
+4HJHLQ8H,10.3389/frhs.2023.1181532,journalArticle,Postponed healthcare in The Netherlands during the COVID-19 pandemic and its impact on self-reported health,Visscher et al.,,Frontiers in Health Services,LISS panel general
+5NM8S6ZG,10.1016/j.apnr.2024.151781,journalArticle,"Personality characteristics of Dutch nurse anesthetists and surgical nurses when compared to the normative Dutch population, a quantitative survey study",Vermeulen et al.,2024,Applied Nursing Research,LISS panel general
+4DLP5EDX,10.1007/s12428-024-1974-x,journalArticle,Betere zorg,Verkaik,2024,DementieVisie,LISS panel general
+ILEQAU25,10.1111/1475-6765.12593,journalArticle,"Those were the what? Contents of nostalgia, relative deprivation and radical right support",Versteegen,2024,European Journal of Political Research,LISS panel general
+HKZTJ5YE,10.5553/nts/266665532025001,journalArticle,"De strafbeschikking in beweging: van dagvaarden tenzij, naar de strafbeschikking tenzij?",Verschaeren LLM,2025,Nederlands Tijdschrift voor Strafrecht,LISS panel general
+Z6RWZHIY,10.31234/osf.io/kqhf7_v2,journalArticle,Adversity is associated with lower general processing speed rather than executive functioning,"Vermeent, Schubert, Frankenhuis",2025,,LISS panel general
+PJGSFKRS,10.31234/osf.io/a8u47,journalArticle,Inconclusive evidence for associations between adverse experiences in adulthood and working memory performance,Vermeent et al.,,,LISS panel general
+5Z6NPGUN,10.5117/tva2025.2.009.veer,journalArticle,Democratie in woelige tijden,Veersma,2025,Tijdschrift voor Arbeidsvraagstukken,LISS panel general
+2497LZFZ,10.21827/62728264763fd,journalArticle,"Focus, vertrouwen, veerkracht: en andere mentale aspecten van sport en presteren",van Yperen,,,LISS panel general
+5LZ9NP4F,10.1016/j.jvb.2024.104044,journalArticle,Enhancing person-job fit: Who needs a strengths-based leader to fit their job?,van Woerkom et al.,2024,Journal of Vocational Behavior,LISS panel general
+V7R2AR2U,10.1016/j.heliyon.2024.e27610,journalArticle,Explaining uncertainty in women's fertility preferences,"van Tintelen, Stulp",2024,Heliyon,LISS panel general
+ZDVSV9ZI,10.1016/j.puhe.2024.10.023,journalArticle,"Residual loneliness in the Netherlands after the COVID-19 pandemic: An application of the single interrupted time series design with pre-, peri- and post-pandemic observations",van Tilburg,2024,Public Health,LISS panel general
+J4PTJJB9,10.1093/geront/gnae138,journalArticle,Busy Ethic: A Validation of a Popular Concept,"van Solinge, Ekerdt, Henkens",2025,The Gerontologist,LISS panel general
+948VGWDK,10.1111/spc3.12895,journalArticle,Changes in loneliness and coping strategies during COVID‐19,van Scheppingen et al.,2023,Social and Personality Psychology Compass,LISS panel general
+7IS4LWUP,10.56675/wbiha,journalArticle,Werkboek inhoudsanalyse,van Miltenburg,2025,,LISS panel general
+B6YBLQPP,10.31219/osf.io/rjfzn,journalArticle,Werkboek Inhoudsanalyse,van Miltenburg,,,LISS panel general
+HA55NMAB,10.47671/tvg.80.24.095,journalArticle,"Prioriteiten in de bestrijding van antimicrobiële resistentie (AMR): heeft de Europese Unie, voorgezeten door België, stappen gezet op weg naar de Algemene Vergadering van de Verenigde Naties?",Van Laethem,,Tijdschrift voor Geneeskunde,LISS panel general
+XK28LA75,10.1016/j.jvb.2022.103825,journalArticle,In need of opportunities: A within-person investigation of opposing pathways in the relationship between job insecurity and participation in development activities,"Van Hootegem, Grosemans, De Witte",2023,Journal of Vocational Behavior,LISS panel general
+GTAF2JGY,10.1007/s12654-022-0847-2,journalArticle,'Zorg komt niet als water uit de kraan',van Grinsven,2022,Skipr,LISS panel general
+6UFGEDCN,10.3386/w32107,journalArticle,"Keeping Up with the Jansens: Causal Peer Effects on Household Spending, Beliefs and Happiness",van Rooij et al.,2024,,LISS panel general
+QCI9FTYW,10.18174/676536,journalArticle,Kansrijke maatregelen om de ammoniakemissie bij Beter Leven keurmerk 1 ster vleeskuikens te verlagen : Deskstudie naar mogelijkheden om via technische en voer- en managementmaatregelen de emissie van ammoniak te verlagen uit stallen voor vleeskuikens gehouden volgens de criteria van Beter Leven keurmerk 1 ster,van Harn et al.,2024,,LISS panel general
+7JJKDVKW,10.5117/mem2023.1.004.empe,journalArticle,Wat doet je moeder? De invloed van moeders beroepsstatus op de onderwijsuitkomsten van haar kinderen en hoe die zich verhoudt tot vaders invloed,"van Empel, Maas",2023,Mens &amp; Maatschappij,LISS panel general
+X2GAPE3T,10.1055/a-2665-2400,journalArticle,Venous Thrombosis Associated with Different Types of SARS-CoV-2 Vaccines in the Netherlands—Results of the TERA Case-Control Study,van Dijk et al.,,Thrombosis and Haemostasis,LISS panel general
+YPXLNHBD,10.1101/2024.02.21.24301090,journalArticle,Measuring positive health using the My Positive Health (MPH) and Individual Recovery Outcomes Counter (I.ROC) dialogue tools: a panel study on measurement properties in a representative general Dutch population,van Druten et al.,,,LISS panel general
+4S4GE3RD,10.5117/dnk2023.1.005.woud,journalArticle,Wie zijn de vijf flinkste mannen of vrouwen van ons land?,van der Woude,2023,DNK : Documentatieblad voor de Nederlandse kerkgeschiedenis na 1800,LISS panel general
+K4RKSZU4,10.1080/14719037.2024.2392131,journalArticle,"Performance information, expectations and satisfaction with public service delivery in the context of co-production initiatives","van der Voet, van den Bekerom",,Public Management Review,LISS panel general
+FJ56YW8W,10.1016/j.janxdis.2023.102714,journalArticle,"The impact of pre- and post-trauma financial problems on posttraumatic stress symptoms, anxiety and depression symptoms, and emotional support: A prospective population-based comparative study",van der Velden et al.,2023,Journal of Anxiety Disorders,LISS panel general
+L2QY6N3R,10.1111/pcn.13725,journalArticle,The effects of potentially traumatic events on the recovery from pre‐existing anxiety and depression symptomatology and the risk of <scp>PTSD</scp>,van der Velden et al.,2024,Psychiatry and Clinical Neurosciences,LISS panel general
+BYK7LQBJ,10.1016/j.jad.2023.06.042,journalArticle,"The prevalence of anxiety and depression symptoms (ADS), persistent and chronic ADS among the adult general population and specific subgroups before and during the COVID-19 pandemic until December 2021",van der Velden et al.,2023,Journal of Affective Disorders,LISS panel general
+DIHTT9G5,10.1016/j.jad.2025.03.133,journalArticle,"Recent potential traumatic events and high PTSD-symptom levels are not associated with an increase in negative beliefs or expectations about oneself: A prospective, comparative, population-based study",van der Velden et al.,2025,Journal of Affective Disorders,LISS panel general
+ZURJ7IUN,10.1177/00207640221140287,journalArticle,To what extent do post-traumatic mental health and other problems reflect pre-existing problems? Findings from the prospective comparative population-based VICTIMS-study,van der Velden et al.,2023,International Journal of Social Psychiatry,LISS panel general
+68BZ3HK7,10.5117/tva2023.2.009.veld,journalArticle,"Van mogen, naar moeten, naar willen: Thuiswerkbeleid, ervaringen en lessen van de FNV voor, tijdens en na corona",van der Velden,2023,Tijdschrift voor Arbeidsvraagstukken,LISS panel general
+JLHQLRXS,10.18174/579406,journalArticle,Effect van verbredingsactiviteiten op het inkomen in de land- en tuinbouw,"van der Meulen, van Asseldonk, Jager",2022,,LISS panel general
+HWHUPNXD,10.1177/14779714241267739,journalArticle,Do household and childcare task divisions prospectively predict engagement in time-costly continuing education among Dutch working mothers and fathers?,van der Meulen,2025,Journal of Adult and Continuing Education,LISS panel general
+7KG622PN,10.5553/bw/016571942022076002004,journalArticle,COVID-19 en de rally rond de Nederlandse vlag: vertrouwen in de politiek tijdens de eerste golf (maart-mei 2020),"van der Meer, Steenvoorden, Ouattara",2022,Bestuurswetenschappen,LISS panel general
+9DZ6TIP6,10.1016/j.paid.2025.113201,journalArticle,External locus of control as predictor of conspiracy beliefs: A test of main effect and interaction with life dissatisfaction,van der Meulen,2025,Personality and Individual Differences,LISS panel general
+Q8JDYW45,10.1016/j.socscimed.2024.117502,journalArticle,‘No manner of hurt was found upon him’. The role of religiousness in the mental health effect of job insecurity,"van der Meer, van Huizen, Plantenga",2025,Social Science &amp; Medicine,LISS panel general
+3IC97654,10.5553/rdw/138064242023044001004,journalArticle,Recht spreken én schrijven,"van der Bruggen, Pander Maat, van Lent",2023,Recht der Werkelijkheid,LISS panel general
+U9ACHCPW,10.5553/jv/016758502025051004006,journalArticle,DJI en de wetenschap: een duurzame verbintenis met wrijving,"van den Hurk, Jorna",2025,Justitiële verkenningen,LISS panel general
+ENZFTJCD,10.5117/tva2022.3.001.lipp,journalArticle,Benut het talent van alle vrouwen op de Nederlandse arbeidsmarkt,van der Lippe,2022,Tijdschrift voor Arbeidsvraagstukken,LISS panel general
+FGC4E95R,10.1016/j.actpsy.2023.103847,journalArticle,"The General Factor of Personality (GFP) is associated with higher salary, having a leadership position, and working in a social job","van der Linden, Dunkel, Dutton",2023,Acta Psychologica,LISS panel general
+MQ23GILS,10.1080/14616696.2023.2275593,journalArticle,Does the prospect of further sovereignty loss fuel Euroscepticism? A population-based survey experiment,"van den Hoogen, de Koster, van der Waal",2024,European Societies,LISS panel general
+DH8VMQ8G,10.1057/s41599-022-01064-0,journalArticle,Financial wealth and early income mobility,van den Heuvel et al.,,Humanities and Social Sciences Communications,LISS panel general
+9FV95QQA,10.1007/s10433-024-00826-w,journalArticle,Do middle-aged and older people underreport loneliness? experimental evidence from the Netherlands,"van den Broek, Lam, Potente",2024,European Journal of Ageing,LISS panel general
+7HF4QAAX,10.1017/s0144686x25100135,journalArticle,What do middle-aged and older people consider important dimensions of quality of life in later adulthood? Insights from a vignette experiment in the Netherlands,"van den Broek, Hollaar",2025,Ageing and Society,LISS panel general
+XP9NNQQL,10.5117/tva2025.1.002.brak,journalArticle,De nieuwe armoedemeting in Nederland,"van den Brakel, Gidding",2025,Tijdschrift voor Arbeidsvraagstukken,LISS panel general
+VXF3L4PM,10.5553/tvc/0165182x2023002,journalArticle,Rehabilitatiebewijs en de rol van risico- en beschermende factoren in VOG-uitspraken,"van den Berg, van ’t Zand",2023,Tijdschrift voor Criminologie,LISS panel general
+DRB6AD33,10.1017/s147474722200021x,journalArticle,"Trust in pension funds, or the importance of being financially sound","van Dalen, Henkens",2023,Journal of Pension Economics and Finance,LISS panel general
+EMC6ES23,10.1007/s41184-023-2261-7,journalArticle,Onderscheid maken als EBP-coach,van Buren et al.,2024,TVZ - Verpleegkunde in praktijk en wetenschap,LISS panel general
+MF3P67SA,10.3389/fpsyt.2023.1212568,journalArticle,Dutch workers’ attitudes towards having a coworker with mental health issues or illness: a latent class analysis,van Beukering et al.,,Frontiers in Psychiatry,LISS panel general
+HQPC9VF6,10.5117/mem2023.1.002.veen,journalArticle,Socialisatieproces of machtspositie? Een onderzoek naar het relatieve belang van het cultureel kapitaal van de moeder en de vader voor het opleidingsniveau van het kind,"van de Veen, Maas",2023,Mens &amp; Maatschappij,LISS panel general
+J2MFHBII,10.18332/tpc/190617,journalArticle,Financial incentives to stop smoking: Potential financial consequences of different reward schedules,Valentelyte et al.,,Tobacco Prevention &amp; Cessation,LISS panel general
+HW5PF3WA,10.1016/j.socec.2024.102306,journalArticle,‘Update Bias’: Manipulating past information based on the existing circumstances,"Umer, Kurosaki",2024,Journal of Behavioral and Experimental Economics,LISS panel general
+SMSEJQST,10.1007/s11238-023-09957-5,journalArticle,Gender differences in temporal stability and decay in stability of trust,Umer,2024,Theory and Decision,LISS panel general
+SRF6B9GJ,10.1007/s41187-023-1870-7,journalArticle,Waar leiderschap om draait,van Aartsen,2023,Zorgvisie,LISS panel general
+PFN5VD8P,10.61868/njhe.v10i7.154,journalArticle,LIFE LONG LEARNING FOR RESKILLING BY HOUSEHOLDS HEADS TOWARDS RETIREMENT FOR SUSTAINABLE SURVIVAL: HOME ECONOMICS PERSPECTIVE,"Uwameiye, Aluyor",,Nigeria Journal of Home Economics (ISSN: 2782-8131),LISS panel general
+33FY73V9,10.1007/s10663-024-09605-3,journalArticle,Positive and negative health events and trust,"Umer, Li",2024,Empirica,LISS panel general
+JTVLYYMS,10.2139/ssrn.4007903,journalArticle,Stability of Pro-Sociality and Trust Amid the Covid-19: Evidence Based on the Panel Data from the Netherlands,Umer,,SSRN Electronic Journal,LISS panel general
+M8KKDZAX,10.1093/geroni/igae098.2700,journalArticle,AGE AND GENDER IMPACTS ENDORSEMENT OF NOSTALGIA ACROSS SEVEN YEARS,"Turner, Wildschut, Sedikides",2024,Innovation in Aging,LISS panel general
+SGNH3WAN,10.31234/osf.io/fbjr6,journalArticle,The Influence of Social Support Received in Online and Offline Contexts on Satisfaction With Social Support and Satisfaction With Life: A Longitudinal Study,"Trepte, Dienlin, Reinecke",,,LISS panel general
+353I54ZD,10.1177/14789299221124735,journalArticle,Does the Election Winner–Loser Gap Extend to Subjective Health and Well-Being?,"Toshkov, Mazepus",2023,Political Studies Review,LISS panel general
+KH3DUP2H,10.2139/ssrn.4557948,journalArticle,The Effects of COVID-19 on Self-Esteem: Panel Data from the Netherlands,Umer,,SSRN Electronic Journal,LISS panel general
+SBSPATQC,10.1080/02723638.2025.2501456,journalArticle,Do you see it how I see it? Differences in neighborhood perceptions explained by individuals’ socioeconomic characteristics and trust attitudes,"Troost, Manley, van Ham",2025,Urban Geography,LISS panel general
+S8PW6U8M,10.2139/ssrn.5491766,journalArticle,Regional Disparities in Gender Wage Gaps: Evaluating Bhutan's Minimum Wage Policy,"Tobgye, Feeny, Srivastava",,,LISS panel general
+MLLSJ79N,10.5553/tvrrb/187977842024015002002,journalArticle,‘Op mijn verzoek’,"Timmers, van der Woude",2024,"Tijdschrift voor Religie, Recht en Beleid",LISS panel general
+B73IEBL5,10.21275/sr22510204532,journalArticle,Correlation between Personality Traits and Achievement Motivation in Chinese Wushu Athletes,"Thi My Hanh, Minh Tuan",2022,International Journal of Science and Research (IJSR),LISS panel general
+5F76HHTV,10.4324/9781032636702,journalArticle,Remedies in Construction Law,"ter Haar, Ter Haar",,,LISS panel general
+BR2FVSLG,10.1080/15564886.2023.2301307,journalArticle,The Mediating Effects of Extended Family Support and Relationship Change on Romantic Bonding and Support in Romantic Relationship Among Incarcerated Men,"Tadros, Le",,Victims &amp; Offenders,LISS panel general
+NL7XER66,10.1007/s10964-024-02093-5,journalArticle,An Investigation of the Longitudinal Bidirectional Associations Between Interactive Versus Passive Social Media Behaviors and Youth Internalizing Difficulties. A Within-Person Approach,Tibbs et al.,2025,Journal of Youth and Adolescence,LISS panel general
+FYXEVZYJ,10.54254/2753-7048/2024.24357,journalArticle,Does Public Education Promote Gender Equality? Evidence from 8 Countries of Different Income and Religion Levels,Tian et al.,,Lecture Notes in Education Psychology and Public Media,LISS panel general
+GTC8FBSG,10.5117/tvgn2024.1.011.swie,journalArticle,Homopolitiek in Nederland (1966-2023),Swiebel,2024,Tijdschrift voor Genderstudies,LISS panel general
+7G7N8AAI,10.5117/tet2025.2.005.swan,journalArticle,Het Genneps Dialectwoordenboek en de stand van zaken van de dialectlexicografie in Nederland,Swanenberg,2025,Taal en Tongval,LISS panel general
+KWW8DMY6,10.1016/j.envpol.2023.122540,journalArticle,Changes in neighborhood physical and social environments matter for change in mental health: Longitudinal evidence from Dutch panel data,"Sui, Ettema, Helbich",2023,Environmental Pollution,LISS panel general
+EJAGLSHJ,10.4054/demres.2023.49.19,journalArticle,Describing the Dutch Social Networks and Fertility Study and how to process it,Stulp,,Demographic Research,LISS panel general
+Q7P63AL7,10.1016/j.envres.2024.120481,journalArticle,Longitudinal mental health associations of relocation to supportive versus adverse neighborhood environments in the Netherlands,"Sui, Ettema, Helbich",2025,Environmental Research,LISS panel general
+CYR8IGPE,10.1093/law-mpeccol/e801.013.801,journalArticle,Opposition Party,Styliani (Stella),2024,Max Planck Encyclopedia of Comparative Constitutional Law,LISS panel general
+X79QIXTE,10.18174/659601,journalArticle,Het gebruik van pluis in de Nederlandse visserij en aanbevelingen voor vervolgstappen om dit gebruik te reduceren,"Strietman, Klok",2024,,LISS panel general
+P3DMTHPB,10.18174/670518,journalArticle,Wettelijke Audit BasisregistratieTopografie 2023 : resultaten van de vijfde externe audit op de kwaliteit van de BRT,Storm et al.,2024,,LISS panel general
+ZELSJUQU,10.5553/henr/246893352025009001002,journalArticle,Wonen met een beperking – autonomie en participatie centraal bij het recht op wonen volgens het VN-verdrag Handicap,Stolk-Kok,2025,Handicap &amp; Recht,LISS panel general
+TJEB82R5,10.4324/9780367198459-reprw12-1,journalArticle,Collective Nostalgia,"Stefaniak, Wohl",,Collective Nostalgia,LISS panel general
+AZ2LE572,10.5553/pa/259027332024030004013,journalArticle,Niet (alleen) de patiënt centraal!,Spuijbroek,2024,Tijdschrift voor Psychoanalyse &amp; haar toepassingen,LISS panel general
+W8QWAH56,10.1057/s41269-023-00286-7,journalArticle,Minding the political engagement gap: how discrimination and religion impact Dutch voters with an immigrant background,"Spierings, Vermeulen",2024,Acta Politica,LISS panel general
+BQ8H7ELG,10.3389/fpos.2024.1390662,journalArticle,"Our gloomy future and glorious past: societal discontent, national nostalgia and support for populist radical-right parties in the Netherlands","Smeekes, Lubbers",,Frontiers in Political Science,LISS panel general
+9PX2SGUB,10.1161/strokeaha.123.042617,journalArticle,Personality and Risk of Incident Stroke in 6 Prospective Studies,Stephan et al.,2023,Stroke,LISS panel general
+ZAZ665W7,10.1093/geronb/gbae051,journalArticle,Personality and Risk of Arthritis in Six Longitudinal Samples,Stephan et al.,2024,"The Journals of Gerontology, Series B: Psychological Sciences and Social Sciences",LISS panel general
+6RT66WM3,10.1177/19485506231207673,journalArticle,Don’t Drag Me Down: Valence Asymmetry in Well-Being Co-Development in Couples,"Stavrova, Chopik",2025,Social Psychological and Personality Science,LISS panel general
+T8NVEKFF,10.5152/neuropsychiatricinvest.2021.03-08,journalArticle,"Investigation of Anxiety Levels of Inpatients with a Diagnosis of COVID-19 and Depression, Hopelessness, Anxiety, and Perceived Social Support Levels of Their Parents","Söğütlü, Söğütlü",,Neuropsychiatric Investigation,LISS panel general
+GPGEFMBD,10.1007/s10680-023-09677-0,journalArticle,Implications of the Theory of Basic Human Values for the Second Demographic Transition: Interdependence and Individualism in the Era of Self-Fulfillment,Smallenbroek,2023,European Journal of Population,LISS panel general
+NCKBTPSB,10.1007/s42001-024-00275-6,journalArticle,Combining the strengths of Dutch survey and register data in a data challenge to predict fertility (PreFer),Sivak et al.,2024,Journal of Computational Social Science,LISS panel general
+QPJFUZHJ,10.2139/ssrn.4807701,journalArticle,Age and Gender Differences in the Value Development of Dutch Adults in 11 Years of Longitudinal Data,"Smallenbroek, Stanciu",,,LISS panel general
+8UF3979H,10.31219/osf.io/3pqhs,journalArticle,Constructing Schwartz Values Framework using the Rokeach Values Survey: Human Value Measurement in the Longitudinal Internet Survey for Social Sciences,Smallenbroek et al.,,,LISS panel general
+ST24VLZP,10.1016/j.ijid.2024.107048,journalArticle,Who develops long COVID? Longitudinal pre-pandemic predictors of long COVID and symptom clusters in a representative Dutch population,"Slurink, van den Houdt, Mertens",2024,International Journal of Infectious Diseases,LISS panel general
+IYYS7THS,10.1007/s42001-024-00275-6,journalArticle,Combining the strengths of Dutch survey and register data in a data challenge to predict fertility (PreFer),Sivak et al.,2024,Journal of Computational Social Science,LISS panel general
+TX8PY2WF,10.31235/osf.io/xekps,journalArticle,Psychological Barriers for Take-Up of Health Care Benefits and Child Support Benefits in the Netherlands,Simonse et al.,,,LISS panel general
+TAHRB5KP,10.1177/09589287231164343,journalArticle,Psychological barriers to take-up of healthcare and child support benefits in the Netherlands,Simonse et al.,2023,Journal of European Social Policy,LISS panel general
+8HXUBGRZ,10.1111/manc.12485,journalArticle,"Childcare, work from home and the evolution of mental health in times of COVID‐19: Evidence from the Netherlands",Siflinger et al.,2024,The Manchester School,LISS panel general
+UEX7H35L,10.1093/esr/jcad072,journalArticle,Populist partner: the influence of partner characteristics on populist radical right voting,"Sipma, Lubbers, Spierings",2024,European Sociological Review,LISS panel general
+C553NQW3,10.1111/codi.16993,journalArticle,Dissecting the surgeon's personality: cross‐cultural comparisons in Western Europe,Sier et al.,2024,Colorectal Disease,LISS panel general
+3FTJ4NKE,10.1177/10731911221149949,journalArticle,The Predictive Validity of Item Effect Variables in the <i>Satisfaction With Life Scale</i> for Psychological and Physical Health,"Sengewald, Erhardt, Gnambs",2023,Assessment,LISS panel general
+JZCY6FQX,10.1016/j.surge.2025.02.003,journalArticle,Surgeon personality diversity across generations and subspecialties,Sier et al.,2025,The Surgeon,LISS panel general
+MUCW9S2Z,10.38158/kjeus.28.3.2,journalArticle,The impact of the size and the layout of living space on subjective well-being-cases from the UK and South Korea,Shin,2023,Korean Journal of EU Studies,LISS panel general
+GJWBEFXS,10.1111/fire.12409,journalArticle,Does time heal all wounds? Psychological responses to trauma and financial risk‐taking,"Shi, Veld, Yin",2025,Financial Review,LISS panel general
+G5WUZZ6J,10.5040/9781666994629.ch-4,journalArticle,The Relationship between Income Inequality and Economic Growth in Developing Economies,ŞENGÜR,2022,Income Disparity under Welfare and Poverty Dilemma in Emerging Countries,LISS panel general
+5SELAXGR,10.1177/15270025251396496,journalArticle,The Well-Being Value of Sport for Loneliness and Depression,Schoemaker et al.,2026,Journal of Sports Economics,LISS panel general
+NNGCWUF3,10.1080/1369183x.2023.2252993,journalArticle,Who is aging out of place? The role of migrant selectivity in international retirement migration,"Savaş, Henkens, Kalmijn",2024,Journal of Ethnic and Migration Studies,LISS panel general
+YVSFAV6I,10.61190/fsr.v33i2.4067,journalArticle,"Consumer Margin Use: Understanding the Role of Peer Influence, Investment Literacy, and Age","Sanders, Olajide",,Financial Services Review,LISS panel general
+77IWWUPJ,10.5117/tva2024.2.001.sand,journalArticle,Dynamiek op de Nederlandse arbeidsmarkt: De focus op onderbenutting,"Sanders, Smits",2024,Tijdschrift voor Arbeidsvraagstukken,LISS panel general
+8PIDEK4V,10.1080/01402382.2024.2336436,journalArticle,Mainstream partisans’ affective response to (non) cooperation with populist radical right parties,"Russo, Schulze Brock",2025,West European Politics,LISS panel general
+U7D66VUF,10.1093/esr/jcad041,journalArticle,A distaste for insecurity: job preferences of young people in the transition to adulthood,Rouvroye et al.,2024,European Sociological Review,LISS panel general
+68EE423W,10.1016/j.alcr.2023.100562,journalArticle,Life-course insecurity among young adults: Evidence for variation by employment status?,"Rouvroye, Liefbroer",2023,Advances in Life Course Research,LISS panel general
+8VN9HTXI,10.1016/j.enpol.2023.113683,journalArticle,Which (co-)ownership types in renewables are associated with the willingness to adopt energy-efficient technologies and energy-conscious behaviour? Data from German households,"Roth, Lowitzsch, Yildiz",2023,Energy Policy,LISS panel general
+BWSC2HIF,10.1007/s12480-025-2727-y,journalArticle,"‘Het is heftig om te horen, maar het gaat niet om mij'",Rood,2025,Voetenwerk,LISS panel general
+4MHQEL7M,10.3389/frsps.2023.1303157,journalArticle,Ideological predictors of anti-science attitudes: exploring the impact of group-based dominance and populism in North America and Western Europe,"Remsö, Renström",2023,Frontiers in Social Psychology,LISS panel general
+9LJUWYSB,10.1186/s12939-024-02172-w,journalArticle,Quantifying reciprocal relationships between poverty and health: combining a causal loop diagram with longitudinal structural equation modelling,Reumers et al.,,International Journal for Equity in Health,LISS panel general
+P4C3AE72,10.1080/00036846.2023.2257030,journalArticle,Gender norms and the child penalty: evidence from the Dutch bible belt,Rellstab,2024,Applied Economics,LISS panel general
+VZMBEHNW,10.2139/ssrn.4114659,journalArticle,Can Public Policy Increase Paternity Acknowledgment? Evidence from Earnings-Related Parental Leave,"Raute, Weber, Zudenkova",2022,SSRN Electronic Journal,LISS panel general
+3J9HIMGP,10.5117/mem2024.2.004.rast,journalArticle,"Alleenstaande moeder, dubbele rol: Het verschil in effect van opleidingsniveau tussen alleenstaande moeders en moeders met partner op de depressieve symptomen van het volwassen kind","Rast, Maas",2024,Mens &amp; Maatschappij,LISS panel general
+2DV7D9TQ,10.1177/08997640241241323,journalArticle,Why Neighbors Would Help: A Vignette Experiment on Reciprocity in Informal Helping,"Ramaekers, van der Lippe, Derks",2025,Nonprofit and Voluntary Sector Quarterly,LISS panel general
+78T5H5NQ,10.31219/osf.io/zq483,journalArticle,Strategies of Informal Caregivers to Adapt Paid Work,"Raiber, Visser, Verbakel",,,LISS panel general
+WNASSHI3,10.1002/casp.70042,journalArticle,Exploring the Morality of Tax Morale,Puklavec et al.,2025,Journal of Community &amp; Applied Social Psychology,LISS panel general
+8YWVV7WM,10.31235/osf.io/gzft9_v1,journalArticle,Fostering skills and relief: Positive spill-over effects between unpaid caregiving and paid work,Raiber,,,LISS panel general
+R5GVFYGZ,10.36392/actaneerl/2022/19/6,journalArticle,Economisch belang en persoonlijk voorkeur,Pusztai,,Acta Neerlandica,LISS panel general
+RZAY2U32,10.31234/osf.io/f95nb,journalArticle,The ephemeral nature of wording effects,Ponce et al.,,,LISS panel general
+KWVB3VXS,10.1016/j.foodqual.2023.104914,journalArticle,Social class differences in dietary intake are mediated by the relationship between health and taste: Findings from a cross-sectional and longitudinal study,"Pivecka, Kunz, Florack",2023,Food Quality and Preference,LISS panel general
+TP5MVYBD,10.1080/13668803.2024.2443614,journalArticle,Women’s stress during the COVID-19 pandemic in Germany and the Netherlands: a longitudinal perspective on the role of part-time employment and parenthood for different educational groups,Piolatto et al.,,"Community, Work &amp; Family",LISS panel general
+3W468LF5,10.1037/e509082025-001,journalArticle,Dark tetrad personality traits seen in politicians and willingness to vote,Prusik,2023,PsycEXTRA Dataset,LISS panel general
+BK5DHPNV,10.1017/s1755773923000115,journalArticle,Who benefits from the social democratic march to the middle?,Polacko,2023,European Political Science Review,LISS panel general
+XL2QLTCU,10.5553/sjb/056266842023060002006,journalArticle,De Wet Arbeidsbescherming Gezin: verrijking van het stelsel van sociale zekerheid,Piroe,2023,Surinaams Juristenblad,LISS panel general
+NEH95CSX,10.2139/ssrn.4976817,journalArticle,Noncognitive Determinants of Retirement Saving Behavior,"Parise, Peijnenburg",2024,SSRN Electronic Journal,LISS panel general
+C8W95FTK,10.1017/s0007123424000590,journalArticle,"Why Anxious People Lean to the Left on Economic Policy: Personality, Social Exclusion, and Redistribution","Panish, Delton",2025,British Journal of Political Science,LISS panel general
+E7WAGXKX,10.1016/j.socscimed.2025.117676,journalArticle,Loneliness is positively associated with populist radical right support,Peterson et al.,2025,Social Science &amp; Medicine,LISS panel general
+WSA3YF6S,10.2139/ssrn.5366039,journalArticle,The Impact of Working Hours on Innovation: Lessons from the 2018 Korean Working-Hours Reform,"Park, Lee, Kim",,,LISS panel general
+ZN97EJMH,10.1111/1475-6765.12561,journalArticle,Distrusting democrats: A panel study into the effects of structurally low and declining political trust on citizens’ support for democratic reform,"Ouattara, Van Der Meer",2023,European Journal of Political Research,LISS panel general
+4BM7T23P,10.31715/2025.12,journalArticle,Leven met verandering in zee en kustgebieden,Ottens,2025,,LISS panel general
+H3N8EM8J,10.1093/rcfs/cfae011,journalArticle,Trust in Traditional Finance and Consumer Fintech Adoption,"Okat, Paaso, Pursiainen",2025,The Review of Corporate Finance Studies,LISS panel general
+W3IVFVCN,10.64628/ab.uk7v6t3uj,journalArticle,Parental leave reform needs to consider small and medium businesses,"Norman, Banister, Stumbitz",,,LISS panel general
+SVAJXNLF,10.31234/osf.io/6r8y9,journalArticle,"The Link Between Personality, Global, and Domain-Specific Satisfaction Across the Adult Lifespan",Olaru et al.,,,LISS panel general
+UEXJIQS7,10.1111/1468-4446.13099,journalArticle,Politicians' high‐status signals make less‐educated citizens more supportive of aggression against government: A video‐vignette survey experiment,"Noordzij, de Koster, van der Waal",2024,The British Journal of Sociology,LISS panel general
+Y58E4Z7K,10.1080/01402382.2023.2250163,journalArticle,Explaining the educational gradient in trust in politicians: a video-vignette survey experiment,"Noordzij, de Koster, van der Waal",2024,West European Politics,LISS panel general
+IW5XC43E,10.31234/osf.io/awvns,journalArticle,Leisure travel and life satisfaction in a Dutch sample,Nissen et al.,,,LISS panel general
+DIDMN4L9,10.1177/10775595231223657,journalArticle,The Role of Psychopathology and Emotion Regulation in the Intergenerational Transmission of Childhood Abuse: A Family Study,Nimphy et al.,2025,Child Maltreatment,LISS panel general
+RA422QJ2,10.2139/ssrn.4817554,journalArticle,Loud or Quiet Quitting? The Influence of Work Orientations on Effort and Turnover,Nikolova,,SSRN Electronic Journal,LISS panel general
+DBJP8F9T,10.2139/ssrn.5098532,journalArticle,Clustering Dutch Citizens into Behavioural Phenotypes to Understand Green Energy Investment Preferences,Nikoloski et al.,,,LISS panel general
+Y5BAZEZR,10.3310/nihropenres.1115229.1,journalArticle,Short and long-term effects of air pollution on cardiovascular disease events,Nelson,2024,,LISS panel general
+EXLS9D2D,10.21203/rs.3.rs-4767102/v1,journalArticle,"First-year growth trajectories of preterm infants receiving kangaroo mother care, their early life predictors and association with one-year malnutrition",Nel et al.,,,LISS panel general
+BTHX9MVK,10.55248/gengpi.6.0325.12162,journalArticle,Financing the Green Economy: The Role of Financial Institutions in Sustainable Development,"Navya sri, Sainath, Thavva",,International Journal of Research Publication and Reviews,LISS panel general
+GAXG4FCP,10.1101/2024.08.26.24312579,journalArticle,Development and Cross-Validation of a Short Questionnaire to Evaluate Self-Reported Positive Health; A Cross Sectional Panel Study of Structural Validity Among a General Dutch Population,Nahar-van Venrooij et al.,,,LISS panel general
+JR99FY5J,10.1080/01402382.2025.2481546,journalArticle,Nationalism and political support: longitudinal evidence from The Netherlands,"Mußotter, Hjort Rapp",,West European Politics,LISS panel general
+MS9PKQG2,10.1080/10705511.2024.2355579,journalArticle,Joint Effects in Cross-Lagged Panel Research Using Structural Nested Mean Models,"Mulder, Usami, Hamaker",2025,Structural Equation Modeling: A Multidisciplinary Journal,LISS panel general
+8LIKZK8X,10.1177/2192001x251325885,journalArticle,Parenting Stress as a Moderator: Exploring its Role on the Relationship Between Negative Reactivity and Child Mental Health,Morgül,2025,"International Journal of Developmental Science: Biopsychosocial Mechanisms of Change, Human Development, and Psychopathology - Perspectives from Psychology, Neuroscience, and Genetics",LISS panel general
+VT3EBYBQ,10.1017/s1742058x23000140,journalArticle,Confronting Racism of Omission,"Mijs, Herrera Huang, Regan",2024,Du Bois Review: Social Science Research on Race,LISS panel general
+KJBESR7A,10.1080/10705511.2024.2316586,journalArticle,Causal Effects of Time-Varying Exposures: A Comparison of Structural Equation Modeling and Marginal Structural Models in Cross-Lagged Panel Research,Mulder et al.,2024,Structural Equation Modeling: A Multidisciplinary Journal,LISS panel general
+4VXDLYGK,10.36948/ijfmr.2024.v06i04.24466,journalArticle,"A Study on the Relationship Between Attachment Style, Social Anxiety, and Loneliness",-,,International Journal For Multidisciplinary Research,LISS panel general
+H5KNT7II,10.1093/esr/jcad064,journalArticle,"Cultural capital, network resources, and occupational attainment: a panel study on the intragenerational conversion of cultural resources","Meuleman, Kraaykamp",2024,European Sociological Review,LISS panel general
+N5WPRF9U,10.2139/ssrn.4802685,journalArticle,Determinants of Stock Market Participation,"Menkhoff, Westermann",,SSRN Electronic Journal,LISS panel general
+VI48CL7Z,10.29115/sp-2023-0022,journalArticle,Keep the noise down: On the performance of automatic speech recognition of voice-recordings in web surveys,"Meitinger, van der Sluis, Schonlau",2024,Survey Practice,LISS panel general
+SSXE9BNW,10.1016/j.ssresearch.2023.102855,journalArticle,Cultural talk or cultural walk? Highbrow tastes and network quality,"Meuleman, Jæger",2023,Social Science Research,LISS panel general
+5KMJVG7I,10.1111/inm.70093,journalArticle,Measuring Recovery Using the Individual Recovery Outcomes Counter: A Cross‐Sectional Multi‐Center Study on Structural Validity in Dutch Mental Health Care,Metz et al.,2025,International Journal of Mental Health Nursing,LISS panel general
+KMGQSFKL,10.5117/tvar2025.4.002.kran,journalArticle,WODC-rapport Draagvlak voor de legitieme portie,Mellema-Kranenburg,2025,Tijdschrift voor Agrarisch Recht,LISS panel general
+NXLEDCWU,10.1080/17448689.2023.2255695,journalArticle,Trends in forms of civic involvement in the Netherlands between 2008 and 2020,"Meijeren, Lubbers, Scheepers",2023,Journal of Civil Society,LISS panel general
+LXM5UFV9,10.5553/tvp/138820662024027004002,journalArticle,De Hoge Raad geeft de (civiele) vordering benadeelde partij een nieuwe wending,Meijer,2024,Tijdschrift voor Vergoeding Personenschade,LISS panel general
+WB8J262B,10.2139/ssrn.5692222,journalArticle,Incomplete and Endogenous Take-Up of Unemployment Insurance Benefits,"McQuillan, Moore",,,LISS panel general
+F9EWKI88,10.48152/ssrp-ydaf-ss44,journalArticle,Reproduction of 'How Terrorism Does (and Does Not) Affect Citizens’ Political Attitudes: A Meta‐Analysis',Ma,2024,,LISS panel general
+R6NF4Z9E,10.31234/osf.io/6sybe,journalArticle,Co-development of general psychopathology and high-risk personality traits during adolescence,Lynch et al.,,,LISS panel general
+SGKHBGC8,10.1177/08997640251323574,journalArticle,Hop in and Drop Out: How are Changes in the Life Course Related to Changes in Volunteering for Humanitarian Organizations?,"Meijeren, Bekkers, Scheepers",2025,Nonprofit and Voluntary Sector Quarterly,LISS panel general
+B9IW7MBT,10.5553/tvk/1871-41022025021002011,journalArticle,Veilig huis en veilig thuis,"Meijer, Mein",2025,Tijdschrift voor Klachtrecht,LISS panel general
+4MZIQVJD,10.1016/j.paid.2024.112578,journalArticle,Stress-related growth in the early stages of the COVID-19 pandemic: Evidence from a panel study,"Manole, Curșeu",2024,Personality and Individual Differences,LISS panel general
+KKJAS4VZ,10.1111/ssqu.13477,journalArticle,Intergroup Contact Versus Competitive Threat: Does Immigration Change Immigration Votes? Evidence From Switzerland Using Objective Municipality‐Level Panel Data From 2010 to 2020,"Mader, Kuhn, Grossrieder",2025,Social Science Quarterly,LISS panel general
+KU6D345R,10.1037/pspp0000535,journalArticle,Values and stress: Examining the relations between values and general and domain-specific stress in two longitudinal studies.,"Luo, Willroth",,Journal of Personality and Social Psychology,LISS panel general
+KN5SD4BK,10.1111/apps.12510,journalArticle,The permeation of loneliness into the workplace: An examination of robustness and persistence over time,"Lowman, Kessler, Pindek",2024,Applied Psychology,LISS panel general
+8YV7FZK8,10.1111/1468-4446.13078,journalArticle,What do stances on immigrants' welfare entitlement mean? Evidence from a correlational class analysis,Lindner et al.,2024,The British Journal of Sociology,LISS panel general
+RRKAABS9,10.1177/00323217241254711,journalArticle,"How Attitudes on Gender Identity, Sexuality, and Core Populist Radical Right Values Combine in Diverging Ideological Constellations Among Populist Radical Right-Inclined Voters","Linders, Spierings, Dudink",2025,Political Studies,LISS panel general
+73X7UXPM,10.2139/ssrn.4793774,journalArticle,Do ESG Scores Converge Over Time? Empirical Evidence from Listed Us Companies,"Lohmann, Möllenhoff, Lehner",,,LISS panel general
+GCFCDFKQ,10.1080/14616696.2023.2272263,journalArticle,Does informing citizens about the non-meritocratic nature of inequality bolster support for a universal basic income? Evidence from a population-based survey experiment,Lindner et al.,2024,European Societies,LISS panel general
+FB6CKX9Q,10.2139/ssrn.4965382,journalArticle,Evaluating Machine Learning Methods for Predicting Surface Deposits Across Physiographic Regions in Sweden,Lidberg et al.,2024,,LISS panel general
+65AMENZC,10.3389/ijph.2024.1606278,journalArticle,Ideal Weight and Weight Discrepancy: A Study of Life Course Trajectories and Intercohort Change in the Netherlands,Leopold,,International Journal of Public Health,LISS panel general
+MI5Q5VUF,10.31235/osf.io/3e7bq_v1,journalArticle,"Housing Tenure, Housing Satisfaction, and Fertility Intentions in the Nordic Context of the Early 2020s","Li, Carlsson, Nisén",,,LISS panel general
+JCPDS5DY,10.2139/ssrn.4646871,journalArticle,How Do Rationalism and Socialism Influence Pro-Environmental Behaviors? An Eco-Social Man Framework,"li, Zhang, Wen",,,LISS panel general
+AGE7HFXK,10.21203/rs.3.rs-2938300/v1,journalArticle,How Movie-watching Enhanced Subjective Well-being during the COVID-19 Pandemic? —An Explorative Study Based on the Case of Chinese College Students,"Li, Zheng",,,LISS panel general
+P9IY9EEW,10.31219/osf.io/xpft3_v1,journalArticle,Modelling Non-Linear Personality Change Surrounding Transitions: A Review of Statistical Approaches,Levelt et al.,,,LISS panel general
+DY4A4TSB,10.20955/wp.2022.025,journalArticle,Lifetime Work Hours and the Evolution of the Gender Wage Gap,"Leukhina, Vandenbroucke",2022,,LISS panel general
+UHV8XLW8,10.31234/osf.io/fbh7p,journalArticle,Transactional Effects Between Personality and Religiosity,Lenhausen et al.,,,LISS panel general
+EPX24TFG,10.1093/ser/mwad054,journalArticle,"Looking up and down and round and round: a theoretical–empirical, individual-level analysis of income comparisons",Lehr,2024,Socio-Economic Review,LISS panel general
+ZLUKRBIZ,10.1007/s11205-025-03564-3,journalArticle,Socialized to (Dis)trust? A Panel Study into the Origins of Dispositional Institutional Trust,"la Roi, van Alebeek, van der Meer",2025,Social Indicators Research,LISS panel general
+TVLHGL6Y,10.5553/rdw/138064242024045001004,journalArticle,De juridische emancipatie van slachtoffers van criminaliteit,"Kunst, Schot",2024,Recht der Werkelijkheid,LISS panel general
+UFJ7JHEI,10.1016/j.paid.2024.112994,journalArticle,Longitudinal analysis of the relation between changes in human values and social attitudes,"Leijen, van Herk",2025,Personality and Individual Differences,LISS panel general
+E3MKM7TW,10.31219/osf.io/7xqkz,journalArticle,Did COVID-19 Boost Populism? Evidence from Early Superspreader Events,"Lall, Davidson, Hagemeister",,,LISS panel general
+LFTWTSXK,10.1177/0034673x231215275,journalArticle,Explanations for Individual Secularization: Exploring the Effects of Life Course Events on Religious Decline in the Netherlands Between 2009 and 2020,Kregting et al.,2023,Review of Religious Research,LISS panel general
+SWXF7MTS,10.31234/osf.io/82wyq,journalArticle,The Well-Being Costs of Informal Caregiving,"Krämer, Bleidorn",,,LISS panel general
+68A63AMQ,10.31234/osf.io/6a2zw_v1,journalArticle,Informal Care and Personality: Selection and Socialization Effects,"Krämer, Bleidorn",,,LISS panel general
+5UXFEXBV,10.21428/cb6ab371.b2e07721,journalArticle,‘Where is the Justice?’: Unauthorized Migrants’ Perceptions of the Legitimacy of the Dutch Immigration System,Kox,2024,CrimRxiv,LISS panel general
+K9VM2QBG,10.2139/ssrn.4769908,journalArticle,Child Penalties and the Gender Gap in Home Production and the Labor Market,"Koopmans, Lent, Been",2024,SSRN Electronic Journal,LISS panel general
+RBJFNQT9,10.5553/rdw/138064242024045002010,journalArticle,Bouwen aan de toegankelijkheid van het recht in Europa,Kortleven,2024,Recht der Werkelijkheid,LISS panel general
+GX8AZJYR,10.1007/s12508-021-00324-9,journalArticle,Bestaansonzekerheid en regionale gezondheidsverschillen,Kooiker,2022,TSG - Tijdschrift voor gezondheidswetenschappen,LISS panel general
+7TZ8M75S,10.1080/1068316x.2025.2468347,journalArticle,Reporting fraud victimization to the police: factors that affect whether victims report,"Koning, Junger, Veldkamp",,"Psychology, Crime &amp; Law",LISS panel general
+AD3ET7CC,10.1007/s11166-025-09456-8,journalArticle,"Grit, discounting, &amp; time inconsistency","König-Kersting, Trautmann",2025,Journal of Risk and Uncertainty,LISS panel general
+LBXR4Y2G,10.5414/prx00612,journalArticle,Einfluss von sportlicher Aktivität auf die posturographischen Parameter bei jungen Erwachsenen mit älterer Vergleichsgruppe,"Koch, Raschka",2025,Prävention und Rehabilitation,LISS panel general
+TB8YWY7L,10.29115/sp-2024-0017,journalArticle,Data donation of personal physical activity trackers,Kompier et al.,2024,Survey Practice,LISS panel general
+EIT2JQVH,10.5117/antw2024.1.002.kloo,journalArticle,Polarisatie en de Capitoolbestorming,"Kloosterboer, Peels",2024,Algemeen Nederlands Tijdschrift voor Wijsbegeerte,LISS panel general
+XMPD789F,10.31235/osf.io/fdg8t_v4,journalArticle,"Measuring Physical Activity in Older Adults through Data Donation: Consent Rates, Donation Success, &amp;amp; Bias",Keusch et al.,2025,,LISS panel general
+M767L9XU,10.2139/ssrn.5005853,journalArticle,Intertemporal smoothing and intergenerational risk sharing: The impact on objective utility and subjective attractiveness of retirement savings products,Kling et al.,,,LISS panel general
+BE25AE35,10.1038/s44271-023-00034-9,journalArticle,Respondents with more extreme views show moderation of opinions in multi-year surveys in the USA and the Netherlands,"Klein, Stavrova",2023,Communications Psychology,LISS panel general
+BYP5Q9AT,10.29333/ejeph/12781,journalArticle,Differences between self-reports and measurements of weight in a Dutch sample,"Kkeli, Michaelides",2023,European Journal of Environment and Public Health,LISS panel general
+NNFSCK4P,10.1080/14036096.2022.2149617,journalArticle,A Capability Approach to Evaluating well-being and Equality in Housing: Clear Conceptual Difference but Unclear Practical Difference?,Kimhur,2023,"Housing, Theory and Society",LISS panel general
+9FTRJ7EP,10.7759/s44404-025-06652-2,journalArticle,Climate Risk and Retirement Savings,"Kim, Estrada-Mejia, Zeelenberg",2025,Cureus Journal of Business and Economics,LISS panel general
+E4A9776S,10.5553/tfpp/295044302024002003002,journalArticle,De impact van het werken met zedenplegers,"Keulen-de Vos, Sanci",2024,Tijdschrift voor Forensische Psychiatrie en Psychologie,LISS panel general
+7Y9RQ42U,10.1111/caje.70008,journalArticle,“The risks cannot be compensated”: The willingness to donate DNA for science and its relationship with economic preferences,"Karlsson Linnér, Jain",2025,Canadian Journal of Economics/Revue canadienne d'économique,LISS panel general
+6HAAXKG6,10.1111/1468-5973.12422,journalArticle,Divergent shifts in fear of terrorism,Kantorowicz et al.,2023,Journal of Contingencies and Crisis Management,LISS panel general
+FVCNPURE,10.18174/690328,journalArticle,Energiegebruik bij low-chill aardbeien : Teelt van aardbeien in een ETFE kas,"Kempkes, Bac-Molenaar, Raaphorst",2025,,LISS panel general
+FS6BCSFG,10.5117/antw2024.2.007.kemp,journalArticle,Waarom nu? Waarom zo? Materialistische perspectieven op de hedendaagse omgang met sociale categorisatie,Kempen,2024,Algemeen Nederlands Tijdschrift voor Wijsbegeerte,LISS panel general
+95KGF4SE,10.31234/osf.io/3cm6z,journalArticle,Establishing the Construct and Predictive Validity of Brief Measures of Affective Polarization,"Kasper, Schumacher, Bakker",,,LISS panel general
+3AE3GMIN,10.31234/osf.io/gavuw,journalArticle,Help-Seeking Behavior for Mental Health Concerns among Indian young adults,"Jindal, Budhraja, Ghosh",,,LISS panel general
+BQIDDQNQ,10.1177/02654075241248829,journalArticle,Examining short-term and long-term effects of self-esteem on relationship satisfaction using a dyadic response surface analysis,"Jiang, Xu, Qian",2024,Journal of Social and Personal Relationships,LISS panel general
+3GB8JQVN,10.5642/jhummath.wiwl4676,journalArticle,Mathematics,Jongerius,2023,Journal of Humanistic Mathematics,LISS panel general
+RWNHXYIC,10.5465/amproc.2023.11181abstract,journalArticle,Role of Work Ethic in the Work-life Satisfaction Relationship: A Longitudinal Moderation Model,"Jing, Yan",2023,Academy of Management Proceedings,LISS panel general
+BJZM7LLZ,10.1016/j.ssmph.2024.101685,journalArticle,The association between parenthood and health: A comparison of people in same-sex and different-sex relationships,"Jin, Mazrekaj",2024,SSM - Population Health,LISS panel general
+CIK5SC6U,10.1093/esr/jcae041,journalArticle,How the educational level of confidants impacts our political attitudes?,"Jeroense, Spierings, Tolsma",2025,European Sociological Review,LISS panel general
+F6DPB4BZ,10.1002/jcpy.1350,journalArticle,Materialism and life satisfaction relations between and within people over time: Results of a three‐wave longitudinal study,Jaspers et al.,2023,Journal of Consumer Psychology,LISS panel general
+8SWBPWQN,10.2139/ssrn.5116186,journalArticle,Social Media Influencers and Stock Market,"Jang, JUN",,,LISS panel general
+5ZSEW4F5,10.32920/25418173.v1,journalArticle,Cybersecurity Behavior During COVID-19 and the Impact of Policy Awareness and Demographics on Information Security Behavior and Its Determinants,Jalali,,,LISS panel general
+RD7LRUN9,10.1080/01402382.2021.2017612,journalArticle,Political participation profiles,"Jeroense, Spierings",2023,West European Politics,LISS panel general
+QVP5ZMYL,10.31234/osf.io/8dq4x_v3,journalArticle,Intuitive thinking is associated with stronger belief in physiognomy and confidence in the accuracy of facial impressions,Jaeger et al.,,,LISS panel general
+TS8TZ7SW,10.1111/padr.12620,journalArticle,Societal Pessimism and the Transition to Parenthood: A Future Too Bleak to Have Children?,"Ivanova, Balbo",2024,Population and Development Review,LISS panel general
+DFIDB74Z,10.21070/ups.7882,journalArticle,Relationship Between Self-Esteem and Psychological Well-Being With Loneliness Among College Students in Sidoarjo,"Indriyani, Fahmawati",,,LISS panel general
+FZXJLAV7,10.5117/go2023.2.002.huls,journalArticle,Self-efficacy en netwerkgedrag onder werkzoekenden: De rol van werkloosheidsstigma en het zoeken van hulpbronnen en uitdagingen,"Hulshof, Le Blanc",2023,Gedrag &amp; Organisatie,LISS panel general
+5ELBAGTT,10.54254/2753-7048/13/20230917,journalArticle,Investigating on the Relationship Between Social Media Use and Adolescent Loneliness,Huang,,Lecture Notes in Education Psychology and Public Media,LISS panel general
+TL9XWMUV,10.1016/j.electstud.2024.102868,journalArticle,"The populist impulse: Cognitive reflection, populist attitudes and candidate preferences",Hunter,2024,Electoral Studies,LISS panel general
+5EIFYKRQ,10.1016/j.jeconom.2022.01.004,journalArticle,Identification of unobserved distribution factors and preferences in the collective household model,Hubner,2023,Journal of Econometrics,LISS panel general
+DTKF86LZ,10.54097/hbem.v14i.8927,journalArticle,An Empirical Study on the Interconnections between Money Supply and Housing Price,Huang,,"Highlights in Business, Economics and Management",LISS panel general
+DADSC29T,10.31219/osf.io/krfmu_v1,journalArticle,The past that ties us together: Nostalgia strengthens social networks,"Huang, Chang",,,LISS panel general
+3W7YFUSG,10.31219/osf.io/3vksb,journalArticle,Does Valuing Happiness Lead to Well-Being?,Huang,,,LISS panel general
+SYSUP8RB,10.1177/19485506251324692,journalArticle,Friends as Tools: Exploring the Role of Dispositional Greed in Social Relationships,"Hoyer, Zeelenberg, Breugelmans",,Social Psychological and Personality Science,LISS panel general
+KMSDJL6X,10.2139/ssrn.5105982,journalArticle,The Influence of Personality Traits and Demographic Factors on Cryptocurrency Investment Decisions,"Honold, Oh",,,LISS panel general
+2MDCR6HG,10.1002/ejsp.3132,journalArticle,Involvement as a Polarizing Factor?—A Comprehensive Multi‐Method Analysis across Representative Datasets,Hoffstadt et al.,2025,European Journal of Social Psychology,LISS panel general
+6QW4ARWX,10.31219/osf.io/g7nry,journalArticle,Nostalgia and Health: A Longitudinal Network Analysis of Different Nostalgic Experiences,"Huang, Uricher",,,LISS panel general
+QQF4LN2V,10.1016/j.janxdis.2024.102963,journalArticle,Epidemiology of DSM-5 PTSD and ICD-11 PTSD and complex PTSD in the Netherlands,Hoeboer et al.,2025,Journal of Anxiety Disorders,LISS panel general
+A58B39JQ,10.2139/ssrn.4338447,journalArticle,Economies of Scope in Data Aggregation: Evidence from Health Data,Höcük et al.,2023,SSRN Electronic Journal,LISS panel general
+NXDPQQHE,10.2196/preprints.41479,journalArticle,The Adoption of a COVID-19 Contact-Tracing App: Cluster Analysis (Preprint),Hengst et al.,,,LISS panel general
+GRPT2K79,10.28937/978-3-7873-3734-7,journalArticle,Vorlesungen über die Philosophie der Kunst. Anhang. Editorischer Bericht und Anmerkungen,Hegel,2023,,LISS panel general
+DGUZLLGW,10.24078/onco.1970.1.27651,journalArticle,"‘Zorg voor balans tussen werk, thuis en jezelf’",Hensbroek,2024,Medische Oncologie,LISS panel general
+H2U7C5PK,10.31234/osf.io/47sah,journalArticle,Partial credit trees meet the partial gamma coefficient for quantifying DIF and DSF in polytomous items,Henninger et al.,,,LISS panel general
+ISD4RXIB,10.1080/01402382.2022.2087395,journalArticle,"Does affective polarisation increase turnout? Evidence from Germany, The Netherlands and Spain","Harteveld, Wagner",2023,West European Politics,LISS panel general
+HGMW8AFE,10.17549/gbfr.2022.27.5.115,journalArticle,Does stock influencer on social media and financial well-being affect the stock market participation of the young generations during the Covid-19 pandemic?,Handranata et al.,2022,GLOBAL BUSINESS FINANCE REVIEW,LISS panel general
+7QVBDYHW,10.5152/rss.2024.24025,journalArticle,Relationship Between Sports Life Satisfaction and Life Commitment,"Han, Siner, Dursun",,Research in Sports Science,LISS panel general
+DEWXCYCE,10.1080/09585192.2024.2429125,journalArticle,"Fueling creativity: HR practices, work engagement, personality, and autonomy",Gürbüz et al.,2024,The International Journal of Human Resource Management,LISS panel general
+XDFUDJR3,10.56028/aehssr.5.1.227.2023,journalArticle,Social Networks and Political Group Participation: The Chain Mediation Effect of Social Participation and Intrinsic Political Efficacy,Hao,,"Advances in Education, Humanities and Social Science Research",LISS panel general
+3Y8Q6743,10.31234/osf.io/erxf5,journalArticle,Context-Dependent Shifts in Self-Regulatory Personality Processes During COVID-19: Changes in Control Predict Dynamic Shifts in Goal Reengagement Capacity,Hamm,,,LISS panel general
+VJRIYI6J,10.1108/cdi-11-2023-0393,journalArticle,“Follow the leader”: how inclusive leaders inspire followers to perform well through strengths use,Gürbüz et al.,2024,Career Development International,LISS panel general
+XIKLXIRW,10.3389/fpsyg.2023.1188728,journalArticle,Sustainable employability and work engagement: a three-wave study,Gürbüz et al.,,Frontiers in Psychology,LISS panel general
+BVDWR79N,10.1007/s44192-022-00025-y,journalArticle,"COVID-19 and its impact on mental health as a function of gender, age, and income","Gulati, Nanda, Hora",,Discover Mental Health,LISS panel general
+42GHAZX2,10.2139/ssrn.4935163,journalArticle,Narrow Framing in Risk Aversion Experiments: Further Evidence from a Wide Replication,"Gu, Walker, Yoo",,,LISS panel general
+HLMWX8ML,10.1177/08902070231213805,journalArticle,The factor structure of Big Five personality trait measures at the between- and within-person levels,Grosz,2024,European Journal of Personality,LISS panel general
+3VLW6VSW,10.5117/thg2024.4.006.groe,journalArticle,Heeft Zuidoost-Utrecht er wel of geen tabak van?,Groeneveld,2024,Tijdschrift voor Historische Geografie,LISS panel general
+PYUQLKMA,10.1016/j.alcr.2025.100671,journalArticle,Gendered life-course trajectories of childcare and informal care in the Netherlands,"Güneyli, Begall, Verbakel",2025,Advances in Life Course Research,LISS panel general
+XWEDRLX3,10.1080/21582041.2022.2155867,journalArticle,Does the COVID-pandemic affect the educational and financial inequality in weekly sport participation in the Netherlands?,"Grubben, Hoekman, Kraaykamp",2023,Contemporary Social Science,LISS panel general
+ZV2EXZ6K,10.1111/aphw.70027,journalArticle,"Physical activity, health, and life satisfaction: Four panel studies demonstrate reciprocal effects","Groß, Kohlmann",2025,Applied Psychology: Health and Well-Being,LISS panel general
+HT7TG6I2,10.4054/demres.2025.52.24,journalArticle,"Examining the relationships between education, coresidential unions, and the fertility gap by simulating the reproductive life courses of Dutch women","Granholm, Gauthier, Stulp",2025,Demographic Research,LISS panel general
+UEYTKDGZ,10.21511/ee.16(1).2025.09,journalArticle,Sustainable economic goals based on determinants of resource productivity in the Netherlands and Hungary,"Géza Kálmán, Vasa, Malatyinszki",2025,Environmental Economics,LISS panel general
+75TJV8J5,10.5553/bw/016571942024078004006,journalArticle,Gluren bij de buren: hoe waarderen Nederlandse en Vlaamse gemeenteraadsleden diverse vormen van burgerparticipatie?,"Goutry, De Smedt, Wagenaar",2024,Bestuurswetenschappen,LISS panel general
+MRCBA5RU,10.2139/ssrn.4839335,journalArticle,Do All Women Shy Away from Competition? Competitive Preferences Among Dutch and Non-Western Females in the Netherlands,"Gokdemir, Dumludag, Yorulmaz",,,LISS panel general
+4EST7HRD,10.1177/19485506231167020,journalArticle,When Paying Is (Even More) Painful: Personality-Based Heterogeneity in Consumption Responses to Economic Hardship,"Gladstone, Masters-Waage",2024,Social Psychological and Personality Science,LISS panel general
+SCPQ7Q9L,10.1007/s12503-023-1647-x,journalArticle,Restless legs syndrome,Geurkink,2023,TvPO,LISS panel general
+FTMCELC6,10.1098/rsos.230988/v2/response1,journalArticle,"Author response for ""A data-driven approach shows that individuals' characteristics are more important than their networks in predicting fertility preferences""",Gert Stulp et al.,2023,,LISS panel general
+4KZV3C8Q,10.1007/s10964-023-01805-7,journalArticle,Perceived Neighborhood Safety and Depressive Symptoms: The Role of Perceived Neighborhood Cohesion and Perceived Control,"Gepty, Lambert, Ialongo",2023,Journal of Youth and Adolescence,LISS panel general
+P6AZCIDJ,10.5117/mem2024.2.003.geen,journalArticle,"Van vertrouwen naar actie: Een kwantitatief onderzoek naar de relatie tussen politiek vertrouwen, een persoonlijk verantwoordelijkheidsgevoel en politieke participatie onder jongeren",Geenen,2024,Mens &amp; Maatschappij,LISS panel general
+I8UIGJD5,10.1177/03611981231185141,journalArticle,Identifying the Nature of Travel by Different Transport Modes as Consummatory or Instrumental,Fu,2024,Transportation Research Record: Journal of the Transportation Research Board,LISS panel general
+UWNCG3D4,10.1007/s00199-022-01421-9,journalArticle,An algebraic approach to revealed preference,"Freer, Martinelli",2023,Economic Theory,LISS panel general
+AURXZPEL,10.1016/j.irfa.2023.102673,journalArticle,Basic debt literacy and debt behavior,"Galariotis, Monne",2023,International Review of Financial Analysis,LISS panel general
+I8Z6MMBD,10.1177/00377686241260197,journalArticle,What can women in classical sociology teach us about contemporary sociology of religion?,FURSETH,2024,Social Compass,LISS panel general
+LARKB76A,10.1093/oep/gpaf015,journalArticle,"You’ll never walk alone: unemployment, social networks and leisure activities","Filomena, Picchio",2025,Oxford Economic Papers,LISS panel general
+L45Q9LHN,10.2139/ssrn.4625456,journalArticle,"You'll Never Walk Alone: Unemployment, Social Networks and Leisure Activities","Filomena, Picchio",,SSRN Electronic Journal,LISS panel general
+V7KJIH4C,10.3386/w34231,journalArticle,Happier at Work? The Impact of Working at an Employee-Owned Firm and Working from Home on Job Satisfaction,"Freeman, Xu",2025,,LISS panel general
+KNU72FN5,10.2139/ssrn.5051180,journalArticle,A machine learning ensemble approach to predict financial markets manipulation,"Franus, Marchese, Payne",2024,,LISS panel general
+F222Y2I6,10.1177/00846724251321011,journalArticle,Religion and health in the Netherlands: Disentangling underlying pathways,"Fortuin, Kregting",,Archive for the Psychology of Religion,LISS panel general
+VHFL2MBZ,10.1086/736550,journalArticle,Making time to be informed: The child penalty in political news consumption,"Ferrín Pereira, Garcia Albacete, Sánchez-Vítores",,The Journal of Politics,LISS panel general
+UQ4WH3IW,10.1080/14616696.2023.2271982,journalArticle,Subjective financial insecurity and support for European unification,"Fernández, Teney",2024,European Societies,LISS panel general
+VTN2LJ26,10.21203/rs.3.rs-3250666/v1,journalArticle,Assessing the Impact of Socioeconomic Status on Incidental Lung Nodules at an Urban Safety Net Hospital,Fernandes et al.,,,LISS panel general
+9Y9I3B7P,10.1177/13684302241248001,journalArticle,Effects of refugee settlement on citizens: A prospective longitudinal study of associations between perceived intergroup threat and mental health,Feddes et al.,2025,Group Processes &amp; Intergroup Relations,LISS panel general
+P2WQ83H6,10.2139/ssrn.4898823,journalArticle,Calibration of risk aversion to real pension asset allocation,"Falden, Steffensen",,,LISS panel general
+IU3S9C8H,10.29152/koiks.2023.54.4.613,journalArticle,Relationship between Investment Experience and Welfare Attitudes in Korean Society: Focusing on the Insufficiency of Labor Income and the Importance of Investment Income,f,2023,Korea Observer - Institute of Korean Studies,LISS panel general
+BJ2ALMBU,10.1007/s12440-023-00197-1,journalArticle,"Relatie tot zichzelf, de baby, anderen en het systeem: een narratieve analyse van de overgang naar het ouderschap voor jonge moeders in pleegzorg",Ethier,2023,Gezinstherapie Wereldwijd,LISS panel general
+DYESBFAE,10.1037/t90357-000,journalArticle,Dispositional Greed Scale–Spanish Version,"Estrada-Mejia, Zeelenberg, Breugelmans",2023,PsycTESTS Dataset,LISS panel general
+2JBS3WMT,10.21203/rs.3.rs-5982161/v1,journalArticle,"Global burden of mental disorders in 204 countries and territories, 1990 - 2021: results from the global burden of disease study 2021",Fan et al.,2025,,LISS panel general
+KXC5VD4N,10.1186/s40359-023-01118-1,journalArticle,Empirical validation study and psychometric evaluation of the properties of the populist attitudes scale for the portuguese population,"Falcão, Jalali, Costa",,BMC Psychology,LISS panel general
+NZCNU82K,10.1111/spsr.12561,journalArticle,Political support through representation by the government. Evidence from Dutch panel data,Erhardt,2023,Swiss Political Science Review,LISS panel general
+GNF26MIC,10.31219/osf.io/yshkt,journalArticle,Who's Afraid of Policy Experiments?,Dur et al.,,,LISS panel general
+T8VWG8U8,10.1371/journal.pone.0288711,journalArticle,Studying item-effect variables and their correlation patterns with multi-construct multi-state models,"Erhardt, Gnambs, Sengewald",,PLOS ONE,LISS panel general
+24MEY5WL,10.1177/19485506231169811,journalArticle,No Evidence for Transactional Effects Between Religiosity and Self-Esteem in a Secular Country,Entringer et al.,2024,Social Psychological and Personality Science,LISS panel general
+TEZ7Y6DX,10.22605/rrh7185,journalArticle,COVID-19 impact on New Zealand general practice: rural-urban differences,"Eggleton, Bui, Goodyear-Smith",,Rural and Remote Health,LISS panel general
+PWTS7U6C,10.31219/osf.io/yshkt,journalArticle,Who's Afraid of Policy Experiments?,Dur et al.,,,LISS panel general
+4NZW7IK3,10.2139/ssrn.5099500,journalArticle,"Trust, Risk, and Ethnic Discrimination in a Binary Trust Game","Dumludag, Gokdemir, Yorulmaz",,,LISS panel general
+9V6SAIBL,10.5553/ab/0165-13312022102004006,journalArticle,Mediators weten elkaar nog niet te vinden,Droogleever Fortuyn,2022,Advocatenblad,LISS panel general
+DL5MQ8CU,10.2139/ssrn.4114548,journalArticle,Skewness Expectations and Portfolio Choice,"Drerup, Wibral, Zimpelmann",,SSRN Electronic Journal,LISS panel general
+5G65EXK3,10.21203/rs.3.rs-4804898/v1,journalArticle,Loneliness and long-term health-related quality of life: A latent class analysis among middle-aged and older Australian women,Ding et al.,,,LISS panel general
+F7U3H7LV,10.5553/menm/138762362024027004001,journalArticle,"Over tacit collusion tussen banken, killer acquisitions en het verband daartussen",Drijber,2024,Markt en Mededinging,LISS panel general
+MMRNKSMG,10.1007/s11482-023-10218-4,journalArticle,Part-time Parental Leave and Life Satisfaction: Evidence from the Netherlands,"Dillenseger, Burger, Munier",2023,Applied Research in Quality of Life,LISS panel general
+XMS2J2VH,10.2139/ssrn.4834726,journalArticle,Everything in Moderation: Separating State Dependence from Unobserved Heterogeneity between Alcohol and Employment,Deza,,,LISS panel general
+VQ8UL2HW,10.31219/osf.io/zxjcn,journalArticle,Stability and Change in Political Trust: Evidence and implications from six panel studies,"Devine, Valgarðsson",,,LISS panel general
+9H3IE74U,10.1002/hec.4614,journalArticle,Mental health over the life course: Evidence for a U‐shape?,"Dijk, Mierau",2023,Health Economics,LISS panel general
+ZZTI9HNW,10.4054/mpidr-wp-2023-001,journalArticle,Re-partnering and single mothers' mental health and life satisfaction trajectories,"Dierker, Kühn, Myrskylä",2023,,LISS panel general
+MG98A9SV,10.21825/gt.96143,journalArticle,Onheil afwerende figuren op Gentse gebouwen - Deel 6. ‘Onze’ draak op het Belfort: DE Gentse draak,Devriese,,Ghendtsche Tydinghen,LISS panel general
+7MFJPMS9,10.1093/esr/jcae047,journalArticle,Brittle bridges: ethnic segregation across and within civic organizations,"Dederichs, Wiertz",2025,European Sociological Review,LISS panel general
+2462SA89,10.63379/72ax3993,journalArticle,Een uitgestelde keuze voor een vakgebied: Motieven voor het leraarschap bij een brede pedagogische lerarenopleiding,"Dekker, Snoek, Fokkens-Bruinsma",,Tijdschrift voor Lerarenopleiders,LISS panel general
+N7RT9FDC,10.2139/ssrn.4589810,journalArticle,The Effects of Hype and Social Preferences on Crypto Investing,Degryse et al.,2024,SSRN Electronic Journal,LISS panel general
+W8GUQ6UB,10.2139/ssrn.4411343,journalArticle,"Sustainable Investments: One for the Money, Two for the Show",Degryse et al.,,SSRN Electronic Journal,LISS panel general
+55ZGWB3P,10.21827/tr.66.1.8-26,journalArticle,Leren lezen. Godsdienstpedagogische richtingwijzers voor het lezen van de Bijbel met jongeren,De With,,Theologia Reformata,LISS panel general
+7FBSE2Y3,10.2139/ssrn.5466672,journalArticle,Work Meaning and Fair Wages,De Schouwer et al.,,,LISS panel general
+GZFFKG5B,10.21825/em.94654,journalArticle,Een feestelijke polyfonie van moraalwetenschappen: een vooruitblik naar aanleiding van de 60ste verjaardag van de opleiding Moraalwetenschappen aan de Universiteit Gent,De Proost,,Ethiek en Maatschappij,LISS panel general
+II844MCA,10.1111/jmcb.70021,journalArticle,Heterogeneity and the Macro‐Economic Effects of Changes in Loan‐to‐Value Limits,"DE VEIRMAN, JONG",2025,"Journal of Money, Credit and Banking",LISS panel general
+4XPQLRLU,10.1007/s11205-023-03256-w,journalArticle,Who Cares? Issue Salience as a Key Explanation for Heterogeneity in Citizens’ Approaches to Political Trust,de Blok,2024,Social Indicators Research,LISS panel general
+32JCQ5DD,10.20542/2307-1494-2023-2-25-41,journalArticle,Vote for aid? How economic interaction with the United States affects countries’ voting patterns at the UN General Assembly,Davydov,2023,Pathways to Peace and Security,LISS panel general
+NMG5XPG3,10.1093/oxfordhb/9780197608494.013.30,bookSection,"Familial Roles, Responsibilities, and Solidarity in Diverse African Societies","Evans, Diop, Kébé",,The Oxford Handbook of the Sociology of Africa,LISS panel general
+6MIT8CGJ,10.2307/j.ctv32r02nx.12,bookSection,Een geïntegreerd voedselbeleid voor een duurzame toekomst,De Meyer,2023,Tot de bodem,LISS panel general
+KVRLKIMC,10.1017/9781108903011.022,bookSection,Strengths and Weaknesses of Microprudential Stress Testing for Financial Institutions,Cumming,2022,Handbook of Financial Stress Testing,LISS panel general
+XK9WKRAP,10.4324/9781003393368-12,bookSection,Singlehood,Avilés,2024,Subjective Well-Being and Life Satisfaction,LISS panel general
+WAVLTAD5,10.1596/1813-9450-10817,book,Simulating Welfare Impacts of Changes in the Monthly Social Allowance Scheme and Heating Allowances in Bulgaria,"Robayo-Abril, Cabrera",2024,,LISS panel general
+RR2UE98T,10.33119/978-83-8030-677-6_329-360,bookSection,Influence of demographic and socioeconomic factors on health in the context of labour market operation,Lewandowska et al.,2024,Report of the SGH Warsaw School of Economics and the Economic Forum 2024,LISS panel general
+3BB9QCCD,10.4324/9781003376682-3,bookSection,Open Access: Hate Hurts: Exploring the Impact of Online Hate on LGBTQ+ Young People,Keighley,2023,LBGTQ+ Crime and Victimization,LISS panel general
+EDBDQV5A,10.1093/oso/9780197692851.003.0004,bookSection,Explaining Government Intervention in Content Moderation,Gorwa,2024,The Politics of Platform Regulation,LISS panel general
+8IFZ9UGI,10.1007/978-3-031-48695-1_4,bookSection,Life and Job Satisfaction in Parallel,"Czarnecki, Vargas Chanes",2023,Quality of Life in Asia,LISS panel general
+3MQLK537,10.1007/978-3-031-33390-3,book,Applied Statistical Learning,Schonlau,2023,,LISS panel general
+WN8IGWCM,10.7767/9783205215950.391,bookSection,Wahlkampf,"Partheymüller, Huber",2022,Das Politische System Österreichs,LISS panel general
+HCUYI9A4,10.4324/9780429199936-8,bookSection,Three tales of welfare chauvinism,Norocel,2024,The Nordic Populist Radical Right,LISS panel general
+88AFNU36,10.1093/oso/9780197665312.003.0006,bookSection,Cut from the Same Cloth,Nichols,2024,Manufacturing Catastrophe,LISS panel general
+B6ASG3K7,10.1007/978-3-658-48512-2_9,bookSection,Der Einfluss von mobilitätsbezogenen Arbeitsbedingungen und interessierter Selbstgefährdung auf das Wohlbefinden und das Engagement von Geschäftsreisenden – Studie 1,Kraus,2025,Gesundheitspsychologie,LISS panel general
+D85877RV,10.1332/policypress/9781447357025.003.0002,bookSection,Studying welfare attitudes,Sundberg,2024,Mapping Welfare Attitudes in East Asia,LISS panel general
+39T8YH9F,10.4324/9781003089612-6,bookSection,In their own words,"Powney, Graham-Kevan",2022,Domestic Violence Against Men and Boys,LISS panel general
+EIY58HSR,10.1007/978-3-658-41728-4_26,bookSection,Netherlands,"Pleizier, de Roest",2023,Churches Online in Times of Corona,LISS panel general
+E963ZINT,10.1007/978-3-031-09905-2_7,bookSection,"Political Participation of Greek Youth: Exploring Rural, Semi-Urban and Urban Disparities","Petropoulou, Papadaki, Kalogeraki",2022,Youth Political Participation in Greece: A Multiple Methods Perspective,LISS panel general
+GNRBY9I7,10.2307/jj.2354066.3,bookSection,FOREWORD,"Olsen, Bhatt",2023,Helping Yourself Help Others,LISS panel general
+XT9PMI3L,10.14361/9783839421772-012,bookSection,„Dissonantes Kulturerbe im Spiegel der Kunst“: Bericht zur Gastdozentur am Frankreichzentrum der Universität des Saarlandes mit Anbindung ans Institut für Kunstgeschichte,Müller,2025,Jahrbuch des Frankreichzentrums,LISS panel general
+9NYC2JTU,10.4324/9781003324638-21,bookSection,"Self-consciousness, objectivity and practical knowledge",van Miltenburg,2023,Reading Rödl,LISS panel general
+66W9PPZU,10.1332/policypress/9781529221350.003.0010,bookSection,Financial Evaluation and the Future of Insurance Society,van der Heide,2023,Dealing in Uncertainty,LISS panel general
+W9V4HSLE,10.4324/9781003401261-20,bookSection,Social Connections in Later Life,"Strom, Strom",2024,Mental Health and Relationships from Early Adulthood through Old Age,LISS panel general
+BJHV2ZCE,10.51202/9783181024102-21,bookSection,Transformation im Kontext von elektrifizierten Antrieben – Eine strategische Mehrebenenanalyse,Römermann,2023,Gießtechnik im Motorenbau 2023,LISS panel general
+QCW83VKY,10.1145/3555009.3555017,conferencePaper,What can we learn from recommendations of early-career engineers? Assessing computing and software engineering education using a career monitoring survey,"Hynninen, Knutas, Hujala",2022,Proceedings of the 2022 Conference on United Kingdom &amp; Ireland Computing Education Research,LISS panel general
+TRGCTWMT,10.1007/978-3-031-17299-1_300863,bookSection,Crime Risk Perceptions,,2023,Encyclopedia of Quality of Life and Well-Being Research,LISS panel general
+GIIRR5BM,10.1007/978-3-031-17299-1_300852,bookSection,Creative Activities,,2023,Encyclopedia of Quality of Life and Well-Being Research,LISS panel general
+CHABEZS3,10.1007/978-981-96-5186-3_6,bookSection,"Comparative Risk Assessment and Systematic Analysis for Global, Regional and National Attributable Burden to Major Risk Factors",Yang,2025,Commentary on the Global Burden of Disease Study,LISS panel general
+94JWBHHK,10.4324/9781003398486-28,bookSection,A Beautiful Passing,van der Stelt,2025,Routledge International Handbook of Queer Death Studies,LISS panel general
+REJUI45U,10.4324/9781003653073-19,bookSection,Measuring Depression With Relation to Self-Esteem in Adolescents During Post-COVID-19 Pandemic,"Thomas, Nagasundaram",2025,Post-Pandemic World Order,LISS panel general
+VWY94YIN,10.5937/isae25025c,conferencePaper,MotiVation Factors in Video GaMes For PredictinG liFe satisFaction in a Pre-adolescent rural PoPulation,"Ćosić, Ivanović",,ISAE 2025 Proceedings - zbornik radova,LISS panel general
+LZFG3YCK,10.1016/b978-0-443-28993-4.00019-6,bookSection,Improving innovative product development: Leveraging data mining for customer knowledge management,Zhan,2024,Reference Module in Social Sciences,LISS panel general
+WY8I3RUV,10.64076/iedc251119.11,conferencePaper,Parenthood. Child–parent relationships,Sachko,2025,"Proceedings of the International Scientific Conference ""Innovations and Prospects for the Development of Modern Science""",LISS panel general
+8HKV4Z74,10.1007/s11764-024-01641-z,journalArticle,Prevalence and determinants of sleep problems in cancer survivors compared to a normative population: a PROFILES registry study,David et al.,,Journal of Cancer Survivorship,LISS panel general
+KZ8A8K9S,10.24135/afl.v13i.699,journalArticle,"GEOPOLITICS, UNCERTAINTY, AND CRYPTOCURRENCY: A LOVE TRIANGLE GONE WRONG",Dagher et al.,,Applied Finance Letters,LISS panel general
+NNUBA7UN,10.1257/mic.20200220,journalArticle,Togetherness in the Household,"Cosaert, Theloudis, Verheyden",2023,American Economic Journal: Microeconomics,LISS panel general
+QYP2EP74,10.31235/osf.io/x4ku2,journalArticle,Assessing Mobile Instant Messenger Networks with Donated Data,Corten et al.,,,LISS panel general
+397MA5SQ,10.52734/rpcv9443,journalArticle,Missed opportunities to improve mental health care,Cuijpers,2025,Tidsskrift for Norsk psykologforening,LISS panel general
+UCRJVMVG,10.1159/000541499,journalArticle,Validation of the 40-Item and 24-Item Short Version of the Person-Centred Obesity Care Instrument for Patients Living with Obesity,Crompvoets et al.,,Obesity Facts,LISS panel general
+BG95T7QW,10.1111/hex.13954,journalArticle,Perceived weight stigma in healthcare settings among adults living with obesity: A cross‐sectional investigation of the relationship with patient characteristics and person‐centred care,Crompvoets et al.,2024,Health Expectations,LISS panel general
+X9UWBPVS,10.1093/intqhc/mzae078,journalArticle,The relationship between person-centred care and well-being and satisfaction with care of patients living with obesity,Crompvoets et al.,2024,International Journal for Quality in Health Care,LISS panel general
+4CQ2DLQX,10.1111/ecca.12448,journalArticle,Parental Childcare with Process Benefits,"Cosaert, Hennebel",2023,Economica,LISS panel general
+N26JGE6C,10.26481/umarof.2024010,journalArticle,Schoolverlaters tussen onderwijs en arbeidsmarkt 2023,"Cobben, Huijgen",2024,,LISS panel general
+XT52NFG6,10.31234/osf.io/tnea8,journalArticle,Causal Latent Class Analysis with Distal Outcomes: A Modified Three-Step Method Using Inverse Propensity Weighting,"Clouth, Lê, Vermunt",,,LISS panel general
+XHLJH7BQ,10.31234/osf.io/efkv4,journalArticle,Causal Inference for Latent Markov Models Using the Parametric G-Formula,Clouth et al.,,,LISS panel general
+V5ZUI5IU,10.2139/ssrn.4755500,journalArticle,The Design of Welfare: Unraveling Taxpayers' Preferences,Collewet et al.,,,LISS panel general
+76F7EZ6I,10.2139/ssrn.4921725,journalArticle,Work Meaningfulness and Effort,"Cnossen, Nikolova",,SSRN Electronic Journal,LISS panel general
+N7XJITM7,10.1007/s11205-023-03233-3,journalArticle,Job Satisfaction and the ‘Great Resignation’: An Exploratory Machine Learning Analysis,Celbiş et al.,2023,Social Indicators Research,LISS panel general
+L3SR7F79,10.1093/sleep/zsae067.0107,journalArticle,0107 Bedtime Procrastination Mediates the Association Between Repetitive Negative Thoughts and Insomnia Symptoms,"Carlson, Williams",2024,SLEEP,LISS panel general
+S8HZ5PJJ,10.31234/osf.io/9etb8,journalArticle,Perspective-Taking Predicts Success In Coalition Formation,Cantiani et al.,,,LISS panel general
+3IAXIJIA,10.7153/mia-2022-25-38,journalArticle,On a disparity between willingness to pay and willingness to accept under the Rank-Dependent Utility model,Chudziak,2022,Mathematical Inequalities &amp; Applications,LISS panel general
+4GBV9RP6,10.31234/osf.io/bjrhd,journalArticle,"Testing Theories of Threat, Individual Difference, and Ideology: Little Evidence of Personality Based Individual Differences in Ideological Responses to Threat","Cassario, Brandt",,,LISS panel general
+5GYMAAK2,10.1016/j.drugalcdep.2023.110327,journalArticle,Parent Influence and Alcohol Use by Youth With Chronic Medical Conditions,"Calihan, Minegishi, Weitzman",2024,Drug and Alcohol Dependence,LISS panel general
+LZ8GQ5FQ,10.2139/ssrn.4475579,journalArticle,The Anatomy of Competitiveness,"Buser, Oosterbeek",2023,SSRN Electronic Journal,LISS panel general
+HYXX5Z4E,10.1162/rest_a_01439,journalArticle,Can Competitiveness Predict Education and Labor Market Outcomes? Evidence from Incentivized Choice and Survey Measures,"Buser, Niederle, Oosterbeek",,Review of Economics and Statistics,LISS panel general
+SPS94AAL,10.5553/bsb/266669012023004004008,journalArticle,‘Check your privilege’ in discriminatiezaken,"Buruma, Dölle",2023,Boom Strafblad,LISS panel general
+BZA8RN8X,10.2139/ssrn.4688020,journalArticle,Adversarial Economic Preferences Predict Right-Wing Voting,Buser,,SSRN Electronic Journal,LISS panel general
+KFMKCQ2V,10.1007/s10902-023-00685-9,journalArticle,Subjective Well-Being and Populist Voting in the Netherlands,"Burger, Eiselt",2023,Journal of Happiness Studies,LISS panel general
+B2SJ8H3Z,10.1037/pspp0000551,journalArticle,Terminal decline of satisfaction in romantic relationships: Evidence from four longitudinal studies.,"Bühler, Orth",2025,Journal of Personality and Social Psychology,LISS panel general
+YEVC6N5P,10.1111/roiw.12609,journalArticle,Distributional national accounts for the Netherlands and a comparison with 12 other countries,Bruil,2023,Review of Income and Wealth,LISS panel general
+UGTM3QC7,10.2139/ssrn.4269614,journalArticle,Consumer Time Budgets and Grocery Shopping Behavior,"Bronnenberg, Klein, Xu",,SSRN Electronic Journal,LISS panel general
+6WE7S393,10.5553/tvv/.000076,journalArticle,Recht doen aan de behoeften van cybercrimeslachtoffers: reflecties op de rol van de politie,"Borwell, Jansen, Stol",2024,Tijdschrift voor Veiligheid,LISS panel general
+RTBGP3AK,10.1162/rest_a_00955,journalArticle,Gender and Willingness to Lead: Does the Gender Composition of Teams Matter?,"Born, Ranehill, Sandberg",2022,The Review of Economics and Statistics,LISS panel general
+SJB5IQK4,10.18174/684247,journalArticle,Resultaten variabele plantafstand in pootgoed : NPG - Verankering (NP)PL-resultaten in Groningen,"Booij, Timmer, Sijbrandij",2024,,LISS panel general
+RS3AP98C,10.1016/j.chiabu.2024.106699,journalArticle,The role of emotion recognition in the intergenerational transmission of child maltreatment: A multigenerational family study,Buisman et al.,2024,Child Abuse &amp; Neglect,LISS panel general
+I4WC2RY7,10.5553/tvt/187987052024015002006,journalArticle,Politieke invloed op toezichthouders,Broeksteeg,2024,Tijdschrift voor Toezicht,LISS panel general
+UXGTJ927,10.5553/tvc/0165182x2025067001003,journalArticle,Ethiek en de inclusie van kwetsbare groepen in victimologisch onderzoek,"Bosma, Gorissen",2025,Tijdschrift voor Criminologie,LISS panel general
+QLCYW439,10.1080/28355245.2024.2355084,journalArticle,"A longitudinal analysis of adherence to COVID-19 preventive measures, media use, and risk perceptions in a Dutch population-based sample",Bol et al.,2024,Health Literacy and Communication Open,LISS panel general
+CIY54L32,10.5117/tva2024.2.003.boke,journalArticle,Kenmerken van het onbenut arbeidspotentieel: Onderwijs en arbeidsverleden,"Bokern, Souren",2024,Tijdschrift voor Arbeidsvraagstukken,LISS panel general
+X4FBF24B,10.1093/imammb/dqad009,journalArticle,A Model of Individual BMI Trajectories,Bogaardt et al.,2024,Mathematical Medicine and Biology: A Journal of the IMA,LISS panel general
+FFSMKM5P,10.1007/s00181-023-02445-3,journalArticle,Language proficiency of migrants: the relation with job satisfaction and skill matching,Bloemen,2023,Empirical Economics,LISS panel general
+3MUK9K2X,10.1111/jopy.12881,journalArticle,Psychological change before and after religious conversion and deconversion,Bleidorn et al.,2024,Journal of Personality,LISS panel general
+A9YADPJQ,10.1177/09567976231185129,journalArticle,Self-Esteem and Income Over Time,Bleidorn et al.,2023,Psychological Science,LISS panel general
+HUBTDQC3,10.1007/s10902-023-00663-1,journalArticle,Informal Caregivers and Life Satisfaction: Empirical Evidence from the Netherlands,"Blaise, Dillenseger",2023,Journal of Happiness Studies,LISS panel general
+NRNDQEIE,10.31224/4908,journalArticle,Neural Network-Based Detection of Phishing URLs Using Embeddings,Bharambe,,,LISS panel general
+ZTNKCRSB,10.31235/osf.io/wcktu,journalArticle,Does inequality erode political trust?,Bienstman,2023,,LISS panel general
+U3TNSEUP,10.5117/tvg2024.2.005.bek,journalArticle,Sociale ongelijkheid in een hoogmobiele wereld,"Bek, Dekker",2024,Tijdschrift voor Geschiedenis,LISS panel general
+SCVR3U6A,10.2139/ssrn.5194798,journalArticle,Inequality Along the European Green Transition,Ascari et al.,2025,,LISS panel general
+FRMKXZEH,10.1093/geroni/igaf122.1343,journalArticle,The Employment Consequences of Disability After Age 50: Do Working Conditions Matter?,Beaufils,2025,Innovation in Aging,LISS panel general
+4HSXWDG7,10.18060/27061,journalArticle,Mental Health Service Use Among Middle Eastern Migrant Women,"Baltimore, Kim",,Advances in Social Work,LISS panel general
+9M95YW4V,10.1111/add.16293,journalArticle,Association between job satisfaction and current smoking and change in smoking behavior: a 16‐year longitudinal study in South Korea,Baek et al.,2023,Addiction,LISS panel general
+47M89GSC,10.1016/j.tele.2023.101954,journalArticle,The public perceptions of algorithmic decision-making systems: Results from a large-scale survey,"Aysolmaz, Müller, Meacham",2023,Telematics and Informatics,LISS panel general
+4BH9E6AD,10.2139/ssrn.5801424,journalArticle,University as a Melting Pot: Long-term Effects of Internationalization,Avdeev,,SSRN Electronic Journal,LISS panel general
+E8YXEBLE,10.3758/s13428-023-02308-w,journalArticle,Detecting non-content-based response styles in survey data: An application of mixture factor analysis,Arias et al.,,Behavior Research Methods,LISS panel general
+N89WWEK5,10.2139/ssrn.4872886,journalArticle,Are Gender Role Beliefs Entrenched? Empirical Evidence From the Netherlands During COVID-19,anon,2024,,LISS panel general
+D6TDK4PE,10.1111/pops.12904,journalArticle,"How Prominent Cases of Sexual Harassment Influence Public Opinion Across Countries: The Cases of Cosby, Trump, and Weinstein","Arya, Schwarz",2023,Political Psychology,LISS panel general
+TCBRRZV7,10.2139/ssrn.4373147,journalArticle,The Distributional Effects of Labour Market Deregulation: Wage Share and Fixed-Term Contracts,"Amendola, Ciampa, Germani",,,LISS panel general
+5ARQIWLC,10.1093/humrep/deae108.823,journalArticle,P-480 Demographic and family-based predictors of Dutch societal attitudes towards surrogacy,Agterberg et al.,2024,Human Reproduction,LISS panel general
+43QDY5QS,10.2139/ssrn.5586410,journalArticle,How Corporate Exposure to Political Uncertainty Influences Supplier Credit?,Adamolekun,2025,,LISS panel general
+AJ77NU7F,10.1093/ej/ueae080,journalArticle,Local exposure to refugees changed attitudes to ethnic minorities in the Netherlands,Achard et al.,2025,The Economic Journal,LISS panel general
+QXL97X94,10.2139/ssrn.5146503,journalArticle,"Protecting the Rights of Senior Citizens in India: A Critical Analysis of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007 and its Impact on Elderly Welfare",Agrawal,,,LISS panel general
+2X9JY6UH,10.21125/edulearn.2024.1739,conferencePaper,RELATIONSHIPS BETWEEN PERSONALITY TRAITS OF UNIVERSITY STUDENTS AND SELF-ESTEEM,"Pospíšil, Škobrtal",2024,EDULEARN Proceedings,LISS panel general
+VGZSGB8P,,journalArticle,People’s Understanding of Macroeconomic Shocks,Piccolo,,,LISS panel general
+TMZNA7MP,,journalArticle,The Impact of Financial Crises on Risky Asset Investment: The Moderating Role of Personality.,Relouw,,,LISS panel general
+JRHA55N4,,journalArticle,Sector Plan Team Societal Transitions and Behavioral Change School for Social and Behavioral Sciences Tilburg University,Abrahams et al.,,,LISS panel general
+PL5W55WC,,journalArticle,PREDICTING HYPERTENSION IN DUTCH POPULATIONS BASED ON PSYCHOLOGICAL STATES AND SOCIOECONOMIC STATUS USING MACHINE LEARNING MODELS,Gao,,,LISS panel general
+IRW7UBRC,,journalArticle,Scattered Minds: Neurodiversity and Economic Vulnerability.,Corti,,,LISS panel general
+DGJLPCRN,10.1080/13504851.2025.2610417,journalArticle,Financial well-being and mental health: a reciprocal relationship?,"Botha, Ribar",2025,Applied Economics Letters,LISS panel general
+IWDKQPXJ,10.1007/978-3-032-07005-0_4,bookSection,Ethical Implications in Building Longitudinal Data Infrastructures,"Cerbara, Germani, Santurro",2026,Longitudinal Data Infrastructures in Europe: Tools for Open Science in Social Science Research,LISS panel general
+FGR8X83D,,bookSection,Chapter 4: Digital technologies and the future of social surveys,"Das, Emery",2023,,LISS panel general
+5U9V2BSF,10.1080/13645579.2025.2568497,journalArticle,Can tailored recruitment messaging increase digital trace data donation compliance?,de León et al.,,International Journal of Social Research Methodology,LISS panel general
+8M7NPHGN,10.1086/739081,journalArticle,Work Meaning and the Flexibility Puzzle,"Kesternich, De Schouwer",2025,Journal of Labor Economics,LISS panel general
+HJPVIK3R,,journalArticle,Estimating the Long Term Effects of Health Events using DiD with Matching: A LISS Panel Study,Schottert,,,LISS panel general
+K7CXPG3A,10.2196/69799,journalArticle,"Data Donation as a Method to Measure Physical Activity in Older Adults: Cross-Sectional Web Survey Assessing Consent Rates, Donation Success, and Bias",Keusch et al.,2025,Journal of Medical Internet Research,LISS panel general
+G4VDYQVM,10.1037/pspp0000573,journalArticle,Changes in psychological well-being across the transition to motherhood: Combining longitudinal and experience sampling methods,Tran et al.,2025,Journal of Personality and Social Psychology,LISS panel general
+VWZGSJBR,,webpage,Government trust and immunity: understanding seasonal flu vaccination uptake. Insights from a Multi-Year Panel Study in the Netherlands.,,,,LISS panel general
+9HCQB6AZ,10.1017/gov.2025.10,journalArticle,Losers’ Dissent: How Election Results Shape Populists’ Satisfaction with Democracy,"Schäfer, Wenker",2025,Government and Opposition,LISS panel general
+PZQEXDAR,10.1080/13229400.2025.2526468,journalArticle,The gendered division of housework in times of Covid-19: the role of essential worker status and work location,Piolatto et al.,2025,Journal of Family Studies,LISS panel general
+BQ8WLKSX,10.31219/osf.io/xpft3_v1,book,Modelling Non-Linear Personality Change Surrounding Transitions: A Review of Statistical Approaches,Levelt et al.,2025,,LISS panel general
+9E4TDS2P,10.31234/osf.io/kqhf7_v2,preprint,Adversity is associated with lower general processing speed rather than executive functioning,"Vermeent, Schubert, Frankenhuis",2025,OSF,LISS panel general
+AJ27SE47,10.1787/678055dd-en,book,Pensions at a Glance 2023: OECD and G20 Indicators,OECD,2023,OECD,LISS panel general
+XDDXKEFF,,webpage,,,,,LISS panel general
+ZUQIT48X,10.1177/0143831X251345707,journalArticle,The political lessons of precarious work: How profiles of perceived income inadequacy and job insecurity relate to union membership and political trust,"Van Hootegem, Selenko, Klug",2025,Economic and Industrial Democracy,LISS panel general
+NHP8R939,10.48550/arXiv.2505.11633,preprint,Chatting with Papers: A Hybrid Approach Using LLMs and Knowledge Graphs,Tykhonov et al.,2025,arXiv,SSHOC-NL
+MRMR3A9U,10.48550/arXiv.2504.05976,preprint,A Knowledge Base for Arts and Inclusion -- The Dataverse data archival platform as a knowledge base management system enabling multimodal accessibility,Johansson et al.,2025,arXiv,SSHOC-NL
 KKI8LXNU,10.5281/zenodo.18152866,report,Utility of Croissant metadata in the ODISSEI Portal: An assessment of the current implementation: SSHOC-NL T4.2 Deliverable 2025-D10,"Braukmann, Huis in 't Veld",2026,,SSHOC-NL
 F77ADVHY,10.5281/zenodo.17136092,report,Coordinating the European Research Area: the role of ERICs and national stakeholders - strengthening the Social Sciences and Humanities: Coordinating the European Research Area: the role of ERICs and national stakeholders – strengthening the Social Sciences and Humanities,Dijkstra et al.,2025,Zenodo,SSHOC-NL
 Q63WAQUV,10.5281/ZENODO.15261773,report,Comparing FAIR Assessment Tools and their Alignment with FAIR Implementation Profiles using Digital Humanities Datasets,Windhouwer et al.,2025,,SSHOC-NL
@@ -18,10 +605,11 @@ DE6BBR3D,10.5334/johd.571,journalArticle,"Dataset Context(ualisation) in Documen
 AB4KVAJ9,10.48550/arXiv.2605.28481,preprint,"Co-creation of AI technology, empowering curators of cultural heritage information and guarding research commons",Scharnhorst et al.,2026,arXiv,SSHOC-NL
 3X3262PG,,journalArticle,SSHOC-NL KG: Towards a Knowledge Graph for Social Sciences and Humanities,"Valdestilhas, Siebes, van Ossenbruggen",,,SSHOC-NL
 77RUWQKL,,blogPost,Blogs Archives -,,2025,,SSHOC-NL
-Q5WEQCIT,10.48550/ARXIV.2505.11633,preprint,Chatting with Papers: A Hybrid Approach Using LLMs and Knowledge Graphs,Tykhonov et al.,2025,arXiv,SSHOC-NL
 IGMA6HMP,10.5281/zenodo.15528339,report,SSHOC-NL Socio-Economic History Community FAIR Implementation Report,"Wang, Maineri",2025,Zenodo,SSHOC-NL
-NHP8R939,10.48550/arXiv.2505.11633,preprint,Chatting with Papers: A Hybrid Approach Using LLMs and Knowledge Graphs,Tykhonov et al.,2025,arXiv,SSHOC-NL
-MRMR3A9U,10.48550/arXiv.2504.05976,preprint,A Knowledge Base for Arts and Inclusion -- The Dataverse data archival platform as a knowledge base management system enabling multimodal accessibility,Johansson et al.,2025,arXiv,SSHOC-NL
+KY9QFKIS,10.1186/s13075-025-03575-y,journalArticle,"Physical activity in relation to health status, quality of life and compliance with World Health Organization recommendations in patients with axial spondyloarthritis",Carbo et al.,2025,Arthritis Research & Therapy,ODISSEI mentions
+WM9GIGJD,10.5281/zenodo.14337495,presentation,"Building a historical disease database with newspapers: Measuring the prevalence of infectious diseases across time and space in the Netherlands, 1830-1940",,2024,,ODISSEI mentions
+4K8XFD72,10.48550/arXiv.2502.19360,preprint,Sustaining Knowledge Infrastructures: Asking Questions and Listening for Answers,Gregory et al.,2025,arXiv,ODISSEI mentions
+2WUH7J2A,10.1093/esr/jcaf005,journalArticle,The Generations and Gender Survey: a cross-national longitudinal resource,Gauthier et al.,2025,European Sociological Review,ODISSEI mentions
 WWLT87UL,10.1007/s10614-026-11460-2,journalArticle,DIVOP: A Cross-Validated Approach to Reducing Overfitting in Variable-Order Markov Models,"Secchini, Garcia-Bernardo, Janský",2026,Computational Economics,ODISSEI mentions
 RJWTRIJW,,preprint,Understanding widening socio-economic inequities in cardiovascular disease mortality in the Netherlands: A mixed methods protocol,Thompson,,,ODISSEI mentions
 8HNSGWWJ,10.21203/rs.3.rs-11231888/v1,preprint,"Building a reusable benchmark for life-outcome prediction: design, modelling approaches, predictors, and reproducibility of the PreFer data challenge","Sivak, Nissim, Stulp",2026,In Review,ODISSEI mentions
@@ -44,20 +632,24 @@ J7ZTD3I9,10.1016/j.rssm.2026.101138,journalArticle,The role of network isolation
 UPVR5X32,10.1007/s11577-026-01050-3,journalArticle,Causal Inferences from Digital Behavioral Data,"Leitgöb, Keusch",2026,KZfSS Kölner Zeitschrift für Soziologie und Sozialpsychologie,ODISSEI mentions
 FXXTS3VY,10.1007/s00127-026-03052-0,journalArticle,Migration background and specialized mental health care utilization in young adults: a register-based study in the Netherlands,Alozkan Sever et al.,2026,Social Psychiatry and Psychiatric Epidemiology,ODISSEI mentions
 T8QRY8PS,10.1177/00420980251412620,journalArticle,Unequal rewards to decarbonisation: A diff-in-diffs approach to measuring housing costs across tenures,"Fernandez, Haffner, Elsinga",2026,Urban Studies,ODISSEI mentions
-2WUH7J2A,10.1093/esr/jcaf005,journalArticle,The Generations and Gender Survey: a cross-national longitudinal resource,Gauthier et al.,2025,European Sociological Review,ODISSEI mentions
 YMF935ZB,,webpage,The Network of National COVID-19 Data ... | Open Research Europe,,,,ODISSEI mentions
 I7KU8KWU,10.1007/978-3-031-93064-5_13,conferencePaper,Turning Paintings into Multimodal Digital Objects,"Van Erven, Darányi",2025,"Human-Centered Design, Operation and Evaluation of Mobile Communications",ODISSEI mentions
-EV2CLC5I,10.5281/zenodo.14337495,presentation,"Building a historical disease database with newspapers: Measuring the prevalence of infectious diseases across time and space in the Netherlands, 1830-1940",,2024,,ODISSEI mentions
 VN9T89E7,,webpage,From Social Attitudes to Outcomes: The Role ... | Open Research Europe,,,,ODISSEI mentions
-IPAPBY7K,10.1186/s13075-025-03575-y,journalArticle,"Physical activity in relation to health status, quality of life and compliance with World Health Organization recommendations in patients with axial spondyloarthritis",Carbo et al.,2025,Arthritis Research & Therapy,ODISSEI mentions
 38AFNR7M,,blogPost,Podcast Series on Survey Research,Association (ESRA),,,ODISSEI mentions
-4K8XFD72,10.48550/arXiv.2502.19360,preprint,Sustaining Knowledge Infrastructures: Asking Questions and Listening for Answers,Gregory et al.,2025,arXiv,ODISSEI mentions
+4IIW4N88,,journalArticle,Designing Data Infrastructure Maturity Profiles,Wang,,,FAIR Support; Other
 G3VBVYA5,10.1007/978-3-031-81974-2_14,bookSection,Aligning Data Management Plans with Community Standards Using FAIR Implementation Profiles,Singh et al.,2025,Metadata and Semantic Research,FAIR Support
-AUF6MXVI,,journalArticle,Designing Data Infrastructure Maturity Profiles,Wang,,,FAIR Support
 D5CAKRFF,,book,"Metadata and Semantic Research: 17th Research Conference, MTSR 2023, Milan, Italy, October 25–27, 2023, Revised Selected Papers",Garoufallou,,Springer Nature,FAIR Support
 JNP7FA5E,,blogPost,"Controlled vocabularies for the social sciences: what they are, and why we need them",Maineri,2022,,FAIR Support
 PE8XY8CA,,blogPost,I love PIDs - and so should you,Braukmann,2022,,FAIR Support
 VX4DUQLI,10.5281/zenodo.6524821,report,Assessing FAIR Data Support Needs Amongst Data Supporters in the ODISSEI Community,"Maineri, Morselli, Braukmann",2022,Zenodo,FAIR Support
+N6JK8CUT,,journalArticle,OECD’s Methods of Legitimation and Self-Authorisation in Water Governance,Mukhtarov et al.,2026,,Other
+RKEUQJVL,10.48550/arXiv.2502.02321,preprint,Fostering Data Communities -- perspective from a Data Archive Service Provider,"Morselli, Touber, Scharnhorst",2025,arXiv,Other
+7JWEA9T8,10.1186/s12889-024-18546-2,journalArticle,School health promotion and fruit and vegetable consumption in secondary schools: a repeated cross-sectional multilevel study,Vonk et al.,2024,BMC Public Health,Other
+GKISQC2B,10.48550/arXiv.2402.00705,preprint,Combining the Strengths of Dutch Survey and Register Data in a Data Challenge to Predict Fertility (PreFer),Sivak et al.,2024,arXiv,Other
+DBEHD89I,10.1162/dint_a_00244,journalArticle,Optimizing ASReview Simulations: A generic Multiprocessing Solution for ‘Light-data’ and ‘Heavy-data’ Users,Romanov et al.,2024,Data Intelligence,Other
+N9TA6FAD,,thesis,FINDABILITY OF CULTURAL HERITAGE DATASETS,Makhija,2024,foaf:name,Other
+6ZVV4AHL,10.48550/arXiv.2506.22993,preprint,Prediction Gaps as Pathways to Explanation: Rethinking Educational Outcomes through Differences in Model Performance,Garcia-Bernardo et al.,2025,arXiv,Other
+6U8IGX7E,10.48550/arXiv.2501.05590,preprint,Negative Ties Highlight Hidden Extremes in Social Media Polarization,Candellone et al.,2025,arXiv,Other
 8I83QVNK,10.31235/osf.io/7jtb2,preprint,Using a network of the whole population of the Netherlands to measure exposure to differing educational backgrounds,Laan et al.,2021,,Other
 UJCUCNS4,10.5281/zenodo.14169625,presentation,Unlocking Potential with the Dataverse Data Platform,,2024,,Other
 WZDLZ7D3,10.5281/zenodo.14507120,presentation,The Next Generation of Data Management with Artificial Intelligence,,2024,,Other
@@ -65,31 +657,19 @@ WZDLZ7D3,10.5281/zenodo.14507120,presentation,The Next Generation of Data Manage
 8YMDWRBB,10.5281/zenodo.10694246,blogPost,"Ontologies for the social sciences: what they are, and why we need them","Cammarata, Maineri",2024,,Other
 D7FVCLDC,10.5281/ZENODO.16411471,book,"Book of Abstracts, DARIAH AE 2025 | The Past","Digital Research Infrastructure for the Arts and Humanities, Ferguson, Tavares",2025,Zenodo,Other
 CNAPKY3Z,10.48550/arXiv.2609.01194,preprint,Births are difficult to predict even with rich survey and full-population register data,Sivak et al.,2026,arXiv,Other
-FV6B6QPY,,webpage,Subjective Well-Being After Disability Onset: The Buffering Role of Individual and Partner Personality - ProQuest,,,,Other
 KX82ECLF,10.23889/ijpds.v11i5.3745,journalArticle,Towards FAIR infrastructures of administrative microdata: the Netherlands Integrated Data Infrastructure of Inequality in Organizations (NIDIO),"Lippenyi, Janietz",2026,International Journal of Population Data Science,Other
 Y3Z5M7II,10.23889/ijpds.v11i5.3650,journalArticle,Reproducibility and robustness of research conducted with administrative data: lessons learnt from the CBS Replication Games,Fiala et al.,2026,International Journal of Population Data Science,Other
 GSMCFL2V,10.23889/ijpds.v11i5.3581,journalArticle,ODISSEI: the Dutch National Infrastructure for Social Science,Emery,2026,International Journal of Population Data Science,Other
 LYHKAJXQ,,journalArticle,"A Comment on ""Discontinuities in the age-victimisation profile and the determinants of victimisation""","Bernasco, Moneva, Steenbeek",,,Other
 G9UHQYDD,,webpage,Analyzing Sequential Patterns: From Textual Narratives to Human Life-Course Modeling - ProQuest,,,,Other
 FE83ZUWF,10.1177/19485506251414824,journalArticle,Socioeconomic and Immigration Disparities in Ostracism: A Study of Statistical Outliers,Ren et al.,2026,Social Psychological and Personality Science,Other
-L7GF26N4,,journalArticle,OECD’s Methods of Legitimation and Self-Authorisation in Water Governance,Mukhtarov et al.,2026,,Other
 TN8XVCU2,10.1080/13501763.2025.2596122,journalArticle,A sentence-based approach to measuring EU regulatory activity,Brandsma et al.,2025,Journal of European Public Policy,Other
 KPDYIYIH,10.48550/arXiv.2509.22136,preprint,"Persistent Gaps, Partial Gains: A Population-Level Study of COVID-19 Learning Inequalities in the Netherlands","Alrouh, Emery, Schreijer",2025,arXiv,Other
 TXIE4XSG,10.3368/jhr.0424-13521R2,journalArticle,Exposure to Natives and Cultural Assimilation,Achard,2025,Journal of Human Resources,Other
-HMRGNRA3,10.1093/jeea/jvaf037,journalArticle,Prospect Theory for Intertemporal Choice,"Lampe, Weber",2025,Journal of the European Economic Association,Other
 8IV5D9XC,10.48550/arXiv.2508.21236,preprint,Population-Scale Network Embeddings Expose Educational Divides in Network Structure Related to Right-Wing Populist Voting,Lüken et al.,2025,arXiv,Other
 VNGH6CVA,,journalArticle,The impact of peers on fathers’ labour supply,"Meekes, van Lent",,,Other
-ZPCIJFIX,10.1177/09500170251348856,journalArticle,Wage Premium or Wage Penalty? Gendered Long-term Wage Development of Family Caregivers,Raiber et al.,2025,"Work, Employment and Society",Other
-4IIW4N88,,journalArticle,Designing Data Infrastructure Maturity Profiles,Wang,,,Other
-6ZVV4AHL,10.48550/arXiv.2506.22993,preprint,Prediction Gaps as Pathways to Explanation: Rethinking Educational Outcomes through Differences in Model Performance,Garcia-Bernardo et al.,2025,arXiv,Other
-DEQF2NSN,10.2218/ijdc.v19i1.1048,journalArticle,Improving the Transparency of Data Access Conditions in the SSH Domain: Recommendations based on a small-scale analysis of the conditions applied to restricted access datasets,"Thorpe, Braukmann, Maineri",2025,International Journal of Digital Curation,Other; Portal
-DBEHD89I,10.1162/dint_a_00244,journalArticle,Optimizing ASReview Simulations: A generic Multiprocessing Solution for ‘Light-data’ and ‘Heavy-data’ Users,Romanov et al.,2024,Data Intelligence,Other
-64RMFQ6J,10.48550/arXiv.2502.20945,preprint,Metadata-driven Table Union Search: Leveraging Semantics for Restricted Access Data Integration,"Martorana, Kuhn, Ossenbruggen",2025,arXiv,Other
 4GZP6WIJ,10.1080/00343404.2024.2442500,journalArticle,"The effect of unemployment, housing tenure and commuting distance on interregional migration in the Netherlands",Biesenbeek,,Regional Studies,Other
 LSJZZ2RH,,journalArticle,Time to Give: Poor Health as a Trigger for Inter-Vivos Transfers,"Suari-Andreu, van Lent",,,Other
-I2GPZBAJ,10.48550/arXiv.2502.02321,preprint,Fostering Data Communities -- perspective from a Data Archive Service Provider,"Morselli, Touber, Scharnhorst",2025,arXiv,Other
-N9TA6FAD,,thesis,FINDABILITY OF CULTURAL HERITAGE DATASETS,Makhija,2024,foaf:name,Other
-6U8IGX7E,10.48550/arXiv.2501.05590,preprint,Negative Ties Highlight Hidden Extremes in Social Media Polarization,Candellone et al.,2025,arXiv,Other
 4GP4SGNJ,10.1177/05390184241297742,journalArticle,The potential of benchmark challenges in the social sciences,Pankowska et al.,2024,Social Science Information,Other
 ZCMP6483,10.1038/s41598-024-82646-7,journalArticle,Assessing COVID-19 transmission through school and family networks using population-level registry data from the Netherlands,Garcia-Bernardo et al.,2024,Scientific Reports,Other
 H7GJ3IPD,,webpage,"Families, households, networks: Rethinking the relational structure of families through large-scale network data","Nicolás Soler, Tom Emery, Agnieszka Kanas",,,Other
@@ -99,8 +679,6 @@ Z3FXMNHG,,webpage,"Essential Workers and Wage Inequality: Wage Diﬀerentials be
 GC8YQGII,10.26481/dis.20241003lv,thesis,"Healthy schools, flourishing students: exploring the role of schools in shaping students’ lifestyle, health, and educational performance",Vonk,2024,maastricht university,Other
 RLF6N66C,,journalArticle,Fulfilling data access obligations: How could (and should) platforms facilitate data donation studies?,Hase et al.,2024,Internet Policy Review,Other
 QJJWKF5G,10.3390/ijerph21081073,journalArticle,"School Health Promotion, the Body Mass Index z-Score, and Psychosocial Health in Primary Schools of the Netherlands",Vonk et al.,2024,International Journal of Environmental Research and Public Health,Other
-7JWEA9T8,10.1186/s12889-024-18546-2,journalArticle,School health promotion and fruit and vegetable consumption in secondary schools: a repeated cross-sectional multilevel study,Vonk et al.,2024,BMC Public Health,Other
-TNHVD7HP,10.1057/s41269-024-00346-6,journalArticle,"Introduction: extremes and divides in electoral politics, the Dutch 2021 elections in particular",Sipma et al.,2024,Acta Politica,Other
 9AAAYA5J,,preprint,"To democratize research with sensitive data, we should make synthetic data more accessible",van Kesteren,2024,arXiv,Other
 JRWEVQNJ,,preprint,The Impact of School and Family Networks on COVID-19 Infections Among Dutch Students: A Study Using Population-Level Registry Data,Garcia-Bernardo et al.,2024,arXiv,Other
 F66TU8I2,,document,Best practices for studies using digital data donation,Carriere et al.,,,Other
@@ -108,7 +686,6 @@ IUN695WE,10.5281/ZENODO.10565915,report,AMdEX Reference Architecture – version
 BSG4YFRG,10.1111/imig.13252,journalArticle,Size and ethnic homogeneity of extended social networks in the Netherlands: Differences between migrant groups and migrant generations,Jeroense et al.,2024,International Migration,Other
 KVRTEM9K,10.1515/9783111135908-001,bookSection,"1 Social, health, and economic impacts of the COVID-19 pandemic and the epidemiological control measures",Börsch-Supan et al.,2023,"Social, health, and economic impacts of the COVID-19 pandemic and the epidemiological control measures",Other
 7WWDTFRG,10.52825/cordi.v1i.393,journalArticle,"The Open Data Infrastructure for Social Science and Economic Innovations (ODISSEI): Better Infrastructure, Better Science, Better Society",Emery et al.,2023,Proceedings of the Conference on Research Data Infrastructure,Other
-GKISQC2B,10.48550/arXiv.2402.00705,preprint,Combining the Strengths of Dutch Survey and Register Data in a Data Challenge to Predict Fertility (PreFer),Sivak et al.,2024,arXiv,Other
 BIVCKCX9,10.1016/j.dib.2021.107327,journalArticle,Online housing search dataset: Information flows of real estate platform users,"Steegmans, de Bruin",2021,Data in Brief,Other
 MVTVYVIU,10.1016/j.jbi.2023.104404,journalArticle,Generating synthetic personal health data using conditional generative adversarial networks combining with differential privacy,"Sun, van Soest, Dumontier",2023,Journal of Biomedical Informatics,Other
 R2KIKIPX,10.1038/s41598-023-28597-x,journalArticle,Realtime user ratings as a strategy for combatting misinformation: an experimental study,"Stein, Frey, van de Rijt",2023,Scientific Reports,Other
@@ -123,16 +700,14 @@ VVDE3HSY,,preprint,"A Comment on ""Discontinuities in the age-victimisation prof
 K4DYB6PP,,preprint,"A comment on: ""Increasing the Retirement Age: Policy Effects and Underlying Mechanisms""","Prudon, Veerhoek, Wang",,,CBS replication games
 MDXGZADX,,preprint,"A comment on ""Do Doctors Improve the Health Care of Their Parents? Evidence from Admission Lotteries"" by Artmann et al. (2022)","Bäckmann, Bles, Vitt",,,CBS replication games
 KCF53XQF,,preprint,"A comment on ""What Happens to Workers at Firms that Automate?""","Wang, Atav, Bekkers",,,CBS replication games
+LSWP2PRD,,preprint,Text classification of column headers with a controlled vocabulary: leveraging LLMs for metadata enrichment,Martorana et al.,2024,arXiv,Portal
 X8SZ55AT,10.5281/zenodo.14622246,presentation,ODISSEI and Semantic search with multilingually in data repositories,,2024,,Portal
 3N2FWSD9,10.5281/zenodo.11044890,report,Memo The ODISSEI Portal  The DANS Data Station Social Sciences and Humanities,Braukmann,2024,Zenodo,Portal
-UMNW3R6F,10.48550/ARXIV.2502.20945,preprint,Metadata-driven Table Union Search: Leveraging Semantics for Restricted Access Data Integration,"Martorana, Kuhn, van Ossenbruggen",2025,arXiv,Portal
 GK3LESXT,10.1016/j.ecoinf.2026.103983,journalArticle,A FAIR-compliant metadata template for ecosystem digital twins,Rashidi et al.,2026,Ecological Informatics,Portal
-7AGW3E6U,10.48550/arXiv.2602.00234,preprint,Fragmentation of a longitudinal population-scale social network: Decreasing structural social cohesion in the Netherlands,Bokányi et al.,2026,arXiv,Portal
 LKT3KFHQ,,preprint,Column Vocabulary Association (CVA): semantic interpretation of dataless tables,Martorana et al.,2024,arXiv,Portal
 JS2S2FR8,10.3233/SSW240006,bookSection,Zero-Shot Topic Classification of Column Headers: Leveraging LLMs for Metadata Enrichment,Martorana et al.,2024,Studies on the Semantic Web,Portal
 MN5NAZA3,,journalArticle,Zero-Shot Topic Classiﬁcation of Column Headers: Leveraging LLMs for Metadata Enrichment,Martorana et al.,,,Portal
 DU5UPPI5,10.1016/j.ssresearch.2024.103005,journalArticle,Occupations and careers within organizations: Do organizations facilitate unequal wage growth?,Janietz,2024,Social Science Research,Portal
-LSWP2PRD,,preprint,Text classification of column headers with a controlled vocabulary: leveraging LLMs for metadata enrichment,Martorana et al.,2024,arXiv,Portal
 NIUW8ALA,10.1145/3587259.3627559,conferencePaper,Advancing data sharing and reusability for restricted access data on the Web: introducing the DataSet-Variable Ontology,Martorana et al.,2023,Proceedings of the 12th Knowledge Capture Conference 2023,Portal
 3G67RQ8U,10.5281/zenodo.6778444,presentation,Transparent FAIRification of Restricted Access Data,,2022,,Portal
 23WF2JLG,10.7717/peerj-cs.1038,journalArticle,Aligning restricted access data with FAIR: a systematic review,Martorana et al.,2022,PeerJ Computer Science,Portal
@@ -143,6 +718,14 @@ IVUMT5NN,10.23889/ijpds.v9i5.2752,journalArticle,ODISSEI Secure Supercomputer - 
 L6GNRMDR,10.1080/24694452.2017.1411245,journalArticle,Multiscale Measures of Population: Within- and between-City Variation in Exposure to the Sociospatial Context,"Petrović, van Ham, Manley",2018,Annals of the American Association of Geographers,OSSC
 UI5R3HJD,10.1017/thg.2021.18,journalArticle,Safe Linkage of Cohort and Population-Based Register Data in a Genomewide Association Study on Health Care Expenditure,de Zeeuw et al.,2021,Twin Research and Human Genetics,OSSC
 3C88KWPF,,thesis,Multiscale spatial contexts and neighbourhood effects,Petrović,2020,Delft University of Technology,OSSC
+LE6SJJVU,10.1177/01461672221140355,journalArticle,Greed: What Is It Good for?,"Hoyer, Zeelenberg, Breugelmans",2022,Personality and Social Psychology Bulletin,LISS grants
+82A8U7B4,10.1111/lcrp.70070,journalArticle,May we tighten the screws? An experiment on public acceptance of pressure during police interrogations,"de Keijser, Horselenberg, Vredeveldt",,Legal and Criminological Psychology,LISS grants
+JIU2INA3,10.6102/ZIS325_EXZ,journalArticle,The Survey Attitude Scale,De Leeuw et al.,2022,ZIS - The Collection of Items and Scales for the Social Sciences,LISS grants
+TBDSIKFC,10.2478/jos-2020-0025,journalArticle,Survey Nonresponse Trends and Fieldwork Effort in the 21st Century: Results of an International Study across Countries and Surveys,"Luiten, Hox, De Leeuw",2020,Journal of Official Statistics,LISS grants
+NNGPBSB2,10.1007/978-3-030-47256-6_2,bookSection,Towards Survey Response Rate Theories That No Longer Pass Each Other Like Strangers in the Night,Dillman,2020,Understanding Survey Methodology,LISS grants
+QDKT58FT,10.2478/jos-2020-0024,journalArticle,Preface,"De Leeuw, Luiten, Stoop",2020,Journal of Official Statistics,LISS grants
+6WM6KRR6,10.1186/s42409-019-0012-x,journalArticle,"Development of an international survey attitude scale: measurement equivalence, reliability, and predictive validity",De Leeuw et al.,2019,Measurement Instruments for the Social Sciences,LISS grants
+CJP6Z4A8,10.1093/ijpor/edn006,journalArticle,Measuring Public Opinions About Surveys,"Loosveldt, Storms",2008,International Journal of Public Opinion Research,LISS grants
 BDMVCGSL,,preprint,"Intelligent lockdown, intelligent effects? The impact of the Dutch COVID-19 ‘intelligent lockdown’ on gendered work and family dynamics among parents","Yerkes, Mara et al.",,,LISS grants
 2MZIX3WU,10.1177/09589287231164343,preprint,Psychological Barriers to Take-Up of Healthcare and Child Support Benefits in the Netherlands,Simonse et al.,2022,,LISS grants
 6YPVQJSR,10.13140/RG.2.2.16658.73929/1,preprint,Validating the Survey Attitude Scale (SAS): Are Measurements Comparable Among Different Samples of Highly Qualified from German Higher Education?,Fiedler et al.,2022,Unpublished,LISS grants
@@ -152,63 +735,28 @@ JRNTIX3D,10.1111/jopy.70084,journalArticle,Identifying Robust Longitudinal Trans
 8JQDK93R,10.31234/osf.io/qwm8t_v1,preprint,Emotional and Cognitive Empathy as Predictors of the Levels and Changes in Well-being and Health,Weidmann et al.,2025,,LISS grants
 WZHD2H76,,journalArticle,Disambiguating Information Interventions: Recovering Beliefs and Ambiguity Attitudes from Virtual Twins,"Baillon, Capozza, Moghani",,,LISS grants
 7GRAKK26,,preprint,The Unequal Toll of Loneliness on Electoral Participation: Longitudinal Evidence from The Netherlands,"Marolla, Bertero, Vezzoni",2026,SocArXiv,LISS grants
-QUYKJXBW,10.1111/lcrp.70070,journalArticle,May we tighten the screws? An experiment on public acceptance of pressure during police interrogations,"de Keijser, Horselenberg, Vredeveldt",,Legal and Criminological Psychology,LISS grants
-82A8U7B4,10.1111/lcrp.70070,journalArticle,May we tighten the screws? An experiment on public acceptance of pressure during police interrogations,"de Keijser, Horselenberg, Vredeveldt",,Legal and Criminological Psychology,LISS grants
 7VZZV4DB,10.1007/s11205-026-03825-9,journalArticle,"A Gendered Aftermath? Medium-Term Implications of COVID-19 for Affective Well-Being Among Mothers and Fathers in Finland, Germany, Italy, and the Netherlands","Bertogg, Nazio, Piolatto",2026,Social Indicators Research,LISS grants
 V52KIPHF,10.1080/13501763.2025.2611890,journalArticle,Bias perceptions and trust in public service institutions,"van Elsas, Meijers, Sipma",2026,Journal of European Public Policy,LISS grants
 7DRZ8FCK,10.13140/RG.2.2.16658.73929/1,journalArticle,Validating the Survey Attitude Scale (SAS): Are Measurements Comparable Among Different Samples of Highly Qualified from German Higher Education?,Fiedler et al.,2022,Unpublished,LISS grants
-NLJUFMFK,10.6102/ZIS325_EXZ,journalArticle,The Survey Attitude Scale,De Leeuw et al.,2022,ZIS - The Collection of Items and Scales for the Social Sciences,LISS grants
-TPDUWAIX,10.1007/978-3-030-47256-6_2,bookSection,Towards Survey Response Rate Theories That No Longer Pass Each Other Like Strangers in the Night,Dillman,2020,Understanding Survey Methodology,LISS grants
-UMIZNVFV,10.1086/297838,journalArticle,Does the Payment of Incentives Create Expectation Effects?,"Singer, Hoewyk, Maher",1998,Public Opinion Quarterly,LISS grants
-SUF98FNT,10.1093/ijpor/edn006,journalArticle,Measuring Public Opinions About Surveys,"Loosveldt, Storms",2008,International Journal of Public Opinion Research,LISS grants
-ZXATZ9ZA,10.2478/jos-2020-0025,journalArticle,Survey Nonresponse Trends and Fieldwork Effort in the 21st Century: Results of an International Study across Countries and Surveys,"Luiten, Hox, De Leeuw",2020,Journal of Official Statistics,LISS grants
-6IQRPD7Y,10.1186/s42409-019-0012-x,journalArticle,"Development of an international survey attitude scale: measurement equivalence, reliability, and predictive validity",De Leeuw et al.,2019,Measurement Instruments for the Social Sciences,LISS grants
-KKNVGC2V,10.2478/jos-2020-0024,journalArticle,Preface,"De Leeuw, Luiten, Stoop",2020,Journal of Official Statistics,LISS grants
-JIU2INA3,10.6102/ZIS325_EXZ,journalArticle,The Survey Attitude Scale,De Leeuw et al.,2022,ZIS - The Collection of Items and Scales for the Social Sciences,LISS grants
-NNGPBSB2,10.1007/978-3-030-47256-6_2,bookSection,Towards Survey Response Rate Theories That No Longer Pass Each Other Like Strangers in the Night,Dillman,2020,Understanding Survey Methodology,LISS grants
-9RERA6CK,10.1086/297838,journalArticle,Does the Payment of Incentives Create Expectation Effects?,"Singer, Hoewyk, Maher",1998,Public Opinion Quarterly,LISS grants
-CJP6Z4A8,10.1093/ijpor/edn006,journalArticle,Measuring Public Opinions About Surveys,"Loosveldt, Storms",2008,International Journal of Public Opinion Research,LISS grants
-6WM6KRR6,10.1186/s42409-019-0012-x,journalArticle,"Development of an international survey attitude scale: measurement equivalence, reliability, and predictive validity",De Leeuw et al.,2019,Measurement Instruments for the Social Sciences,LISS grants
-QDKT58FT,10.2478/jos-2020-0024,journalArticle,Preface,"De Leeuw, Luiten, Stoop",2020,Journal of Official Statistics,LISS grants
-TBDSIKFC,10.2478/jos-2020-0025,journalArticle,Survey Nonresponse Trends and Fieldwork Effort in the 21st Century: Results of an International Study across Countries and Surveys,"Luiten, Hox, De Leeuw",2020,Journal of Official Statistics,LISS grants
-IUL6RSVV,10.1017/S1475676525100194,journalArticle,Citizen perceptions of ideological bias in public service institutions: A cross-institutional analysis in five countries,"Van Elsas, Sipma, Meijers",2025,European Journal of Political Research,LISS grants
-NGR5X97Q,10.1093/pnasnexus/pgaf256,journalArticle,"Ingroup preferences, segregation, and intergroup contact in neighborhoods and civic organizations",Dederichs et al.,2025,PNAS Nexus,LISS grants
-HHXQD7RU,10.1016/j.lanepe.2025.101434,journalArticle,Effect of a national mental health campaign on population mental resilience in the Netherlands: a retrospective longitudinal cohort analysis using a dynamical systems perspective,Wal et al.,2025,The Lancet Regional Health – Europe,LISS grants
 A5C3QQP7,10.1111/1468-4446.70020,journalArticle,The Strength of Weak Ties? Understanding Educational Differences in Parents' Childcare Benefit Knowledge by Applying a Social Capital Approach,"Seibel, Yerkes",2025,The British Journal of Sociology,LISS grants
-E59J689R,10.1080/20008066.2025.2514888,journalArticle,Does the emotional burden of participating in trauma-related surveys discourage future participation? A population-based study,Van Der Velden et al.,2025,European Journal of Psychotraumatology,LISS grants
-PCMK6HCC,10.1016/j.socec.2024.102319,journalArticle,A longitudinal study on the association between financial scarcity and feelings of societal exclusion,Noordewier et al.,2025,Journal of Behavioral and Experimental Economics,LISS grants
-UMYTYSHV,10.1016/j.socec.2024.102319,journalArticle,A longitudinal study on the association between financial scarcity and feelings of societal exclusion,Noordewier et al.,2025,Journal of Behavioral and Experimental Economics,LISS grants
-3KJJTYEH,10.1177/0143831X251331749,journalArticle,"Why are employees most susceptible to automation least likely to retrain? Automation risks and inequalities in learning intention, perceived opportunities, and learning participation among employee groups",Jansen et al.,2025,Economic and Industrial Democracy,LISS grants
 EZHZMK2J,,webpage,Assessing the causal mechanisms underlying procedural justice theory in the Netherlands,"Nivette, A.E, Van der Vegt, I",,,LISS grants
 TMHFE72E,,journalArticle,Predicting Life Satisfaction Of The Dutch Population: A Supervised Machine Learning Approach The impact of model complexity and health conditions,Bijen,,,LISS grants
 RUK63BRS,,journalArticle,EVALUATING MACHINE LEARNING METHODS FOR PREDICTING ENTREPRENEURSHIP USING ENTREPRENEURIAL AND PERSONALITY TRAITS DATA,Bens,,,LISS grants
 F6IMA2TL,,webpage,Perceived stress in relation to working ... | Open Research Europe,"Van Hedel, Karen et al.",,,LISS grants
 NV99DEDM,,journalArticle,"Predicting Individual's Fertility Intentions in the Netherlands Utilizing Dummy Classifier, Naive Bayes, XGBoost and Random Forest",Chang,,,LISS grants
-EDWA43CF,10.1177/00332941241300949,journalArticle,The Influence of the Big Five Personality Factors on Mental Health Before and During the COVID-19 Pandemic: A Prospective Study,van der Velden et al.,2024,Psychological Reports,LISS grants
 75Q5N6TB,,webpage,Individual Differences in Event-Related Personality Changes: A Systematic Review and Coordinated Data Analysis,Haehner et al.,,,LISS grants
 ZTFFYYZK,,webpage,"Actor, Partner, and Similarity Effects of Attachment Anxiety and Avoidance on Well-being and Health in Romantic Couples",Weidmann et al.,,,LISS grants
-PZ6HRETD,10.1007/s11673-024-10368-6,journalArticle,Retrospective Radiology Research: Do We Need Informed Patient Consent?,Ongena et al.,2024,Journal of Bioethical Inquiry,LISS grants
-A6L3WDC6,10.1371/journal.pone.0302633,journalArticle,"Gender inequality in work location, childcare and work-life balance: Phase-specific differences throughout the COVID-19 pandemic",Yerkes et al.,2024,PLOS ONE,LISS grants
-5VW5LGN7,10.1016/j.dib.2024.110346,journalArticle,"Data of the multi-wave population-based prospective Victims in Modern Society (VICTIMS) study on potential traumatic events, social support, mental health, coping self-efficacy and services use.","van der Velden, Contino, Das",2024,Data in Brief,LISS grants
-XBEDRTY2,10.1080/07036337.2024.2352765,journalArticle,Filling the EU information deficit mitigates negative EU attitudes among the least knowledgeable. Evidence from a population-based survey experiment,"van den Hoogen, de Koster, van der Waal",2024,Journal of European Integration,LISS grants
 V5YEHEZ9,,document,The design of welfare: unraveling taxpayers’ preferences,Collewet et al.,2024,,LISS grants
 2Y76BHAL,10.1332/23978821Y2023D000000021,journalArticle,"Informal care trajectories: developments in care demands, intensity and complexity over the course of care episodes","Verbakel, Glijn",2023,International Journal of Care and Caring,LISS grants
-QSVFKMB9,10.1111/jomf.12950,journalArticle,Extending theoretical explanations for gendered divisions of care during the COVID-19 pandemic,"André, Remery, Yerkes",2023,Journal of Marriage and Family,LISS grants
-EKK3PAGT,10.1111/soin.12574,journalArticle,What Role Do Occupational Differences Play in Subjective Working Conditions Throughout the COVID-19 Pandemic?,Zwan et al.,2023,Sociological Inquiry,LISS grants
 N46F6YAZ,10.1080/14616696.2023.2207108,journalArticle,Strategies of informal caregivers to adapt paid work,"Raiber, Visser, Verbakel",2023,European Societies,LISS grants
-FHV7MZSA,10.1332/239788221X16890880355113,journalArticle,Informal care trajectories over the lifecourse in the Netherlands,"Verbakel, Visser, Raiber",2023,International Journal of Care and Caring,LISS grants
 6UMNG6TG,10.1177/09589287231164343,journalArticle,Psychological barriers to take-up of healthcare and child support benefits in the Netherlands,Simonse et al.,2023,Journal of European Social Policy,LISS grants
-LE6SJJVU,10.1177/01461672221140355,journalArticle,Greed: What Is It Good for?,"Hoyer, Zeelenberg, Breugelmans",2022,Personality and Social Psychology Bulletin,LISS grants
-R87U367S,10.1111/gwao.12951,journalArticle,The influence of the COVID-19 pandemic on changes in perceived work pressure for Dutch mothers and fathers,"André, van der Zwan",2022,"Gender, Work & Organization",LISS grants
 GPKZMVRG,10.1007/s12144-021-02467-z,journalArticle,Further tests of the scarcity and luxury hypotheses in dispositional greed: Evidence from two large-scale Dutch and American samples,"Hoyer, Zeelenberg, Breugelmans",2021,Current Psychology,LISS grants
 NBBJU2N9,10.31219/osf.io/yshkt,preprint,Who's Afraid of Policy Experiments?,Dur et al.,2023,OSF Preprints,LISS grants
-F8PYCXJY,10.1080/13229400.2023.2181849,journalArticle,Fathers stepping up? A cross-national comparison of fathers’ domestic labour and parents’ satisfaction with the division of domestic labour during the COVID-19 pandemic,Petts et al.,2023,Journal of Family Studies,LISS grants
 XC7U2DCA,10.1177/09589287221080411,journalArticle,Unequal but balanced: Highly educated mothers’ perceptions of work–life balance during the COVID-19 lockdown in Finland and the Netherlands,Yerkes et al.,2022,Journal of European Social Policy,LISS grants
 PBMY3338,10.1371/journal.pone.0242249,journalArticle,"‘Intelligent’ lockdown, intelligent effects? Results from a survey on gender (in)equality in paid work, the division of childcare and household work, and quality of life among parents in the Netherlands during the Covid-19 lockdown",Yerkes et al.,2020,PLOS ONE,LISS grants
 66EXFY9Y,10.1016/j.jval.2021.09.004,journalArticle,Do People Favor Artificial Intelligence Over Physicians? A Survey Among the General Population and Their View on Artificial Intelligence in Medicine,Yakar et al.,2021,Value in Health,LISS grants
 WNT64A92,10.1002/jts5.78,journalArticle,Longing for the “good old days” of our country: National nostalgia as a new master-frame of populist radical right parties,"Smeekes, Wildschut, Sedikides",2021,Journal of Theoretical Social Psychology,LISS grants
 9UDYUJV4,10.1111/bjso.12567,journalArticle,Collective nostalgia: Triggers and consequences for collective action intentions,"Smeekes, Sedikides, Wildschut",2022,British Journal of Social Psychology,LISS grants
-SACVWL6K,10.1016/j.alcr.2022.100490,journalArticle,The wage penalty for informal caregivers from a life course perspective,"Raiber, Visser, Verbakel",2022,Advances in Life Course Research,LISS grants
 ER6EJY9X,10.1007/s10433-022-00713-2,journalArticle,Testing the informal care model: intrapersonal change in care provision intensity during the first lockdown of the COVID-19 pandemic,"Raiber, Verbakel, de Boer",2022,European Journal of Ageing,LISS grants
 SYXKA6DK,10.1016/j.jacr.2020.09.042,journalArticle,Artificial Intelligence in Screening Mammography: A Population Survey of Women's Preferences,Ongena et al.,2021,Journal of the American College of Radiology,LISS grants
 B8QANVKT,10.1016/j.joep.2021.102459,journalArticle,The prospective associations between financial scarcity and financial avoidance,"Hilbert, Noordewier, van Dijk",2022,Journal of Economic Psychology,LISS grants
@@ -220,6 +768,8 @@ D7GE8YYZ,10.31219/osf.io/zq483,preprint,Strategies of Informal Caregivers to Ada
 NXCPRJ2A,,report,On the Road to a New Childcare System? Barriers to  Childcare Use in the Netherlands,"Seibel, Yerkes",2022,Universiteit Utrecht,LISS grants
 A3CXLPPN,10.3990/1.9789036552196,report,Bij- en omscholing en automatisering in Nederland: kansen en beperkingen,Jansen et al.,2021,University of Twente,LISS grants
 JMTQ5XJB,10.14765/zzf.dok-2297,journalArticle,Nostalgia and Populism. An Empirical Psychological Perspective,"Wildschut, Sedikides, Smeekes",2021,Zeithistorische Forschungen – Studies in Contemporary History,LISS grants
+6DU836VK,10.15195/v10.a14,journalArticle,"Money, Birth, Gender: Explaining Unequal Earnings Trajectories following Parenthood","Machado, Jaspers",2023,Sociological Science,MAD/MAG
+P7RHVV4A,,preprint,From Grants to Loans: Mental Health and Adaptive Responses to the 2015 Dutch Student Finance Reform,"Aksunger, Janssens, Pradhan",2026,,MAD/MAG
 HZWECRIH,,preprint,Which Diseases Should We Cure? It Depends On Who You Ask,Crego et al.,2022,,MAD/MAG
 TMV5PBJ7,,preprint,Wealth and consumption over the life cycle with pension plans and durable goods,Kastelein,2021,,MAD/MAG
 MKAR7V8L,,preprint,Wage markups and buyer power in intermediate input markets,Treuren,2022,,MAD/MAG
@@ -242,7 +792,6 @@ D93TID97,10.1101/2020.09.15.296236,journalArticle,Estimating effects of parents�
 A5WHSV4Z,10.1101/2020.09.15.296236,preprint,Estimating effects of parents’ cognitive and non-cognitive skills on offspring education using polygenic scores,Demange et al.,2021,,MAD/MAG
 H3WCJXZM,10.1017/S0022109023000595,journalArticle,Corporate Financial Frictions and Employee Mental Health,"Karpati, Renneboog",2021,,MAD/MAG
 N65SQZHE,10.2139/ssrn.3772659,manuscript,Corporate Financial Frictions and Employee Mental Health,"Karpati, Renneboog",2021,,MAD/MAG
-P7RHVV4A,,journalArticle,From Grants to Loans: Mental Health and Adaptive Responses to the 2015 Dutch Student Finance Reform,"Aksunger, Janssens, Pradhan",,,MAD/MAG
 JASADEK2,10.1016/j.envres.2026.124968,journalArticle,"Heat stress and active travel, an eight-year national analysis in The Netherlands",Hogeweij et al.,2026,Environmental Research,MAD/MAG
 89LKPIHR,10.48550/arXiv.2603.29059,preprint,Embeddings of Nation-Level Social Networks,Pial et al.,2026,arXiv,MAD/MAG
 78NW9CDM,10.1177/08959048241309345,journalArticle,Implementation Barriers and Program Effectiveness: A Quasi-Experimental Study on an Extended School Week,Custers,2025,Educational Policy,MAD/MAG
@@ -258,7 +807,6 @@ YC9VVAN2,10.1186/s12889-023-16123-7,journalArticle,School health promotion and t
 5MFI3LTE,10.1016/j.lanepe.2023.100749,journalArticle,Diversity in the pathway from medical student to specialist in the Netherlands: a retrospective cohort study,Mulder et al.,2023,The Lancet Regional Health - Europe,MAD/MAG
 9ZGBL86G,10.1371/journal.pone.0292805,journalArticle,Inequality of opportunity in selection procedures limits diversity in higher education: An intersectional study of Dutch selective higher education programs,Mulder et al.,2023,PLOS ONE,MAD/MAG
 TNTEWSZR,10.1111/fare.12922,journalArticle,Financial contributions to stepchildren: The role of gender and postdivorce family structure,"Arat, Poortman",2023,Family Relations,MAD/MAG
-6DU836VK,10.15195/v10.a14,journalArticle,"Money, Birth, Gender: Explaining Unequal Earnings Trajectories following Parenthood","Machado, Jaspers",2023,Sociological Science,MAD/MAG
 G3C6QZ3X,10.26116/MW8B-NA04,thesis,On the Behavioral Effects of Tax Policy,Massenz,2023,CentER,MAD/MAG
 N57GP9UZ,10.1016/j.annepidem.2023.04.012,journalArticle,Examining neighborhood effects on mental health utilizing a novel two-stage modelling approach,Boderie et al.,2023,Annals of Epidemiology,MAD/MAG
 QSBQS7RE,10.1016/j.cities.2023.104194,journalArticle,Age as effect modifier of the associations between the physical environment and adults' neighborhood walking in the Netherlands,"Wang, Ettema, Helbich",2023,Cities,MAD/MAG
