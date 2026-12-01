@@ -39,10 +39,10 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1111/soin.12574,ok,W4387856056,What Role Do Occupational Differences Play in Subjective Working Conditions Throughout the COVID‐19 Pandemic?,2023,3
 10.1332/239788221X16890880355113,ok,W4386188600,Informal care trajectories over the lifecourse in the Netherlands,2023,13
 10.1177/00332941241300949,ok,W4404579832,The Influence of the Big Five Personality Factors on Mental Health Before and During the COVID-19 Pandemic: A Prospective Study,2024,2
-10.31235/osf.io/h8mnj_v1,ok,W4417422201,Stable or variable distrust? Disentangling the relationship between political trust and electoral behavior,2025,12
+10.31235/osf.io/h8mnj_v1,ok,W4417422201,Stable or variable distrust? Disentangling the relationship between political trust and electoral behavior,2025,16
 10.31234/osf.io/v3pwc,ok,W4386592515,Using within-person change in three large panel studies to estimate personality age trajectories.,2024,47
 10.31235/osf.io/axz8c,ok,W4413987728,Care for thy neighbour: A study of neighbours’ caregiving intentions by likelihood of reciprocity and previous caregiving experience,2025,0
-10.1093/jeea/jvaf037,ok,W7095002734,Prospect Theory for Intertemporal Choice,2025,3
+10.1093/jeea/jvaf037,ok,W7095002734,Prospect Theory for Intertemporal Choice,2025,4
 10.1177/0143831X251331749,ok,W4409599629,"Why are employees most susceptible to automation least likely to retrain? Automation risks and inequalities in learning intention, perceived opportunities, and learning participation among employee groups",2025,7
 10.1093/pnasnexus/pgaf256,ok,W4413910021,"Ingroup preferences, segregation, and intergroup contact in neighborhoods and civic organizations",2025,8
 10.4103/nah.nah_107_24,ok,W4408027206,Longitudinal Analysis of the Influence of Personality on Noise Annoyance and Bidirectional Effects between Noise and Health Outcomes,2025,0
@@ -616,7 +616,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1093/esr/jcac026,ok,W4293052867,A Whole Population Network and Its Application for the Social Sciences,2022,60
 10.5281/zenodo.14622246,ok,W6893337331,ODISSEI and Semantic search with multilingually in data repositories,2024,1
 10.5281/zenodo.11044890,ok,W6892630944,Memo The ODISSEI Portal & The DANS Data Station Social Sciences and Humanities,2024,0
-10.1016/j.ecoinf.2026.103983,ok,W7202044618,A FAIR-compliant metadata template for ecosystem digital twins,2026,0
+10.1016/j.ecoinf.2026.103983,ok,W7202044618,A FAIR-compliant metadata template for ecosystem digital twins,2026,1
 10.3233/SSW240006,ok,W4402810096,Zero-Shot Topic Classification of Column Headers: Leveraging LLMs for Metadata Enrichment,2024,19
 10.1016/j.ssresearch.2024.103005,ok,W4393332986,Occupations and careers within organizations: Do organizations facilitate unequal wage growth?,2024,4
 10.1145/3587259.3627559,ok,W4389109157,Advancing data sharing and reusability for restricted access data on the Web: introducing the DataSet-Variable Ontology,2023,4
