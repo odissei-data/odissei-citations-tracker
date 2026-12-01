@@ -315,8 +315,12 @@
       let inYears = 0;
       papers.forEach((p) => Object.entries(p.by_year).forEach(([y, n]) => { perYear[y] = (perYear[y] || 0) + n; inYears += n; }));
       const earlier = Math.max(total - inYears, 0);
-      let running = earlier;
-      const citeYears = Object.keys(perYear).map(Number).sort((a, b) => a - b).map((y) => {
+      // Start the chart at the earliest publication year in the selection. Citations dated
+      // before it (mostly to earlier working-paper versions) go into the running total's start.
+      const firstYear = Math.min(...papers.map((p) => p.year || Infinity));
+      const early = Object.entries(perYear).reduce((s, [y, n]) => s + (Number(y) < firstYear ? n : 0), 0);
+      let running = earlier + early;
+      const citeYears = Object.keys(perYear).map(Number).filter((y) => y >= firstYear).sort((a, b) => a - b).map((y) => {
         running += perYear[y];
         return { year: y, citations: perYear[y], cumulative: running };
       });
@@ -326,9 +330,9 @@
       if (notFound) lede += `${plural(notFound, "publication", "publications")} could not be found on OpenAlex and ${notFound === 1 ? "is" : "are"} not counted. `;
       lede += `Updated ${new Date(data.updated + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.`;
       $("lede").textContent = lede;
-      $("per-year-note").textContent = (earlier > 0
-        ? `OpenAlex reports citations by year for recent years only; the ${fmt.format(earlier)} older citations are included in the running total from the start. `
-        : "") + `The ${year} bar is lighter because the year is not over.`;
+      let note = `The chart starts at ${firstYear}, the earliest publication year in this selection. `;
+      if (early + earlier > 0) note += `The running total starts at ${fmt.format(early + earlier)}: citations dated before ${firstYear} (usually to an earlier working-paper version) and citations OpenAlex doesn't assign to a year. `;
+      $("per-year-note").textContent = note + `The ${year} bar is lighter because the year is not over.`;
 
       const pubYears = {};
       papers.forEach((p) => { if (p.year) pubYears[p.year] = (pubYears[p.year] || 0) + 1; });
