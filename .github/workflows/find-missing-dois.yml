@@ -1,0 +1,35 @@
+name: Find missing DOIs (dry run)
+
+# Only runs when you click "Run workflow" on the Actions tab. Changes nothing in Zotero:
+# it writes data/doi_suggestions.csv and data/date_suggestions.csv for you to look through.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write          # lets the workflow save the two reports to the repository
+
+concurrency:
+  group: update-citations  # never runs at the same time as the weekly update
+  cancel-in-progress: false
+
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/find_missing_dois.py
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          ZOTERO_LIBRARY_ID: ${{ vars.ZOTERO_LIBRARY_ID }}
+      - name: Save the reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/doi_suggestions.csv data/date_suggestions.csv
+          git diff --cached --quiet || git commit -m "DOI and date suggestions $(date -u +%F) (dry run)"
+          git pull --rebase
+          git push
