@@ -6,6 +6,9 @@ Each paper appears once, even when:
   - the same DOI is entered in several Zotero items (e.g. filed in two folders), or
   - a preprint and its published version have different DOIs but OpenAlex treats them as one work.
 Every paper keeps all its Zotero item types and folders, so the dashboard can filter on them.
+
+Year cut-offs per Zotero folder are read from config/selection.json. A paper filed in several
+folders is kept if it meets the cut-off of at least one of them.
 """
 import csv
 import datetime
@@ -89,6 +92,29 @@ for key, work in works.items():
                          if date in history.get(d, {})), default=None) for date in dates],
     })
 
+# Year cut-offs per folder (see config/selection.json).
+selection = {"default_from_year": None, "from_year_by_folder": {}}
+if os.path.exists("config/selection.json"):
+    with open("config/selection.json", encoding="utf-8") as file:
+        selection.update({k: v for k, v in json.load(file).items() if not k.startswith("_")})
+
+
+def from_year(folder):
+    return selection["from_year_by_folder"].get(folder, selection["default_from_year"])
+
+
+def keep(paper):
+    if not paper["year"]:
+        return True  # no year in Zotero or OpenAlex: keep rather than silently drop
+    cutoffs = [from_year(f) for f in paper["folders"]] or [selection["default_from_year"]]
+    return any(c is None or paper["year"] >= c for c in cutoffs)
+
+
+before = len(papers)
+papers = [p for p in papers if keep(p)]
+excluded = before - len(papers)
+no_year = sum(1 for p in papers if not p["year"])
+
 papers.sort(key=lambda p: -(p["citations"] or -1))
 updated = dates[-1] if dates else datetime.date.today().isoformat()
 
@@ -99,8 +125,14 @@ with open("dashboard/data.json", "w", encoding="utf-8") as file:
         "current_year": int(updated[:4]),
         "dates": dates,
         "items_without_doi": sum(1 for i in zotero if not i["doi"]),
+        "selection": {"default_from_year": selection["default_from_year"],
+                      "from_year_by_folder": selection["from_year_by_folder"],
+                      "excluded_by_year": excluded},
         "papers": papers,
     }, file, ensure_ascii=False, separators=(",", ":"))
 
 total = sum(p["citations"] or 0 for p in papers)
-print(f"{len(citations)} DOIs -> {len(papers)} papers, {total} citations (each OpenAlex work counted once)")
+print(f"{len(citations)} DOIs -> {before} papers; {excluded} left out by the year cut-offs")
+print(f"Dashboard: {len(papers)} papers, {total} citations (each OpenAlex work counted once)")
+if no_year:
+    print(f"  {no_year} papers have no publication year and were kept")
