@@ -137,6 +137,18 @@
     </div>
   </section>
 
+  <section>
+    <h2>Citations by year of publication</h2>
+    <p class="note" id="by-pub-note">All citations received so far by the publications from each year. Older publications have had more time to be cited, so the average per publication is shown as well.</p>
+    <div class="panel">
+      <div class="chart" id="chart-by-pub" role="img" aria-label="Total citations to the publications from each year, with the average per publication"></div>
+      <div class="legend">
+        <span style="--swatch: var(--bar)">Total citations to publications from that year</span>
+        <span class="line" style="--swatch: var(--line)">Average per publication</span>
+      </div>
+    </div>
+  </section>
+
   <section id="growth" hidden>
     <h2>Total citations at each update</h2>
     <p class="note">Recorded every Monday when the tracker runs, so this line grows week by week.</p>
@@ -322,10 +334,21 @@
       papers.forEach((p) => { if (p.year) pubYears[p.year] = (pubYears[p.year] || 0) + 1; });
       const pubs = Object.keys(pubYears).map(Number).sort((a, b) => a - b).map((y) => ({ year: y, papers: pubYears[y] }));
 
+      const byPub = {};
+      papers.forEach((p) => {
+        if (!p.year || !p.found) return;
+        const b = byPub[p.year] || (byPub[p.year] = { year: p.year, citations: 0, n: 0 });
+        b.citations += p.citations || 0;
+        b.n += 1;
+      });
+      const pubCites = Object.values(byPub).sort((a, b) => a.year - b.year)
+        .map((b) => ({ ...b, average: Math.round((b.citations / b.n) * 10) / 10 }));
+
       const hist = data.dates.map((d, i) => ({ date: d, citations: papers.reduce((s, p) => s + (p.history[i] || 0), 0) }));
 
       const charts = () => {
         drawChart($("chart-citations"), citeYears, { x: "year", bar: "citations", line: "cumulative", partial: (d) => d.year === year });
+        drawChart($("chart-by-pub"), pubCites, { x: "year", bar: "citations", line: "average", partial: (d) => d.year === year });
         drawChart($("chart-papers"), pubs, { x: "year", bar: "papers", height: 220, integer: true, partial: (d) => d.year === year });
         $("growth").hidden = hist.length < 2;
         if (hist.length > 1) drawChart($("chart-history"), hist, { x: "date", bar: null, line: "citations", height: 220, label: (d) => shortDate(d.date) });
