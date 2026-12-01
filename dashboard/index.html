@@ -390,6 +390,11 @@
     const repo = host && location.pathname.split("/").filter(Boolean)[0];
     const repoUrl = repo ? `https://github.com/${host[1]}/${repo}` : "";
     let foot = "Publications come from the ODISSEI Zotero library. Citation counts come from OpenAlex and usually differ from Google Scholar or Scopus. A preprint and its published version count as one publication when OpenAlex links them.";
+    const sel = data.selection;
+    if (sel && sel.default_from_year) {
+      const special = Object.entries(sel.from_year_by_folder || {}).map(([f, y]) => `from ${y} onwards for ${esc(f)}`);
+      foot += ` Publications are included from ${sel.default_from_year} onwards${special.length ? " (" + special.join("; ") + ")" : ""}.`;
+    }
     if (data.items_without_doi) foot += ` ${plural(data.items_without_doi, "Zotero item has", "Zotero items have")} no DOI and ${data.items_without_doi === 1 ? "is" : "are"} not included.`;
     if (repoUrl) foot += ` Data and code: <a href="${repoUrl}">${esc(host[1])}/${esc(repo)}</a>.`;
     $("footer").innerHTML = foot;
