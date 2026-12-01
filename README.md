@@ -2,7 +2,7 @@
 
 This repository tracks publications linked to [ODISSEI](https://odissei-data.nl) and the citations they receive. It reads the list of publications from the ODISSEI Zotero group library, looks up their citation counts on [OpenAlex](https://openalex.org), and publishes the results as a dashboard:
 
-**Dashboard: https://angelicamaineri.github.io/odissei-citations-tracker/**
+**Dashboard: [https://odissei-data.github.io/odissei-citations-tracker/](https://odissei-data.github.io/odissei-citations-tracker/)**
 
 Everything runs automatically on GitHub every Monday. Each run saves the latest numbers in this repository, so the repository's history is also a record of how citations have grown over time.
 
