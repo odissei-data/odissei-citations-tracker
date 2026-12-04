@@ -131,6 +131,11 @@ def doi_of(work):
     return (work.get("doi") or "").replace("https://doi.org/", "")
 
 
+def doi_key(doi):
+    """Compare DOIs without case or OSF version suffix: '10.31235/OSF.IO/X4KU2_v1' -> '10.31235/osf.io/x4ku2'."""
+    return re.sub(r"_v\d+$", "", (doi or "").strip().lower())
+
+
 def is_preprint(work):
     return (work.get("type") in OPENALEX_PREPRINT_TYPES
             or doi_of(work).lower().startswith(PREPRINT_DOI_PREFIXES))
@@ -193,7 +198,7 @@ with open("data/zotero_items.csv", newline="", encoding="utf-8") as file:
 keys_by_doi = defaultdict(list)
 for r in items:
     if r["doi"]:
-        keys_by_doi[r["doi"].lower()].append(r["zotero_key"])
+        keys_by_doi[doi_key(r["doi"])].append(r["zotero_key"])
 
 
 def zotero_link(key):
@@ -223,11 +228,11 @@ for row in (r for r in items if not r["doi"]):
     for work in candidates:
         sim, prefix = title_match(title, cut_off, work)
         if sim >= CHECK_SIMILARITY or prefix:
-            (taken if doi_of(work).lower() in keys_by_doi else matching).append((sim, work))
+            (taken if doi_key(doi_of(work)) in keys_by_doi else matching).append((sim, work))
 
     if not matching and taken:
         sim, work = max(taken, key=lambda t: t[0])
-        others = ", ".join(keys_by_doi[doi_of(work).lower()])
+        others = ", ".join(keys_by_doi[doi_key(doi_of(work))])
         out.update(decision="duplicate", title_similarity=f"{sim:.2f}",
                    reason=f"the matching DOI is already on Zotero item {others}: if it is the same version, "
                           "merge the two items; if one is the preprint, give it the preprint's DOI")
@@ -246,7 +251,7 @@ for row in (r for r in items if not r["doi"]):
         best = matching[0][1]
         twin = next((w for s, w in matching[1:] if s >= ADD_SIMILARITY
                      and is_preprint(w) == is_preprint(best)
-                     and doi_of(w).lower() != doi_of(best).lower()), None)
+                     and doi_key(doi_of(w)) != doi_key(doi_of(best))), None)
         decision, reason, sim = judge(row, title, cut_off, best, twin)
         out.update(decision=decision, reason=reason, title_similarity=f"{sim:.2f}")
 
@@ -279,7 +284,7 @@ for row in (r for r in items if r["doi"] and not r["year"]):
 openalex_ids = {}
 if os.path.exists("data/citations.csv"):
     with open("data/citations.csv", newline="", encoding="utf-8") as file:
-        openalex_ids = {r["doi"].lower(): r["openalex_id"] for r in csv.DictReader(file)}
+        openalex_ids = {doi_key(r["doi"]): r["openalex_id"] for r in csv.DictReader(file)}
 
 groups = defaultdict(list)
 for row in items:
@@ -299,7 +304,7 @@ STATUS = [  # (status, what to do), in order of urgency
 ]
 dup_rows = []
 for number, group in enumerate((g for g in groups.values() if len(g) > 1), start=1):
-    dois = [r["doi"].lower() for r in group]
+    dois = [doi_key(r["doi"]) for r in group]
     if "" in dois:
         status = "one has no DOI"
     elif len(set(dois)) < len(dois):
@@ -311,7 +316,7 @@ for number, group in enumerate((g for g in groups.values() if len(g) > 1), start
     for row in group:
         dup_rows.append({"group": number, "status": status, "what_to_do": dict(STATUS)[status],
                          "zotero_key": row["zotero_key"], "item_type": row["item_type"], "doi": row["doi"],
-                         "openalex_id": openalex_ids.get(row["doi"].lower(), ""), "year": row["year"],
+                         "openalex_id": openalex_ids.get(doi_key(row["doi"]), ""), "year": row["year"],
                          "title": row["title"], "folders": row["folders"],
                          "open_in_zotero": zotero_link(row["zotero_key"])})
 rank = {s: i for i, (s, _) in enumerate(STATUS)}
