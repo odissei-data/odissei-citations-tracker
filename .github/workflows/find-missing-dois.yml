@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/doi_suggestions.csv data/date_suggestions.csv
+          git add data/doi_suggestions.csv data/date_suggestions.csv data/zotero_duplicates.csv
           git diff --cached --quiet || git commit -m "DOI and date suggestions $(date -u +%F) (dry run)"
           git pull --rebase
           git push
