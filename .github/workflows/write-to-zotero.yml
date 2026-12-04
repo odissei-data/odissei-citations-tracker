@@ -1,0 +1,54 @@
+name: Write suggestions to Zotero
+
+# Only runs when you click "Run workflow" on the Actions tab.
+# Writes the suggestions from the last dry run (data/doi_suggestions.csv, data/date_suggestions.csv)
+# to Zotero, using the odisseitracker account. Every change is logged in data/zotero_changes.csv.
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: "What to write"
+        type: choice
+        options:
+          - dois
+          - dates
+          - doi-to-check
+          - everything
+        default: dois
+      limit:
+        description: "At most this many items (0 = no limit)"
+        type: string
+        default: "5"
+
+permissions:
+  contents: write          # lets the workflow save the change log and backup
+
+concurrency:
+  group: update-citations  # never runs at the same time as the other workflows
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/write_to_zotero.py
+        env:
+          ZOTERO_WRITE_API_KEY: ${{ secrets.ZOTERO_WRITE_API_KEY }}
+          ZOTERO_LIBRARY_ID: ${{ vars.ZOTERO_LIBRARY_ID }}
+          ZOTERO_LIBRARY_TYPE: ${{ vars.ZOTERO_LIBRARY_TYPE }}
+          WHAT: ${{ inputs.what }}
+          LIMIT: ${{ inputs.limit }}
+      - name: Save the change log and backup
+        if: always()       # also after a partly failed run, so no change goes unlogged
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/zotero_changes.csv data/zotero_backup || true
+          git diff --cached --quiet || git commit -m "Zotero changes $(date -u +%F): ${{ inputs.what }}, limit ${{ inputs.limit }}"
+          git pull --rebase
+          git push
