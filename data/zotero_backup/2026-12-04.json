@@ -1,0 +1,416 @@
+[
+ {
+  "key": "R2VZJYPS",
+  "version": 1983,
+  "itemType": "preprint",
+  "title": "Cities and Tasks",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Hans",
+    "lastName": "Koster"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Ceren",
+    "lastName": "Ozgen"
+   }
+  ],
+  "abstractNote": "This paper explores the relationship between routine-biased technological change and agglomeration economies. Using administrative data from the Netherlands, we first show that in dense areas, jobs are less routine-task intensive (i.e. less repetitive and automatable), meaning that jobs cover a larger spectrum of tasks. We then explore how the routine intensity of jobs affects the urban wage premium. We find that the urban wage premium is higher for workers performing non-routine tasks, particularly analytic tasks, while it is absent for workers in routine task intensive jobs. These findings also hold within skill groups and suggest that routinisation increases spatial wage and skill inequality within urban areas. We further provide suggestive evidence that a better matching of skills to jobs and increased learning opportunities in cities can explain these findings.",
+  "genre": "Discussion paper",
+  "repository": "",
+  "archiveID": "",
+  "place": "Rochester, NY",
+  "date": "2021-04-03",
+  "series": "",
+  "seriesNumber": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://papers.ssrn.com/abstract=3818641",
+  "accessDate": "2021-11-11T12:41:02Z",
+  "archive": "SSRN",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "papers.ssrn.com",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "Ceren Ozgen",
+    "type": 1
+   },
+   {
+    "tag": "Cities and Tasks",
+    "type": 1
+   },
+   {
+    "tag": "Core (MAD 2019)"
+   },
+   {
+    "tag": "Hans Koster",
+    "type": 1
+   },
+   {
+    "tag": "SSRN",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "2JS8MMR3"
+  ],
+  "relations": {},
+  "dateAdded": "2021-12-02T15:00:35Z",
+  "dateModified": "2026-11-10T13:16:37Z"
+ },
+ {
+  "key": "LKT3KFHQ",
+  "version": 815,
+  "itemType": "preprint",
+  "title": "Column Vocabulary Association (CVA): semantic interpretation of dataless tables",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Margherita",
+    "lastName": "Martorana"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Xueli",
+    "lastName": "Pan"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Benno",
+    "lastName": "Kruit"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Tobias",
+    "lastName": "Kuhn"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Jacco",
+    "lastName": "van Ossenbruggen"
+   }
+  ],
+  "abstractNote": "Traditional Semantic Table Interpretation (STI) methods rely primarily on the underlying table data to create semantic annotations. This year’s SemTab challenge introduced the “Metadata to KG” track, which focuses on performing STI by using only metadata information, without access to the underlying data. In response to this new challenge, we introduce a new term: Column Vocabulary Association (CVA). This term refers to the task of semantic annotation of column headers solely based on metadata information. In this study, we evaluate the performance of various methods in executing the CVA task, including a Large Language Models (LLMs) and Retrieval Augmented Generation (RAG) approach, as well as a more traditional similarity approach with SemanticBERT. Our methodology uses a zero-shot setting, with no pretraining or examples passed to the Large Language Models (LLMs), as we aim to avoid a domain-specific setting.",
+  "genre": "",
+  "repository": "arXiv",
+  "archiveID": "arXiv:2409.13709",
+  "place": "",
+  "date": "2024-09-06",
+  "series": "",
+  "seriesNumber": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "http://arxiv.org/abs/2409.13709",
+  "accessDate": "2024-09-27T09:23:39Z",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Column Vocabulary Association (CVA)",
+  "language": "en",
+  "libraryCatalog": "arXiv.org",
+  "callNumber": "",
+  "rights": "",
+  "extra": "arXiv:2409.13709 [cs]",
+  "tags": [
+   {
+    "tag": "Computer Science - Artificial Intelligence",
+    "type": 1
+   },
+   {
+    "tag": "Computer Science - Computation and Language",
+    "type": 1
+   },
+   {
+    "tag": "Roadmap"
+   }
+  ],
+  "collections": [
+   "QQXL69VK"
+  ],
+  "relations": {},
+  "dateAdded": "2024-09-27T09:23:39Z",
+  "dateModified": "2024-09-27T09:24:09Z"
+ },
+ {
+  "key": "82KWMH7K",
+  "version": 1360,
+  "itemType": "book",
+  "title": "Complex Networks & Their Applications XIV: Proceedings of The Fourteenth International Conference on Complex Networks and their Applications: COMPLEX NETWORKS 2025. Volume 4",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Hocine",
+    "lastName": "Cherifi"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Luis M.",
+    "lastName": "Rocha"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Chantal",
+    "lastName": "Cherifi"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Zeynep",
+    "lastName": "Ertem"
+   }
+  ],
+  "abstractNote": "This book highlights cutting-edge research in the field of network science, offering scientists, researchers, students and practitioners a unique update on the latest advances in theory and a multitude of applications. It presents the peer-reviewed proceedings of the XIV International Conference on Complex Networks and their Applications (COMPLEX NETWORKS 2025). The carefully selected papers cover a wide range of theoretical topics such as network embedding and network geometry; community structure, network dynamics; diffusion, epidemics and spreading processes; machine learning and graph neural networks as well as all the main network applications, including social and political networks; networks in finance and economics; biological networks and technological networks.",
+  "series": "",
+  "seriesNumber": "",
+  "volume": "",
+  "numberOfVolumes": "",
+  "edition": "",
+  "date": "2026-04-25",
+  "publisher": "Springer Nature",
+  "place": "",
+  "originalDate": "",
+  "originalPublisher": "",
+  "originalPlace": "",
+  "format": "",
+  "numPages": "409",
+  "ISBN": "978-3-032-16719-4",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Complex Networks & Their Applications XIV",
+  "language": "en",
+  "libraryCatalog": "Google Books",
+  "callNumber": "",
+  "rights": "",
+  "extra": "Google-Books-ID: z7bTEQAAQBAJ",
+  "tags": [
+   {
+    "tag": "Computers / Artificial Intelligence / General",
+    "type": 1
+   },
+   {
+    "tag": "Science / System Theory",
+    "type": 1
+   },
+   {
+    "tag": "Technology & Engineering / Engineering (General)",
+    "type": 1
+   },
+   {
+    "tag": "Technology & Engineering / General",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "4YDIIML6"
+  ],
+  "relations": {},
+  "dateAdded": "2026-05-04T08:43:42Z",
+  "dateModified": "2026-05-04T08:43:42Z"
+ },
+ {
+  "key": "9MKB96G5",
+  "version": 287,
+  "itemType": "preprint",
+  "title": "Correcting inferences for volunteer-collected data with geospatial sampling bias",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Peter",
+    "lastName": "Lugtig"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Erik-Jan",
+    "lastName": "van Kesteren"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Annemarie",
+    "lastName": "Timmers"
+   }
+  ],
+  "abstractNote": "Citizen science projects in which volunteers collect data are increasingly popular due to their ability to engage the public with scientific questions. The scientific value of these data are however hampered by several biases. In this paper, we deal with geospatial sampling bias by enriching the volunteer-collected data with geographical covariates, and then using regression-based models to correct for bias. We show that night sky brightness estimates change substantially after correction, and that the corrected inferences better represent an external satellite-derived measure of skyglow. We conclude that geospatial bias correction can greatly increase the scientific value of citizen science projects.",
+  "genre": "",
+  "repository": "arXiv",
+  "archiveID": "arXiv:2209.04193",
+  "place": "",
+  "date": "2022-09-09",
+  "series": "",
+  "seriesNumber": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "http://arxiv.org/abs/2209.04193",
+  "accessDate": "2022-09-12T08:00:40Z",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "",
+  "libraryCatalog": "arXiv.org",
+  "callNumber": "",
+  "rights": "",
+  "extra": "arXiv:2209.04193 [stat]",
+  "tags": [
+   {
+    "tag": "Roadmap (Citizen Science)"
+   },
+   {
+    "tag": "Statistics - Applications",
+    "type": 1
+   },
+   {
+    "tag": "Statistics - Methodology",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2022-09-12T08:00:40Z",
+  "dateModified": "2022-11-17T10:44:20Z"
+ },
+ {
+  "key": "RLF6N66C",
+  "version": 799,
+  "itemType": "journalArticle",
+  "title": "Fulfilling data access obligations: How could (and should) platforms facilitate data donation studies?",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Valerie",
+    "lastName": "Hase"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Jef",
+    "lastName": "Ausloos"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Laura",
+    "lastName": "Boeschoten"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Nico",
+    "lastName": "Pfiffner"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Heleen",
+    "lastName": "Janssen"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Theo",
+    "lastName": "Araujo"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Thijs",
+    "lastName": "Carrière"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Claes de",
+    "lastName": "Vreese"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Jörg",
+    "lastName": "Haßler"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Felicia",
+    "lastName": "Loecherbach"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Zoltán",
+    "lastName": "Kmetty"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Judith",
+    "lastName": "Möller"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Jakob",
+    "lastName": "Ohme"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Elisabeth",
+    "lastName": "Schmidbauer"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Bella",
+    "lastName": "Struminskaya"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Damian",
+    "lastName": "Trilling"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Kasper",
+    "lastName": "Welbers"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Mario",
+    "lastName": "Haim"
+   }
+  ],
+  "abstractNote": "This study critically discusses platforms’ non-compliance with data access based on a collaborative policy effort from scholars engaging in data donation studies.",
+  "publicationTitle": "Internet Policy Review",
+  "publisher": "",
+  "place": "",
+  "date": "2024/9/16",
+  "volume": "13",
+  "issue": "3",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://policyreview.info/articles/analysis/fulfilling-data-access-obligations",
+  "accessDate": "2024-09-19T06:28:33Z",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "2197-6775",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Fulfilling data access obligations",
+  "language": "",
+  "libraryCatalog": "policyreview.info",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2024-09-19T06:28:41Z",
+  "dateModified": "2024-09-19T06:28:43Z"
+ }
+]
