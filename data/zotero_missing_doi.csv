@@ -1,5 +1,6 @@
 zotero_key,title,item_type
 TBF4EN38,Subjective Well-Being After Disability Onset: The Buffering Role of Individual and Partner Personality - ProQuest,webpage
+D2DI58VQ,Jobs or The Planet? Investigating Pro-Environmental Attitudes under Labour Market Insecurity: The Role of Religiosity and Values,thesis
 ZUC4QDUR,Self-report and administrative adversity measures can have opposite associations with adult cognition: Evidence from 10 years of data,journalArticle
 M6YCX7BU,Pre-training Graph Neural Networks to Predict Women’s Fertility Intentions from Ego-Network Surveys,thesis
 VZC3Y7S2,Public Attitudes and Chairmanship in International Organizations,journalArticle
@@ -11,7 +12,6 @@ NM62L4YN,Too competitive to care? The overall explanatory power of personality f
 GR4VB3FD,When Politics Meets Household Finance: The Role of Government Dissatisfaction,journalArticle
 N5ISC7HW,Multidimensional Well-being Measurement Beyond Standard Preference Assumptions,journalArticle
 ZGF2TGIZ,When AI Does the Work: Does Attribution Shape Meaning and Effort?,journalArticle
-D2DI58VQ,Jobs or The Planet? Investigating Pro-Environmental Attitudes under Labour Market Insecurity: The Role of Religiosity and Values,journalArticle
 Z7A3T38T,Urban versus Rural Labor Patterns - A Gendered Moderation Tobit model of Hours Worked,journalArticle
 ICBC3WQM,Parental Leave in the Netherlands: Effects on Gendered Economic Inequalities,journalArticle
 HWERWQ9C,Intergenerational Effects of Experiencing Early Parental Divorce: Associations With,journalArticle
@@ -45,6 +45,7 @@ FGR8X83D,Chapter 4: Digital technologies and the future of social surveys,bookSe
 HJPVIK3R,Estimating the Long Term Effects of Health Events using DiD with Matching: A LISS Panel Study,journalArticle
 VWZGSJBR,Government trust and immunity: understanding seasonal flu vaccination uptake. Insights from a Multi-Year Panel Study in the Netherlands.,webpage
 XDDXKEFF,,webpage
+B74R3YSL,"SYNERGY+ A Large-Scale, Curated Benchmark Dataset of Expert Screening",preprint
 3X3262PG,SSHOC-NL KG: Towards a Knowledge Graph for Social Sciences and Humanities,journalArticle
 77RUWQKL,Blogs Archives -,blogPost
 RJWTRIJW,Understanding widening socio-economic inequities in cardiovascular disease mortality in the Netherlands: A mixed methods protocol,preprint
@@ -53,7 +54,6 @@ FY6NL83I,"Smart brands, trustworthy people, and evil words: sub-lexical distribu
 XMTP48D2,Resource not found,webpage
 GZYP2XVP,"Advanced Information Systems Engineering: 38th International Conference, CAiSE 2026, Verona, Italy, June 8–12, 2026, Proceedings, Part I",book
 NPJ2VMG2,Six Ways to Evaluate a Policy using R: Comparative Case Studies of Proposition 99,webpage
-82KWMH7K,Complex Networks & Their Applications XIV: Proceedings of The Fourteenth International Conference on Complex Networks and their Applications: COMPLEX NETWORKS 2025. Volume 4,book
 YMF935ZB,The Network of National COVID-19 Data ... | Open Research Europe,webpage
 VN9T89E7,From Social Attitudes to Outcomes: The Role ... | Open Research Europe,webpage
 38AFNR7M,Podcast Series on Survey Research,blogPost
@@ -70,18 +70,15 @@ LSJZZ2RH,Time to Give: Poor Health as a Trigger for Inter-Vivos Transfers,journa
 H7GJ3IPD,"Families, households, networks: Rethinking the relational structure of families through large-scale network data",webpage
 Q96Q2T3S,Assessing Mobile Instant Messenger Networks with Donated Data,webpage
 Z3FXMNHG,"Essential Workers and Wage Inequality: Wage Diﬀerentials before and during the Covid-19 Pandemic, 2006 to 2022",webpage
-RLF6N66C,Fulfilling data access obligations: How could (and should) platforms facilitate data donation studies?,journalArticle
 9AAAYA5J,"To democratize research with sensitive data, we should make synthetic data more accessible",preprint
 JRWEVQNJ,The Impact of School and Family Networks on COVID-19 Infections Among Dutch Students: A Study Using Population-Level Registry Data,preprint
 F66TU8I2,Best practices for studies using digital data donation,document
 YF86EHEW,Improving Correlation Capture in Generating Imbalanced Data using Differentially Private Conditional GANs,preprint
-9MKB96G5,Correcting inferences for volunteer-collected data with geospatial sampling bias,preprint
 VVDE3HSY,"A Comment on ""Discontinuities in the age-victimisation profile and the determinants of victimisation""",preprint
 K4DYB6PP,"A comment on: ""Increasing the Retirement Age: Policy Effects and Underlying Mechanisms""",preprint
 MDXGZADX,"A comment on ""Do Doctors Improve the Health Care of Their Parents? Evidence from Admission Lotteries"" by Artmann et al. (2022)",preprint
 KCF53XQF,"A comment on ""What Happens to Workers at Firms that Automate?""",preprint
 LSWP2PRD,Text classification of column headers with a controlled vocabulary: leveraging LLMs for metadata enrichment,preprint
-LKT3KFHQ,Column Vocabulary Association (CVA): semantic interpretation of dataless tables,preprint
 MN5NAZA3,Zero-Shot Topic Classiﬁcation of Column Headers: Leveraging LLMs for Metadata Enrichment,journalArticle
 NHIFLIDT,Connecting the Dots: Transparent FAIRiﬁcation of Restricted Data,conferencePaper
 QYNGIHYP,Secure Platform for Processing Sensitive Data on Shared HPC Systems,preprint
@@ -104,7 +101,6 @@ TMV5PBJ7,Wealth and consumption over the life cycle with pension plans and durab
 MKAR7V8L,Wage markups and buyer power in intermediate input markets,preprint
 KA7ML6NB,The Economic Value of Eliminating Diseases,report
 WEJCH58K,Comparing imputation methods using expenditure surveys and unlinkable administrative data: an application to household consumption behaviour in the Netherlands,preprint
-R2VZJYPS,Cities and Tasks,preprint
 UUU2S787,Heterogeneity and persistence in tax responsiveness: Evidence from owner-managed companies,journalArticle
 585PSQ8A,Inequalities in education for democracy: Governance and supply of educational opportunities in the civic domain,thesis
 62G3ZBBR,Impact of Famine Exposure in Utero on Labor Market Behavior and Health Later in Life,conferencePaper
