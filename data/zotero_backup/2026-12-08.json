@@ -10365,5 +10365,922 @@
   },
   "dateAdded": "2026-10-09T06:42:17Z",
   "dateModified": "2026-11-30T13:22:32Z"
+ },
+ {
+  "key": "ZTFFYYZK",
+  "version": 825,
+  "itemType": "webpage",
+  "title": "Actor, Partner, and Similarity Effects of Attachment Anxiety and Avoidance on Well-being and Health in Romantic Couples",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Rebekka",
+    "lastName": "Weidmann"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Hyewon",
+    "lastName": "Yang"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Mariah",
+    "lastName": "Purol"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "William",
+    "lastName": "Chopik"
+   }
+  ],
+  "abstractNote": "",
+  "websiteTitle": "",
+  "websiteType": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://scholar.google.com/scholar_url?url=https://osf.io/5mp3z/download&hl=en&sa=X&d=5386805381128122428&ei=vkceZ9-GMqux6rQPv4XokQE&scisig=AFWwaeYNlt2zi5qx7bfN3JsudDmH&oi=scholaralrt&hist=PTX-OlwAAAAJ:16197074025905864147:AFWwaebvFXdXKMJ7RxzQB9JEEwZE&html=&pos=0&folt=kw",
+  "accessDate": "2024-10-28T08:17:08Z",
+  "shortTitle": "",
+  "language": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "XRDHWFCH"
+  ],
+  "relations": {},
+  "dateAdded": "2024-10-28T08:19:58Z",
+  "dateModified": "2024-10-28T08:19:58Z"
+ },
+ {
+  "key": "GZYP2XVP",
+  "version": 1400,
+  "itemType": "book",
+  "title": "Advanced Information Systems Engineering: 38th International Conference, CAiSE 2026, Verona, Italy, June 8–12, 2026, Proceedings, Part I",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Lidia",
+    "lastName": "Fuentes"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Pierluigi",
+    "lastName": "Plebani"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Carlo",
+    "lastName": "Combi"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Hajo",
+    "lastName": "Reijers"
+   }
+  ],
+  "abstractNote": "The two-volume set LNCS 16558 + 16559 constitutes the proceedings of the 38th International Conference on Advanced Information Systems Engineering, CAiSE 2026, which took place in Verona, Italy, during June 2026. The 46 full papers included in the proceedings were carefully reviewed and selected from 331 submissions. The papers were organized in topical sections as follows:  Part I: Enterprise Intelligence, Complexity, and Decision Support; Forecasting, Drift, and Prescriptive Process Analytics; Conceptual Modeling, Ontologies, and Value; Enriching Process Mining with Context and Sustainability; Human-in-the-Loop Engineering and Development Practices; Process Discovery and Analysis; Engineering AI Systems across Cloud, Edge, and Cyber-Physical Environments;  Part II: LLM-Driven Modeling and Human–AI Collaboration; Agent-Based and Multi-Stakeholder Process Interaction; LLMs and AI for Process Understanding; Predictive and Neuro-Symbolic Process Analytics; Responsible, Fair, and Human-Centered AI; Object-Centric Process Mining and Conformance; Process Mining Data Quality and Repair.",
+  "series": "",
+  "seriesNumber": "",
+  "volume": "",
+  "numberOfVolumes": "",
+  "edition": "",
+  "date": "2026-06-07",
+  "publisher": "Springer Nature",
+  "place": "",
+  "originalDate": "",
+  "originalPublisher": "",
+  "originalPlace": "",
+  "format": "",
+  "numPages": "421",
+  "ISBN": "978-3-032-28110-4",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Advanced Information Systems Engineering",
+  "language": "en",
+  "libraryCatalog": "Google Books",
+  "callNumber": "",
+  "rights": "",
+  "extra": "Google-Books-ID: J4vjEQAAQBAJ",
+  "tags": [
+   {
+    "tag": "Computers / Business & Productivity Software / General",
+    "type": 1
+   },
+   {
+    "tag": "Computers / Computer Science",
+    "type": 1
+   },
+   {
+    "tag": "Computers / Database Administration & Management",
+    "type": 1
+   },
+   {
+    "tag": "Computers / General",
+    "type": 1
+   },
+   {
+    "tag": "Computers / Information Technology",
+    "type": 1
+   },
+   {
+    "tag": "Computers / Operating Systems / General",
+    "type": 1
+   },
+   {
+    "tag": "Computers / Software Development & Engineering / General",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "4YDIIML6"
+  ],
+  "relations": {},
+  "dateAdded": "2026-06-15T07:32:25Z",
+  "dateModified": "2026-06-15T07:32:25Z"
+ },
+ {
+  "key": "Q96Q2T3S",
+  "version": 840,
+  "itemType": "webpage",
+  "title": "Assessing Mobile Instant Messenger Networks with Donated Data",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Rense",
+    "lastName": "Corten"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Laura",
+    "lastName": "Boeschoten"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Thijs",
+    "lastName": "Carrière"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Stein",
+    "lastName": "Jongerius"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Bella",
+    "lastName": "Struminskaya"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Joris",
+    "lastName": "Mulder"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Parisa",
+    "lastName": "Zahedi"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Shiva Nadi",
+    "lastName": "Najafabadi"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Adriënne",
+    "lastName": "Mendrik"
+   }
+  ],
+  "abstractNote": "Despite the increasing popularity and importance of mobile instant messenger services\n(MIMSs) such as WhatsApp, Telegram and Signal, the vast majority of the research on social\nmedia is focused on the “traditional” social media platforms such as Twitter and Facebook,\nmostly due to the diﬃculty of accessing MIMSs data. Consequently, we lack knowledge about\neven the most basic topological features of the societal-scale instant messenger network. To\novercome this knowledge gap, we employ the innovative approach of data donation by\nrespondents of a high-quality probability-based panel in the Netherlands (the LISS panel) to\ncollect user data while preserving their privacy. Focusing on WhatsApp as the most popular\nMIMS, this study collects the first measurement of MIMS usage on a national probability\nsample. We find that the degree distribution of contacts is best approximated by a log-normal\ndistribution, while the distribution of group membership is best approximated by the\nexponential distribution. At the individual level, we find that predictors of degree derived\nfrom the literature on extended networks mostly replicate.",
+  "websiteTitle": "",
+  "websiteType": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://scholar.google.com/scholar_url?url=https://osf.io/x4ku2/download&hl=en&sa=X&d=4454138146657299701&ei=oSMlZ57ECsXFy9YPrei80AE&scisig=AFWwaeYf7-eD9br8ck9tjrOPlJ4k&oi=scholaralrt&hist=PTX-OlwAAAAJ:16197074025905864147:AFWwaebvFXdXKMJ7RxzQB9JEEwZE&html=&pos=0&folt=kw",
+  "accessDate": "2024-11-04T08:41:56Z",
+  "shortTitle": "",
+  "language": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2024-11-04T08:41:56Z",
+  "dateModified": "2024-11-04T08:44:35Z"
+ },
+ {
+  "key": "F66TU8I2",
+  "version": 755,
+  "itemType": "document",
+  "title": "Best practices for studies using digital data donation",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Thijs C.",
+    "lastName": "Carriere"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Laura",
+    "lastName": "Boeschoten"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Bella",
+    "lastName": "Struminskaya"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Heleen L.",
+    "lastName": "Janssen"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Niek C.",
+    "lastName": "de Schipper"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Theo",
+    "lastName": "Araujo"
+   }
+  ],
+  "abstractNote": "Digital trace data form a rich, growing source of data for social sciences and humanities. Data donation offers an innovative and ethical approach to collect these digital trace data. In data donation studies, participants request a copy of the digital trace data a data controller (e.g., large digital social media or video platforms) collected about them. The European Union’s General Data Protec- tion Regulation obliges platforms to provide such a copy. Next, the participant can choose to share (part of) this data copy with the researcher. This way, the researcher can obtain the digital trace data of interest with active consent of the participant. Setting up a data donation study involves several steps and consid- erations. If executed poorly, these steps might threaten a study’s quality. In this paper, we introduce a workflow for setting up a robust data donation study. This workflow is based on error sources identified in the Total Error Framework for data donation by Boeschoten et al. (2022) as well as on experiences in earlier data donation studies by the authors. The workflow is discussed in detail and linked to challenges and considerations for each step. We aim to provide a start- ing point with guidelines for researchers seeking to set up and conduct a data donation study.",
+  "type": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://scholar.google.com/scholar_url?url=https://files.osf.io/v1/resources/3vhbj/providers/osfstorage/6528f38e282745032cb86392%3Fformat%3Dpdf%26action%3Ddownload%26direct%26version%3D3&hl=en&sa=X&d=851329149802632871&ei=02sXZpLTA7iDy9YPnaGr4AI&scisig=AFWwaeYdyiEH5VGv-6EjMCitDqgZ&oi=scholaralrt&hist=PTX-OlwAAAAJ:16197074025905864147:AFWwaebvFXdXKMJ7RxzQB9JEEwZE&html=&pos=0&folt=kw",
+  "accessDate": "2024-04-11T08:17:27Z",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "",
+  "libraryCatalog": "",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "Data donation"
+   },
+   {
+    "tag": "Data quality"
+   },
+   {
+    "tag": "Digital trace data"
+   },
+   {
+    "tag": "Local processing"
+   },
+   {
+    "tag": "Privacy preservation"
+   }
+  ],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2024-04-11T08:17:27Z",
+  "dateModified": "2024-04-11T08:24:01Z"
+ },
+ {
+  "key": "Z3FXMNHG",
+  "version": 826,
+  "itemType": "webpage",
+  "title": "Essential Workers and Wage Inequality: Wage Diﬀerentials before and during the Covid-19 Pandemic, 2006 to 2022",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Christoph",
+    "lastName": "Janietz"
+   }
+  ],
+  "abstractNote": "In 2020, several governments declared specific occupations as essential for maintaining\nthe functioning of society in response to the Covid-19 pandemic. A current question in\nthe public debate on fair pay is whether essential workers are suﬃciently remunerated.\nUsing data from the Netherlands, I analyze the wages of essential workers relative to other\nworkers before and during the Covid-19 pandemic. Wage decompositions indicate that,\nbetween 2006 and 2019, essential workers earned less compared to other workers within\nhigher-paid strata, while they earned more within lower-paid strata of the occupational\nstructure in the Netherlands. These wage diﬀerentials are shaped by sex composition\nand sectoral employment. In addition, I employ a diﬀerence-in-diﬀerences design based\non quarterly data between 2017 and 2022 to assess whether the onset of the Covid-19\npandemic reduced an existing average wage gap in response to an increasing public appre-\nciation of essential work. Results indicate that the collective experience of the Covid-19\npandemic has not benefited essential workers in the short-term.",
+  "websiteTitle": "",
+  "websiteType": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://scholar.google.com/scholar_url?url=https://files.osf.io/v1/resources/c2qj3/providers/osfstorage/6720d60b3aa885f2e51b30d1%3Faction%3Ddownload%26direct%26version%3D3&hl=en&sa=X&d=17324465607693969458&ei=oSMlZ57ECsXFy9YPrei80AE&scisig=AFWwaeY2e-MnAYNp_IWCWcVkFWfA&oi=scholaralrt&hist=PTX-OlwAAAAJ:16197074025905864147:AFWwaebvFXdXKMJ7RxzQB9JEEwZE&html=&pos=1&folt=kw",
+  "accessDate": "2024-11-04T08:37:54Z",
+  "shortTitle": "",
+  "language": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "essential workers"
+   },
+   {
+    "tag": "occupations"
+   },
+   {
+    "tag": "social stratification"
+   },
+   {
+    "tag": "wage inequality"
+   }
+  ],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2024-11-04T08:40:54Z",
+  "dateModified": "2024-11-04T08:40:54Z"
+ },
+ {
+  "key": "H7GJ3IPD",
+  "version": 871,
+  "itemType": "webpage",
+  "title": "Families, households, networks: Rethinking the relational structure of families through large-scale network data",
+  "creators": [
+   {
+    "creatorType": "author",
+    "name": "Nicolás Soler"
+   },
+   {
+    "creatorType": "author",
+    "name": "Tom Emery"
+   },
+   {
+    "creatorType": "author",
+    "name": "Agnieszka Kanas"
+   }
+  ],
+  "abstractNote": "Families are important sources of social support, yet this support is not\navailable to everyone. Support availability partly depends on the relationships that\nbind family members together into a family structure. Researchers increasingly\nanalyze such relational structure through a network rather than a household\nperspective. We identify two issues with this approach: an inattention to the\nimportance of co-residence for support availability and an assumption that family\nnetworks do not overlap. We tackle these issues by conceptualizing families as a\nnetwork of households interconnected at a population scale. Our approach efficiently\ncaptures both co-residence patterns and the intergenerational structure of families\nup to four degrees of separation from a central household. We illustrate the potential\nof our approach by constructing the ego-networks of 668,190 households with\nchildren ages 0-4 using register data from the Netherlands. Through descriptive\nanalysis we reveal significant heterogeneity in family network characteristics,\nincluding size, density, relationship composition, and network overlap. Our approach\nprovides a promising framework for studying family structures beyond traditional\nhousehold and network perspectives.",
+  "websiteTitle": "",
+  "websiteType": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://scholar.google.com/scholar_url?url=https://osf.io/wxqyt/download&hl=en&sa=X&d=15167575795885083717&ei=CA5nZ5b0OMyR6rQPmdmxyA0&scisig=AFWwaeZEotzlFpGb5Hf9nDWF2S9a&oi=scholaralrt&hist=PTX-OlwAAAAJ:16197074025905864147:AFWwaebvFXdXKMJ7RxzQB9JEEwZE&html=&pos=0&folt=kw",
+  "accessDate": "2025-01-03T10:13:02Z",
+  "shortTitle": "",
+  "language": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "computation social science"
+   },
+   {
+    "tag": "family network"
+   },
+   {
+    "tag": "family structure"
+   },
+   {
+    "tag": "kinship"
+   },
+   {
+    "tag": "social support"
+   }
+  ],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2025-01-03T10:13:02Z",
+  "dateModified": "2025-01-03T10:15:41Z"
+ },
+ {
+  "key": "VN9T89E7",
+  "version": 984,
+  "itemType": "webpage",
+  "title": "From Social Attitudes to Outcomes: The Role ... | Open Research Europe",
+  "creators": [],
+  "abstractNote": "",
+  "websiteTitle": "",
+  "websiteType": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://open-research-europe.ec.europa.eu/articles/5-146",
+  "accessDate": "2025-06-02T07:48:39Z",
+  "shortTitle": "",
+  "language": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "4YDIIML6"
+  ],
+  "relations": {},
+  "dateAdded": "2025-06-02T07:48:43Z",
+  "dateModified": "2025-06-02T07:48:43Z"
+ },
+ {
+  "key": "AS36YFAD",
+  "version": 3,
+  "itemType": "manuscript",
+  "title": "From Subsidies to Loans: The Effects of a National Student Finance Reform on the Choices of Secondary School Students",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Alexandra",
+    "lastName": "de Gendre"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Jan",
+    "lastName": "Kabatek"
+   }
+  ],
+  "abstractNote": "We analyse the effects of a national student finance reform in the Netherlands, which replaced universal subsidies for higher education students by low-interest loans. We show that this reform had a large impact on education choices of secondary school students, lowering their enrolments in college-preparing tracks and increasing the share of students specializing in STEM subjects. The reform also affected the living arrangements of new college entrants. Our findings highlight that secondary school students respond to the modes of higher education financing well ahead of their graduation, and that financial aid uncertainty alone can deter many from pursuing higher education.",
+  "manuscriptType": "Working paper",
+  "institution": "",
+  "place": "Rochester, NY",
+  "date": "2021-09-04",
+  "numPages": "",
+  "number": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://papers.ssrn.com/abstract=3917301",
+  "accessDate": "2021-11-15T11:20:26Z",
+  "archive": "SSRN",
+  "archiveLocation": "",
+  "shortTitle": "From Subsidies to Loans",
+  "language": "en",
+  "libraryCatalog": "papers.ssrn.com",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "Netherlands",
+    "type": 1
+   },
+   {
+    "tag": "financial aid",
+    "type": 1
+   },
+   {
+    "tag": "higher education",
+    "type": 1
+   },
+   {
+    "tag": "policy uncertainty",
+    "type": 1
+   },
+   {
+    "tag": "student finance",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "2JS8MMR3"
+  ],
+  "relations": {},
+  "dateAdded": "2021-12-02T15:00:35Z",
+  "dateModified": "2021-12-02T15:00:35Z"
+ },
+ {
+  "key": "UUU2S787",
+  "version": 822,
+  "itemType": "journalArticle",
+  "title": "Heterogeneity and persistence in tax responsiveness: Evidence from owner-managed companies",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Gabriella",
+    "lastName": "Massenz"
+   }
+  ],
+  "abstractNote": "We study responsiveness of owner-managed companies to a corporate income tax kink using Dutch tax records linking firms to their owners. The corporate taxable income elasticity (CETI) is 0.08, but tax sensitivity is over three times higher for firms using specific investment deductions. These are generous, allow for large depreciation and include assets that can reflect owner-managers’ consumption. The CETI rises with deductions’ use and is higher for large firms in industries with easy access to them. We document persistence at the kink, which is driven by large firms using deductions and whose owner-managers repeatedly target personal income tax kinks.",
+  "publicationTitle": "",
+  "publisher": "",
+  "place": "",
+  "date": "",
+  "volume": "",
+  "issue": "",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "Zotero",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "2JS8MMR3"
+  ],
+  "relations": {},
+  "dateAdded": "2024-10-14T07:35:38Z",
+  "dateModified": "2024-10-14T07:35:39Z"
+ },
+ {
+  "key": "F6IMA2TL",
+  "version": 911,
+  "itemType": "webpage",
+  "title": "Perceived stress in relation to working ... | Open Research Europe",
+  "creators": [
+   {
+    "creatorType": "author",
+    "name": "Van Hedel, Karen"
+   },
+   {
+    "creatorType": "author",
+    "name": "André, Stéfanie"
+   },
+   {
+    "creatorType": "author",
+    "name": "Besamusca, Janna"
+   },
+   {
+    "creatorType": "author",
+    "name": "Van Valkengoed, Irene"
+   },
+   {
+    "creatorType": "author",
+    "name": "Yerkes, Mara"
+   }
+  ],
+  "abstractNote": "Introduction\n\nStress is associated with adverse physical and mental health outcomes. While work hours have been linked to health and stress outcomes, part-time work may be used to manage work and care responsibilities and thus potentially reduce stress. We examined this relationship in the Netherlands, where part-time work is very common among women, during the COVID-19 pandemic – a period when stress levels were potentially high(er).\n\nMethods\n\nData included 1,220 men and women in the Netherlands aged 24 to 64 years from the COGIS-NL study (Wave 2, June 2020) and other modules of the Longitudinal Internet studies for the Social Sciences panel. Kitagawa-Oaxaca-Blinder decomposition analyses were used to analyse gender differences in perceived stress in relation to weekly work hours (<20 hours, short part-time; 20-34 hours, long part-time; 35 hours or more, full-time). Cross-sectional ordinary least squares regression analyses further tested these associations, and any potential mediation by perceived work-life balance, controlling for age, educational level, family situation, and employment situation.\n\nResults\n\nGender differences in stress can be attributed to differential effects of part-time employment on men and women’s perceived stress levels. Long part-time work hours were associated with lower stress levels for women, but not for men, and it was only associated with lower stress levels for mothers with co-resident minor children and not for women without. Perceived work-life balance was independently associated with stress but did not mediate the relationship between work hours and stress.\n\nConclusions\n\nHigher stress levels among women are likely attributable to differential effects of part-time work on men and women’s stress levels. Working fewer hours (<35) buffered perceived stress for mothers, but not for fathers or individuals without co-resident minor children. Although perceived work-life balance was associated with perceived stress, it did not influence the relationship of work hours with stress.",
+  "websiteTitle": "",
+  "websiteType": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://open-research-europe.ec.europa.eu/articles/5-35",
+  "accessDate": "2025-02-07T07:44:54Z",
+  "shortTitle": "",
+  "language": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "XRDHWFCH"
+  ],
+  "relations": {},
+  "dateAdded": "2025-02-07T07:45:00Z",
+  "dateModified": "2025-02-07T07:47:05Z"
+ },
+ {
+  "key": "VZC3Y7S2",
+  "version": 2025,
+  "itemType": "journalArticle",
+  "title": "Public Attitudes and Chairmanship in International Organizations",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Matthieu",
+    "lastName": "Vanderschommen"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Martijn",
+    "lastName": "Huysmans"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Philippe",
+    "lastName": "van Gruisen"
+   }
+  ],
+  "abstractNote": "We study whether chairmanship of an international organization affects citizens’ attitudes toward the organization. To identify a causal effect, we exploit exogenous variation in the rotation system of the Presidency of the Council of the European Union. Surprisingly, we do not find evidence that holding the Presidency affects citizen’s attitudes towards the EU. This null effect is present across different subgroups, model specifications and datasets. We provide some policy recommendations in the light of these findings.",
+  "publicationTitle": "",
+  "publisher": "",
+  "place": "",
+  "date": "",
+  "volume": "",
+  "issue": "",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "Zotero",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "HG37SSWU"
+  ],
+  "relations": {},
+  "dateAdded": "2026-11-18T13:27:26Z",
+  "dateModified": "2026-11-18T13:28:36Z"
+ },
+ {
+  "key": "ZUC4QDUR",
+  "version": 2413,
+  "itemType": "journalArticle",
+  "title": "Self-report and administrative adversity measures can have opposite associations with adult cognition: Evidence from 10 years of data",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Nicole",
+    "lastName": "Walasek"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Stefan",
+    "lastName": "Vermeent"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Willem",
+    "lastName": "Frankenhuis"
+   }
+  ],
+  "abstractNote": "Adversity research typically relies on self-report or aggregates of administrative data, rarely combining measures from both data sources over time. Here, we leverage Dutch administrative data and self-report measures to enable fine-grained, longitudinal tracking of individuals’ environments over a decade. We examine associations between five adversity dimensions—neighborhood threat, unpredictability in neighborhood threat, crime victimization, material deprivation, and health issues—with executive functioning and working memory in two adult samples (N = 1,024; N = 737). Self-report and administrative measures were only moderately correlated, suggesting they capture partially distinct adversity facets. We find that associations with cognitive outcomes mainly occur for neighborhood-level measures. Critically, although associations with administrative and self-report measures converged for some cognitive outcomes, they diverged for others. Specifically, self-reported adversity predicted intact or lowered performance, while administrative measures predicted intact or enhanced performance. These findings highlight the importance of illuminating the effects of adversity through multiple lenses.",
+  "publicationTitle": "",
+  "publisher": "OSF",
+  "place": "",
+  "date": "2026-08-08",
+  "volume": "",
+  "issue": "",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://osf.io/v3a95_v1",
+  "accessDate": "2026-08-17T08:11:09Z",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Self-report and administrative adversity measures can have opposite associations with adult cognition",
+  "language": "en-US",
+  "libraryCatalog": "osf.io",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "⛔ No DOI found",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "7XR9HWBR",
+   "HG37SSWU"
+  ],
+  "relations": {
+   "dc:replaces": "http://zotero.org/groups/4530732/items/SEZQ5E9U"
+  },
+  "dateAdded": "2026-08-17T08:11:12Z",
+  "dateModified": "2026-11-30T13:27:34Z"
+ },
+ {
+  "key": "YMF935ZB",
+  "version": 1026,
+  "itemType": "webpage",
+  "title": "The Network of National COVID-19 Data ... | Open Research Europe",
+  "creators": [],
+  "abstractNote": "",
+  "websiteTitle": "",
+  "websiteType": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://open-research-europe.ec.europa.eu/articles/5-192",
+  "accessDate": "2025-07-28T07:01:24Z",
+  "shortTitle": "",
+  "language": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "4YDIIML6"
+  ],
+  "relations": {},
+  "dateAdded": "2025-07-28T07:01:26Z",
+  "dateModified": "2025-07-28T07:01:27Z"
+ },
+ {
+  "key": "LSJZZ2RH",
+  "version": 922,
+  "itemType": "journalArticle",
+  "title": "Time to Give: Poor Health as a Trigger for Inter-Vivos Transfers",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Eduard",
+    "lastName": "Suari-Andreu"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Max",
+    "lastName": "van Lent"
+   }
+  ],
+  "abstractNote": "In this study we investigate the role of health status as a predictor of wealth transfers between households (inter-vivos transfers). To that end, we use high-quality administrative data for the whole population of the Netherlands. Using data on hospital intakes, we construct a measure of health shocks based on the existing literature. We use this measure to carry out an event study that exploits the randomness in the exact timing of the shock. Our results show a signiﬁcant and positive increase in the probability of giving during the years following a health shock. Further analysis indicates that this result does not reﬂect the presence of an exchange motive for giving, and that it does point to the use of inter-vivos transfers as an instrument to avoid inheritance taxes. Our results have relevant implications for social policies that redistribute wealth across individuals as well as for the design of gift and inheritance tax schedules.",
+  "publicationTitle": "",
+  "publisher": "",
+  "place": "",
+  "date": "",
+  "volume": "",
+  "issue": "",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "Zotero",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2025-02-17T08:52:36Z",
+  "dateModified": "2025-02-17T08:52:42Z"
+ },
+ {
+  "key": "9AAAYA5J",
+  "version": 767,
+  "itemType": "preprint",
+  "title": "To democratize research with sensitive data, we should make synthetic data more accessible",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Erik-Jan",
+    "lastName": "van Kesteren"
+   }
+  ],
+  "abstractNote": "For over 30 years, synthetic data has been heralded as a promising solution to make sensitive datasets accessible. However, despite much research effort and several high-profile use-cases, the widespread adoption of synthetic data as a tool for open, accessible, reproducible research with sensitive data is still a distant dream. In this opinion, Erik-Jan van Kesteren, head of the ODISSEI Social Data Science team, argues that in order to progress towards widespread adoption of synthetic data as a privacy enhancing technology, the data science research community should shift focus away from developing better synthesis methods: instead, it should develop accessible tools, educate peers, and publish small-scale case studies.",
+  "genre": "",
+  "repository": "arXiv",
+  "archiveID": "arXiv:2404.17271",
+  "place": "",
+  "date": "2024-04-26",
+  "series": "",
+  "seriesNumber": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "http://arxiv.org/abs/2404.17271",
+  "accessDate": "2024-05-01T07:16:45Z",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "arXiv.org",
+  "callNumber": "",
+  "rights": "",
+  "extra": "arXiv:2404.17271 [cs, stat]",
+  "tags": [
+   {
+    "tag": "Computer Science - Computers and Society",
+    "type": 1
+   },
+   {
+    "tag": "Roadmap (SODA)"
+   },
+   {
+    "tag": "Statistics - Other Statistics",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2024-05-01T07:16:45Z",
+  "dateModified": "2024-05-01T07:20:39Z"
+ },
+ {
+  "key": "6FN3BHLC",
+  "version": 1790,
+  "itemType": "journalArticle",
+  "title": "What Makes Life Meaningful?",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Jan",
+    "lastName": "Berendsen"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Robert",
+    "lastName": "Dur"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Iris",
+    "lastName": "Kesternich"
+   }
+  ],
+  "abstractNote": "It has been argued that the search for meaning is among the strongest drivers of human behavior. We ran a survey on a large representative sample to assess how important it is for people to lead a meaningful life, what makes life meaningful, what differentiates meaning from happiness, and whether people who find meaning important lead different lives than people who prioritize happiness. We collect three types of data: open questions, vignettes, and self-reported meaning and happiness. We show that people care strongly about both meaning and happiness and that the drivers of a meaningful and happy life differ in important ways. Moreover, we find interesting gender differences and a substantial underestimation by women of how much children contribute to men’s meaning and happiness.",
+  "publicationTitle": "",
+  "publisher": "",
+  "place": "",
+  "date": "",
+  "volume": "",
+  "issue": "",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "Zotero",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "⛔ No DOI found",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "HG37SSWU"
+  ],
+  "relations": {},
+  "dateAdded": "2026-09-14T09:51:22Z",
+  "dateModified": "2026-10-16T13:45:50Z"
  }
 ]
