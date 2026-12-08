@@ -1,0 +1,870 @@
+[
+ {
+  "key": "YF86EHEW",
+  "version": 288,
+  "itemType": "preprint",
+  "title": "Improving Correlation Capture in Generating Imbalanced Data using Differentially Private Conditional GANs",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Chang",
+    "lastName": "Sun"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Johan",
+    "lastName": "van Soest"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Michel",
+    "lastName": "Dumontier"
+   }
+  ],
+  "abstractNote": "Despite the remarkable success of Generative Adversarial Networks (GANs) on text, images, and videos, generating high-quality tabular data is still under development owing to some unique challenges such as capturing dependencies in imbalanced data, optimizing the quality of synthetic patient data while preserving privacy. In this paper, we propose DP-CGANS, a differentially private conditional GAN framework consisting of data transformation, sampling, conditioning, and networks training to generate realistic and privacy-preserving tabular data. DP-CGANS distinguishes categorical and continuous variables and transforms them to latent space separately. Then, we structure a conditional vector as an additional input to not only presents the minority class in the imbalanced data, but also capture the dependency between variables. We inject statistical noise to the gradients in the networking training process of DP-CGANS to provide a differential privacy guarantee. We extensively evaluate our model with state-of-the-art generative models on three public datasets and two real-world personal health datasets in terms of statistical similarity, machine learning performance, and privacy measurement. We demonstrate that our model outperforms other comparable models, especially in capturing dependency between variables. Finally, we present the balance between data utility and privacy in synthetic data generation considering the different data structure and characteristics of real-world datasets such as imbalance variables, abnormal distributions, and sparsity of data.",
+  "genre": "",
+  "repository": "arXiv",
+  "archiveID": "arXiv:2206.13787",
+  "place": "",
+  "date": "2022-06-28",
+  "series": "",
+  "seriesNumber": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "http://arxiv.org/abs/2206.13787",
+  "accessDate": "2022-07-04T08:10:24Z",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "",
+  "libraryCatalog": "arXiv.org",
+  "callNumber": "",
+  "rights": "",
+  "extra": "arXiv:2206.13787 [cs]",
+  "tags": [
+   {
+    "tag": "Computer Science - Artificial Intelligence",
+    "type": 1
+   },
+   {
+    "tag": "Computer Science - Cryptography and Security",
+    "type": 1
+   },
+   {
+    "tag": "Computer Science - Data Structures and Algorithms",
+    "type": 1
+   },
+   {
+    "tag": "Computer Science - Machine Learning",
+    "type": 1
+   },
+   {
+    "tag": "E.0",
+    "type": 1
+   },
+   {
+    "tag": "I.2",
+    "type": 1
+   },
+   {
+    "tag": "Roadmap (Distributed analytics)"
+   }
+  ],
+  "collections": [
+   "2RNWPJVV"
+  ],
+  "relations": {},
+  "dateAdded": "2022-07-04T08:10:24Z",
+  "dateModified": "2022-11-17T10:52:03Z"
+ },
+ {
+  "key": "75Q5N6TB",
+  "version": 841,
+  "itemType": "webpage",
+  "title": "Individual Differences in Event-Related Personality Changes: A Systematic Review and Coordinated Data Analysis",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Peter",
+    "lastName": "Haehner"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Amanda",
+    "lastName": "Wright"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Michael",
+    "lastName": "Krämer"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Wiebke",
+    "lastName": "Bleidorn"
+   }
+  ],
+  "abstractNote": "Life events have been theorized to cause personality trait changes. However, people\ndiffer in their personality trait trajectories after experiencing important life events. Although\nseveral studies have examined the sources of these individual differences, a replicable set of\nvariables explaining individual differences in the reaction to major life events has yet to be\nidentified. In a systematic literature review (Study 1), we integrated existing evidence on\npotentially important moderators of event-related changes in the Big Five personality traits\n(23 studies, Ntotal = 82,374). This review showed that (1) only a limited set of moderators has\nbeen linked to individual differences in event-related personality trait changes so far, and (2) that\nthere are vast differences in the methods used to examine these effects across studies,\ncomplicating meta-analytical integration. To overcome these limitations, we conducted a\ncoordinated data analysis (Study 2), generating novel and robust evidence for associations\nbetween a broad set of psychological, demographic, event-related, and contextual characteristics\nand event-related personality trait changes. Across eight large-scale panel studies\n(Ntotal = 90,934, Nobs = 391,024), we found several replicable moderators of event-related\npersonality changes. For example, age and psychological variables such as life satisfaction\nmoderated personality trait changes across datasets. Even though the effect sizes of the\nmoderators were (very) small (bMedian = 0.007, ΔR2Median = 0.16%), the findings of the coordinated\ndata analysis contribute to a more comprehensive understanding of event-related personality\nchange, critical for the advancement of contemporary personality development theories.",
+  "websiteTitle": "",
+  "websiteType": "",
+  "date": "",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://scholar.google.com/scholar_url?url=https://osf.io/epx5m/download&hl=en&sa=X&d=18052341124114842268&ei=krEtZ8v6CNmDy9YPu8LrcQ&scisig=AFWwaeaKUKFvBCSC_IgUHXdO-J-6&oi=scholaralrt&hist=PTX-OlwAAAAJ:16197074025905864147:AFWwaebvFXdXKMJ7RxzQB9JEEwZE&html=&pos=0&folt=kw",
+  "accessDate": "2024-11-08T08:34:46Z",
+  "shortTitle": "",
+  "language": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "coordinated data analysis"
+   },
+   {
+    "tag": "individual differences"
+   },
+   {
+    "tag": "life events"
+   },
+   {
+    "tag": "moderator"
+   },
+   {
+    "tag": "personality change"
+   }
+  ],
+  "collections": [
+   "XRDHWFCH"
+  ],
+  "relations": {},
+  "dateAdded": "2024-11-08T08:39:41Z",
+  "dateModified": "2024-11-08T08:39:41Z"
+ },
+ {
+  "key": "7LK8I487",
+  "version": 1924,
+  "itemType": "report",
+  "title": "Inflation Expectations in the Context of Climate Change and the Green Transition",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Gabriele",
+    "lastName": "Galatia"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Fulvia",
+    "lastName": "Marottaa"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Richhild",
+    "lastName": "Moessnerc"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Maarten",
+    "lastName": "van Rooij"
+   }
+  ],
+  "abstractNote": "",
+  "reportNumber": "",
+  "reportType": "",
+  "institution": "",
+  "place": "",
+  "date": "October 2026",
+  "seriesTitle": "",
+  "seriesNumber": "",
+  "pages": "",
+  "DOI": "",
+  "ISBN": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "",
+  "libraryCatalog": "",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "HG37SSWU"
+  ],
+  "relations": {},
+  "dateAdded": "2026-10-30T08:14:58Z",
+  "dateModified": "2026-11-03T11:23:28Z"
+ },
+ {
+  "key": "YDWCPTK7",
+  "version": 1297,
+  "itemType": "book",
+  "title": "Like family: Narratives of fictive kinship",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Margaret K.",
+    "lastName": "Nelson"
+   }
+  ],
+  "abstractNote": "",
+  "series": "",
+  "seriesNumber": "",
+  "volume": "",
+  "numberOfVolumes": "",
+  "edition": "",
+  "date": "2020",
+  "publisher": "Rutgers University Press",
+  "place": "",
+  "originalDate": "",
+  "originalPublisher": "",
+  "originalPlace": "",
+  "format": "",
+  "numPages": "",
+  "ISBN": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://books.google.co.uk/books?hl=en&lr=&id=DlvRDwAAQBAJ&oi=fnd&pg=PP1&dq=Like+Family:+Narratives+of+Fictive+Kinship&ots=aajMUGBg-g&sig=_cd3uT5Pu1Q6Yizn3ocEq4-EDjI",
+  "accessDate": "2026-01-29T10:05:02Z",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Like family",
+  "language": "",
+  "libraryCatalog": "Google Scholar",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "HG37SSWU"
+  ],
+  "relations": {},
+  "dateAdded": "2026-01-29T10:05:02Z",
+  "dateModified": "2026-01-29T10:05:02Z"
+ },
+ {
+  "key": "D5CAKRFF",
+  "version": 788,
+  "itemType": "book",
+  "title": "Metadata and Semantic Research: 17th Research Conference, MTSR 2023, Milan, Italy, October 25–27, 2023, Revised Selected Papers",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Emmanouel",
+    "lastName": "Garoufallou"
+   }
+  ],
+  "abstractNote": "",
+  "series": "",
+  "seriesNumber": "",
+  "volume": "",
+  "numberOfVolumes": "",
+  "edition": "",
+  "date": "",
+  "publisher": "Springer Nature",
+  "place": "",
+  "originalDate": "",
+  "originalPublisher": "",
+  "originalPlace": "",
+  "format": "",
+  "numPages": "316",
+  "ISBN": "978-3-031-65990-4",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Metadata and Semantic Research",
+  "language": "en",
+  "libraryCatalog": "Google Books",
+  "callNumber": "",
+  "rights": "",
+  "extra": "Google-Books-ID: UPUWEQAAQBAJ",
+  "tags": [
+   {
+    "tag": "SSHOC-NL (2024)"
+   }
+  ],
+  "collections": [
+   "8ECCYFAP"
+  ],
+  "relations": {},
+  "dateAdded": "2024-08-03T16:07:59Z",
+  "dateModified": "2024-08-03T16:08:44Z"
+ },
+ {
+  "key": "N5ISC7HW",
+  "version": 1801,
+  "itemType": "journalArticle",
+  "title": "Multidimensional Well-being Measurement Beyond Standard Preference Assumptions",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Santiago",
+    "lastName": "Burone"
+   }
+  ],
+  "abstractNote": "",
+  "publicationTitle": "",
+  "publisher": "",
+  "place": "",
+  "date": "",
+  "volume": "",
+  "issue": "",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "Zotero",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "⛔ No DOI found",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "HG37SSWU"
+  ],
+  "relations": {},
+  "dateAdded": "2026-07-13T08:32:56Z",
+  "dateModified": "2026-10-16T13:45:54Z"
+ },
+ {
+  "key": "3C88KWPF",
+  "version": 280,
+  "itemType": "thesis",
+  "title": "Multiscale spatial contexts and neighbourhood effects",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Ana",
+    "lastName": "Petrović"
+   }
+  ],
+  "abstractNote": "This thesis has developed alternative methods of operationalising neighbourhoods at multiple spatial scales and used them to advance our understanding of spatial inequalities and neighbourhood effects. The underlying problem that motivated this thesis is that many empirical studies use predefined administrative units, and this does not often align with the underlying theory or geography. Despite the extensive literature on neighbourhood effects and, more generally, on sociospatial inequalities, spatial scale remains an under-analysed concept. As a response to this research gap, this thesis takes a multiscale approach to both theory and empirical analysis of neighbourhood effects, highlighting the multitude of spatial processes that may affect individual outcomes of people. To operationalise this, we created bespoke areas (centred around each location) at a range of one hundred scales representing people’s residential contexts, primarily in the Netherlands but also in multiple European capitals. Using microgeographic data and a large number of scales combined with small distance increments revealed subtle changes in sociodemographic characteristics across space. In doing so, we provided new insights into ethnic segregation, potential exposures to poverty, and neighbourhood effects on income, all in light of the fundamental issue of spatial scale: The analyses of sociospatial inequalities are substantially affected by the scale used to operationalise spatial context, and this varies within and between cities and urban regions. The aim of this thesis was therefore not to find a single, ‘true’ scale of neighbourhood, but to acknowledge, operationalise, and better understand the multiplicity of spatial scales.",
+  "thesisType": "",
+  "university": "Delft University of Technology",
+  "place": "",
+  "date": "2020-09-15",
+  "series": "",
+  "seriesNumber": "",
+  "numPages": "",
+  "DOI": "",
+  "ISBN": "",
+  "citationKey": "",
+  "url": "https://journals.open.tudelft.nl/abe/article/view/5194",
+  "accessDate": "2021-11-25T09:25:09Z",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "journals.open.tudelft.nl",
+  "callNumber": "",
+  "rights": "Copyright (c) 2020 Ana Petrović",
+  "extra": "Number: 15",
+  "tags": [
+   {
+    "tag": "Bridge (OSSC)"
+   }
+  ],
+  "collections": [
+   "7ZTY3IK9"
+  ],
+  "relations": {},
+  "dateAdded": "2021-12-02T15:00:27Z",
+  "dateModified": "2022-11-17T10:38:09Z"
+ },
+ {
+  "key": "C82P9D39",
+  "version": 1427,
+  "itemType": "book",
+  "title": "Retirement Saving, Investment, and Spending: New Lessons from Behavioral Research",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Olivia S.",
+    "lastName": "Mitchell"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Nikolai",
+    "lastName": "Roussanov"
+   }
+  ],
+  "abstractNote": "Over the last decade, behavioral research has revolutionized our understanding of financial decision-making, reshaping how we approach retirement planning. Bringing together leading scholars from economics, finance, and psychology, this volume explores the intricate relationship between human behavior and financial security in later life and uncovers innovative ways to craft retirement strategies that are both financially sound and psychologically intuitive. Across three sections, chapter authors unpack the psychological, social, and economic factors that influence saving patterns, investment behavior and strategies, and spending habits and challenges among retirees. Including key studies, practical examples, and real-world applications, the volume provides a comprehensive understanding of the forces shaping retirement outcomes in today's complex financial landscape. Timely, insightful, and thoroughly researched, Retirement Saving, Investment, and Spending is an essential resource for economists, policymakers, financial advisors, and investment professionals eager to design smarter, more effective retirement plans. This is an open access title available under the terms of a CC BY-NC-ND 4.0 International license. It is free to read on the Oxford Academic platform and offered as a free PDF download from OUP and selected open access locations.",
+  "series": "",
+  "seriesNumber": "",
+  "volume": "",
+  "numberOfVolumes": "",
+  "edition": "",
+  "date": "2026-07-15",
+  "publisher": "Oxford University Press",
+  "place": "",
+  "originalDate": "",
+  "originalPublisher": "",
+  "originalPlace": "",
+  "format": "",
+  "numPages": "400",
+  "ISBN": "978-0-19-784576-9",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Retirement Saving, Investment, and Spending",
+  "language": "en",
+  "libraryCatalog": "Google Books",
+  "callNumber": "",
+  "rights": "",
+  "extra": "Google-Books-ID: 0s7vEQAAQBAJ",
+  "tags": [
+   {
+    "tag": "Business & Economics / Economics / Social & Behavioral",
+    "type": 1
+   },
+   {
+    "tag": "Business & Economics / Industries / Financial Services",
+    "type": 1
+   },
+   {
+    "tag": "Business & Economics / Personal Finance / Retirement Planning",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "HG37SSWU"
+  ],
+  "relations": {},
+  "dateAdded": "2026-07-06T06:53:35Z",
+  "dateModified": "2026-07-06T06:53:35Z"
+ },
+ {
+  "key": "QYNGIHYP",
+  "version": 2006,
+  "itemType": "preprint",
+  "title": "Secure Platform for Processing Sensitive Data on Shared HPC Systems",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Michel",
+    "lastName": "Scheerman"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Narges",
+    "lastName": "Zarrabi"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Martijn",
+    "lastName": "Kruiten"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Lykle",
+    "lastName": "Voort"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Annette",
+    "lastName": "Langedijk"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Ruurd",
+    "lastName": "Schoonhoven"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Tom",
+    "lastName": "Emery"
+   }
+  ],
+  "abstractNote": "High performance computing clusters operating in shared and batch mode pose challenges for processing sensitive data. In the meantime, the need for secure processing of sensitive data on HPC system is growing. In this work we present a novel method for creating secure computing environments on traditional multi-tenant high-performance computing clusters. Our platform as a service provides a customizable virtualized solution using PCOCC and SLURM to meet strict security requirements without modifying the existing HPC infrastructure. We show how this platform has been used in real-world research applications from different research domains. The solution is scalable by design with low performance overhead and can be generalized for processing sensitive data on shared HPC systems imposing high security criteria.",
+  "genre": "Working paper",
+  "repository": "",
+  "archiveID": "",
+  "place": "",
+  "date": "2021",
+  "series": "",
+  "seriesNumber": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://arxiv.org/abs/2103.14679",
+  "accessDate": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "Zotero",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "Bridge (OSSC)"
+   }
+  ],
+  "collections": [
+   "7ZTY3IK9"
+  ],
+  "relations": {},
+  "dateAdded": "2021-12-02T15:00:27Z",
+  "dateModified": "2026-11-10T13:30:27Z"
+ },
+ {
+  "key": "FY6NL83I",
+  "version": 1788,
+  "itemType": "journalArticle",
+  "title": "Smart brands, trustworthy people, and evil words: sub-lexical distributional patterns capture human semantic associations for names and novel words",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Joris",
+    "lastName": "van Eijkelenburg"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Aron",
+    "lastName": "Joosse"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Erik-Jan",
+    "lastName": "van Kesteren"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Giovanni",
+    "lastName": "Cassani"
+   }
+  ],
+  "abstractNote": "",
+  "publicationTitle": "",
+  "publisher": "",
+  "place": "",
+  "date": "",
+  "volume": "",
+  "issue": "",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "",
+  "libraryCatalog": "",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "⛔ No DOI found",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "4YDIIML6"
+  ],
+  "relations": {},
+  "dateAdded": "2026-10-16T08:29:25Z",
+  "dateModified": "2026-10-16T13:45:45Z"
+ },
+ {
+  "key": "V5YEHEZ9",
+  "version": 722,
+  "itemType": "document",
+  "title": "The design of welfare: unraveling taxpayers’ preferences",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Marion",
+    "lastName": "Collewet"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Kim",
+    "lastName": "Fairley"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Roselinde",
+    "lastName": "Kessels"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Marieke",
+    "lastName": "Knoef"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Olaf",
+    "lastName": "Van Vliet"
+   }
+  ],
+  "abstractNote": "We study Dutch taxpayers’ preferences in designing a social welfare system. With help of a\nchoice experiment we ask 2000 respondents to make choices between policy packages,\ncharacterized by different levels of income for welfare recipients, of obligations, of sanctions,\nof earnings and gifts disregards, and of taxes for the average Dutch household. The results\nshow that respondents are in favor of relatively generous benefits and disregards, but also find\nmonitoring and activation very important. Both self-interest and altruism, as well as trust in the\ngovernment, appear to shape respondents' preferences. Respondents’ preferences line up with their voting behavior.",
+  "type": "",
+  "date": "February, 2024",
+  "publisher": "",
+  "place": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://scholar.google.com/scholar_url?url=https://osf.io/4am7e/download&hl=en&sa=X&d=6632830704415083260&ei=tvEEZpewBcG96rQPp7mu2AM&scisig=AFWwaeZaLQPF2B_vh7f863Tuvk2I&oi=scholaralrt&hist=PTX-OlwAAAAJ:16197074025905864147:AFWwaebvFXdXKMJ7RxzQB9JEEwZE&html=&pos=0&folt=kw",
+  "accessDate": "2024-03-28T10:10:20Z",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "English",
+  "libraryCatalog": "",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "Choice Experiment"
+   },
+   {
+    "tag": "Distributional Preferences"
+   },
+   {
+    "tag": "Roadmap (LISS 2020)"
+   },
+   {
+    "tag": "Social Welfare Programs"
+   }
+  ],
+  "collections": [
+   "XRDHWFCH"
+  ],
+  "relations": {},
+  "dateAdded": "2024-03-28T10:10:20Z",
+  "dateModified": "2024-03-28T10:18:34Z"
+ },
+ {
+  "key": "7GRAKK26",
+  "version": 1751,
+  "itemType": "preprint",
+  "title": "The Unequal Toll of Loneliness on Electoral Participation: Longitudinal Evidence from The Netherlands",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Francesco",
+    "lastName": "Marolla"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Arturo",
+    "lastName": "Bertero"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Cristiano",
+    "lastName": "Vezzoni"
+   }
+  ],
+  "abstractNote": "While declining turnout is often attributed to a lack of social integration, the political relevance of\nsubjective disconnection has only recently drawn scholarly attention. Using eleven waves of the\nLISS panel in the Netherlands, we study how social and emotional loneliness relate to electoral\nparticipation, net of objective social position and objective social integration. Lower self-reported\nvoting propensity is tied specifically to social loneliness, the perceived lack of a broader community\nnetwork, whereas emotional loneliness shows no independent association once the social facet is\naccounted for. Separating stable between-person differences from within-person change, we find this\ngap concentrated among citizens who are chronically high in social loneliness, while within-person\nfluctuations show no association, indicating that the relationship is dispositional rather than situational\nand consistent with a link between chronic loneliness and weaker voting habits. Crucially, the gap is\nsubstantially narrower among citizens with greater education, political interest, and partisanship. The\nparticipatory cost of loneliness is therefore unevenly distributed across the electorate, falling hardest\non citizens with the fewest civic resources.",
+  "genre": "",
+  "repository": "SocArXiv",
+  "archiveID": "45hxg_v1",
+  "place": "",
+  "date": "2026-09-24",
+  "series": "",
+  "seriesNumber": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://osf.io/preprints/socarxiv/45hxg_v1/",
+  "accessDate": "2026-10-09T06:46:05Z",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "The Unequal Toll of Loneliness on Electoral Participation",
+  "language": "",
+  "libraryCatalog": "OSF Preprints",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [
+   {
+    "tag": "Civic resources",
+    "type": 1
+   },
+   {
+    "tag": "Electoral participation",
+    "type": 1
+   },
+   {
+    "tag": "Emotional loneliness",
+    "type": 1
+   },
+   {
+    "tag": "LISS panel",
+    "type": 1
+   },
+   {
+    "tag": "Loneliness",
+    "type": 1
+   },
+   {
+    "tag": "Netherlands",
+    "type": 1
+   },
+   {
+    "tag": "Panel data",
+    "type": 1
+   },
+   {
+    "tag": "Participation inequality",
+    "type": 1
+   },
+   {
+    "tag": "Social loneliness",
+    "type": 1
+   },
+   {
+    "tag": "Voter turnout",
+    "type": 1
+   }
+  ],
+  "collections": [
+   "XRDHWFCH"
+  ],
+  "relations": {},
+  "dateAdded": "2026-10-09T06:46:05Z",
+  "dateModified": "2026-10-09T06:46:05Z"
+ },
+ {
+  "key": "F3J5Y2WX",
+  "version": 1301,
+  "itemType": "journalArticle",
+  "title": "Trusted research environments: analysis of characteristics and data availability",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Martin",
+    "lastName": "Weise"
+   },
+   {
+    "creatorType": "author",
+    "firstName": "Andreas",
+    "lastName": "Rauber"
+   }
+  ],
+  "abstractNote": "",
+  "publicationTitle": "International Journal of Digital Curation",
+  "publisher": "",
+  "place": "",
+  "date": "2024",
+  "volume": "18",
+  "issue": "1",
+  "section": "",
+  "partNumber": "",
+  "partTitle": "",
+  "pages": "",
+  "series": "",
+  "seriesTitle": "",
+  "seriesText": "",
+  "journalAbbreviation": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "https://ijdc.net/index.php/ijdc/article/view/939",
+  "accessDate": "2026-01-29T14:17:53Z",
+  "PMID": "",
+  "PMCID": "",
+  "ISSN": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "Trusted research environments",
+  "language": "",
+  "libraryCatalog": "Google Scholar",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "HG37SSWU"
+  ],
+  "relations": {},
+  "dateAdded": "2026-01-29T14:17:53Z",
+  "dateModified": "2026-01-29T14:17:53Z"
+ },
+ {
+  "key": "RJWTRIJW",
+  "version": 1926,
+  "itemType": "preprint",
+  "title": "Understanding widening socio-economic inequities in cardiovascular disease mortality in the Netherlands: A mixed methods protocol",
+  "creators": [
+   {
+    "creatorType": "author",
+    "firstName": "Kristina",
+    "lastName": "Thompson"
+   }
+  ],
+  "abstractNote": "Background: In the Netherlands, there is a substantial social gradient in mortality: individuals with higher socio-economic status are more likely to live longer lives than those with lower socio-economic status. There is evidence that this social gradient has widened since the mid-twentieth century, although why this has occurred is poorly understood. Cardiovascular disease (CVD) provides a particularly useful case study for understanding the mechanisms underlying this widening gradient. While CVD was historically the leading cause of death in the Netherlands, improvements in prevention and treatment have decreased CVD mortality, even as socio-economic inequalities in CVD mortality have increased. In this project, I aim to identify and test the mechanisms driving widening socio-economic inequities in CVD mortality over the last 75 years.",
+  "genre": "",
+  "repository": "",
+  "archiveID": "",
+  "place": "",
+  "date": "",
+  "series": "",
+  "seriesNumber": "",
+  "DOI": "",
+  "citationKey": "",
+  "url": "",
+  "accessDate": "",
+  "archive": "",
+  "archiveLocation": "",
+  "shortTitle": "",
+  "language": "en",
+  "libraryCatalog": "Zotero",
+  "callNumber": "",
+  "rights": "",
+  "extra": "",
+  "tags": [],
+  "collections": [
+   "4YDIIML6"
+  ],
+  "relations": {},
+  "dateAdded": "2026-11-03T11:16:10Z",
+  "dateModified": "2026-11-03T11:25:16Z"
+ }
+]
