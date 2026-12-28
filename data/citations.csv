@@ -1,6 +1,6 @@
 doi,status,openalex_id,title,year,cited_by_count
 10.48550/ARXIV.2502.20945,ok,W6948171471,Metadata-driven table union search: leveraging semantics for restricted access data integration,2025,5
-10.1038/s41598-023-47556-0,ok,W4389938531,Disease avoidance threatens social cohesion in a large-scale social networking experiment,2023,14
+10.1038/s41598-023-47556-0,ok,W4389938531,Disease avoidance threatens social cohesion in a large-scale social networking experiment,2023,15
 10.1016/j.alcr.2022.100490,ok,W4281805898,The wage penalty for informal caregivers from a life course perspective,2022,24
 10.5281/ZENODO.10286752,ok,W4393472346,Aligning Data Management Plans with Community Standards using FAIR Implementation Profiles,2023,1
 10.5281/zenodo.20758265,ok,W7165135745,ilaluna/LIVING-SICSS: Final release,2026,0
@@ -18,7 +18,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.2139/ssrn.4688020,ok,W4391492019,Adversarial Economic Preferences Predict Right-Wing Voting,2024,0
 10.1162/rest_a_01439,ok,W4392927912,Can Competitiveness Predict Education and Labor Market Outcomes? Evidence from Incentivized Choice and Survey Measures,2026,52
 10.31234/osf.io/bjrhd,ok,W4403793269,"Testing Theories of Threat, Individual Difference, and Ideology: Little Evidence of Personality-Based Individual Differences in Ideological Responses to Threat",2024,5
-10.31234/osf.io/9etb8,ok,W4400857296,Perspective‐taking predicts success in coalition formation,2024,13
+10.31234/osf.io/9etb8,ok,W4400857296,Perspective‐taking predicts success in coalition formation,2024,14
 10.2139/ssrn.4921725,ok,W4414998355,Work meaningfulness and effort,2025,15
 10.2139/ssrn.4755500,ok,W4393151804,The Design of Welfare: Unraveling Taxpayers' Preferences,2024,4
 10.31234/osf.io/efkv4,ok,W4414535229,Causal Inference for Latent Markov Models Using the Parametric G-Formula,2025,1
@@ -26,16 +26,16 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1159/000541499,ok,W4402758893,Validation of the 40-Item and 24-Item Short Version of the Person-Centred Obesity Care Instrument for Patients Living with Obesity,2024,3
 10.31235/osf.io/x4ku2,ok,W4403866104,Assessing Mobile Instant Messenger Networks with Donated Data,2024,5
 10.24135/afl.v13i.699,ok,W4393225407,"GEOPOLITICS, UNCERTAINTY, AND CRYPTOCURRENCY: A LOVE TRIANGLE GONE WRONG",2024,12
-10.1007/s11764-024-01641-z,ok,W4400964472,Prevalence and determinants of sleep problems in cancer survivors compared to a normative population: a PROFILES registry study,2024,12
+10.1007/s11764-024-01641-z,ok,W4400964472,Prevalence and determinants of sleep problems in cancer survivors compared to a normative population: a PROFILES registry study,2024,13
 10.5937/isae25025c,ok,W7114896237,MotiVation Factors in Video GaMes For PredictinG liFe satisFaction in a Pre-adolescent rural PoPulation,2025,0
 10.1093/oxfordhb/9780197608494.013.30,ok,W4294982962,"Familial Roles, Responsibilities, and Solidarity in Diverse African Societies",2022,10
-10.21825/em.94654,ok,W4411029497,Een feestelijke polyfonie van moraalwetenschappen: een vooruitblik naar aanleiding van de 60ste verjaardag van de opleiding Moraalwetenschappen aan de Universiteit Gent,2023,1
+10.21825/em.94654,ok,W4411029497,Een feestelijke polyfonie van moraalwetenschappen: een vooruitblik naar aanleiding van de 60ste verjaardag van de opleiding Moraalwetenschappen aan de Universiteit Gent,2023,2
 10.2139/ssrn.5466672,ok,W4414676575,Work meaning and fair wages,2025,11
 10.21827/tr.66.1.8-26,ok,W4323668563,Leren lezen. Godsdienstpedagogische richtingwijzers voor het lezen van de Bijbel met jongeren,2023,0
-10.2139/ssrn.4411343,ok,W4366150907,Sustainable investors: value and values,2023,21
+10.2139/ssrn.4411343,ok,W4366150907,Sustainable investors: value and values,2023,20
 10.63379/72ax3993,ok,W4408405519,Een uitgestelde keuze voor een vakgebied: Motieven voor het leraarschap bij een brede pedagogische lerarenopleiding,2024,0
 10.21825/gt.96143,ok,W4413489729,Onheil afwerende figuren op Gentse gebouwen - Deel 6. ‘Onze’ draak op het Belfort: DE Gentse draak,2023,0
-10.31219/osf.io/zxjcn,ok,W4381252648,Stability and change in political trust: Evidence and implications from six panel studies,2024,206
+10.31219/osf.io/zxjcn,ok,W4381252648,Stability and change in political trust: Evidence and implications from six panel studies,2024,207
 10.2139/ssrn.4834726,ok,W4384569791,Everything in Moderation: Separating State Dependence from Unobserved Heterogeneity Between Alcohol and Employment,2023,1
 10.21203/rs.3.rs-4804898/v1,ok,W4410739334,Long-term elevated levels of loneliness are linked to lower health-related quality of life in middle-aged Australian women,2025,7
 10.2139/ssrn.4114548,ok,W4285310156,Skewness Expectations and Portfolio Choice,2022,3
@@ -72,7 +72,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.31234/osf.io/gavuw,ok,W4398182185,Help-Seeking Behavior for Mental Health Concerns among Indian young adults,2024,1
 10.31234/osf.io/3cm6z,ok,W4390916645,Establishing the Construct and Predictive Validity of Brief Measures of Affective Polarization,2024,5
 10.2139/ssrn.5005853,ok,W4405600913,Intertemporal Smoothing and Intergenerational Risk Sharing: The Impact on Objective Utility and Subjective Attractiveness of Retirement Savings Products,2024,1
-10.1080/1068316x.2025.2468347,ok,W4408473065,Reporting fraud victimization to the police: factors that affect whether victims report,2025,19
+10.1080/1068316x.2025.2468347,ok,W4408473065,Reporting fraud victimization to the police: factors that affect whether victims report,2025,22
 10.31234/osf.io/6a2zw_v1,ok,W4408145159,Informal care and personality: Selection and socialization effects,2025,1
 10.31234/osf.io/82wyq,ok,W4404691785,The Well-Being Costs of Informal Caregiving,2024,37
 10.31219/osf.io/7xqkz,ok,W7162426012,Right-Wing Populism and the COVID-19 Shock: Evidence From Early Superspreader Events,2026,2
@@ -88,7 +88,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.2139/ssrn.5692222,ok,W4415828926,Incomplete and Endogenous Take-Up of Unemployment Insurance Benefits,2025,1
 10.2139/ssrn.4802685,ok,W4396830961,Determinants of stock market participation,2024,18
 10.36948/ijfmr.2024.v06i04.24466,ok,W4401099972,"A Study on the Relationship Between Attachment Style, Social Anxiety, and Loneliness",2024,0
-10.1080/01402382.2025.2481546,ok,W4409436508,Nationalism and political support: longitudinal evidence from The Netherlands,2025,5
+10.1080/01402382.2025.2481546,ok,W4409436508,Nationalism and political support: longitudinal evidence from The Netherlands,2025,6
 10.1101/2024.08.26.24312579,ok,W4408804824,Development and cross-validation of a short questionnaire to evaluate self-reported positive health: a cross-sectional panel study of structural validity among a general Dutch population,2025,6
 10.55248/gengpi.6.0325.12162,ok,W4409242173,Financing the Green Economy: The Role of Financial Institutions in Sustainable Development,2025,1
 10.21203/rs.3.rs-4767102/v1,ok,W4415221451,First-year growth patterns of preterm infants receiving kangaroo mother care: associations with early life factors and 1-year anthropometry,2025,2
@@ -130,8 +130,8 @@ doi,status,openalex_id,title,year,cited_by_count
 10.31219/osf.io/rjfzn,ok,W4409344108,Werkboek inhoudsanalyse,2025,0
 10.21827/62728264763fd,ok,W4285211105,"Focus, vertrouwen, veerkracht: en andere mentale aspecten van sport en presteren",2022,0
 10.31234/osf.io/a8u47,ok,W4406135666,Inconclusive evidence for associations between adverse experiences in adulthood and working memory performance,2025,3
-10.3389/frhs.2023.1181532,ok,W4381930060,Postponed healthcare in The Netherlands during the COVID-19 pandemic and its impact on self-reported health,2023,21
-10.2139/ssrn.4441744,ok,W4408648877,"The effect of immigration on the wage of natives, combining intensive and extensive labour supply margins",2025,1
+10.3389/frhs.2023.1181532,ok,W4381930060,Postponed healthcare in The Netherlands during the COVID-19 pandemic and its impact on self-reported health,2023,22
+10.2139/ssrn.4441744,ok,W4408648877,"The effect of immigration on the wage of natives, combining intensive and extensive labour supply margins",2025,2
 10.2139/ssrn.5274226,ok,W4411483802,Study of the Relationship Between Social Media Sentiment and the Stock Market Herd Effect,2025,1
 10.21203/rs.3.rs-5414037/v1,ok,W4404863529,Chiseling the Graph: An Edge-Sculpting Method for Explaining Graph Neural Networks,2024,0
 10.1186/s12889-024-18669-6,ok,W4396546033,"“R” you getting this? Factors contributing to the public’s understanding, evaluation, and use of basic reproduction numbers for infectious diseases",2024,5
@@ -140,7 +140,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1080/03601277.2025.2518164,ok,W4411206287,How does volunteering affect the life satisfaction of older adults? Evidence from a national survey in China,2025,6
 10.64628/aa.ervvnf3wk,ok,W4413501492,"HILDA finds working from home boosts women’s job satisfaction more than men’s, and that has a downside",2022,0
 10.31234/osf.io/68hpb,ok,W4399389562,Longitudinal within-person variability around personality trajectories.,2025,19
-10.21203/rs.3.rs-7906385/v1,ok,W7155163833,Informal caregiver burden and psychological distress among primary family caregivers of patients who had a stroke,2026,0
+10.21203/rs.3.rs-7906385/v1,ok,W7155163833,Informal caregiver burden and psychological distress among primary family caregivers of patients who had a stroke,2026,1
 10.64628/ab.7sn59w7qf,ok,W4414611810,Peru’s gastronomic boom risks excluding the Indigenous people whose food it celebrates,2025,0
 10.2139/ssrn.5170382,ok,W4399988706,Greed is Good? Greed and Disposition Effect,2024,0
 10.2139/ssrn.4966062,ok,W4400908424,The Governance Role of Big Data Tax Enforcement: Evidence from Related Party Transaction,2024,0
@@ -156,7 +156,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.31235/osf.io/axz8c,ok,W4413987728,Care for thy neighbour: A study of neighbours’ caregiving intentions by likelihood of reciprocity and previous caregiving experience,2025,0
 10.31234/osf.io/v3pwc,ok,W4386592515,Using within-person change in three large panel studies to estimate personality age trajectories.,2024,42
 10.31235/osf.io/h8mnj_v1,ok,W4417422201,Stable or variable distrust? Disentangling the relationship between political trust and electoral behavior,2025,17
-10.31219/osf.io/rcvnt,ok,W4402901013,Separated by Degrees: Social Closure by Education Levels Strengthens Contemporary Political Divides,2024,27
+10.31219/osf.io/rcvnt,ok,W4402901013,Separated by Degrees: Social Closure by Education Levels Strengthens Contemporary Political Divides,2024,28
 10.1080/02699931.2025.2525475,ok,W4412349669,Positivity effects in self-defining memories in men and women across adulthood: different patterns between self-rated affect and content-coded meaning,2025,2
 10.1017/s1475676525100194,ok,W4414661878,Citizen perceptions of ideological bias in public service institutions: A cross-institutional analysis in five countries,2025,5
 10.21203/rs.3.rs-4212991/v1,ok,W4408973792,Does personality affect the allocation of resources within households?,2025,1
@@ -186,19 +186,19 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1016/j.lanepe.2025.101434,ok,W4413975246,Effect of a national mental health campaign on population mental resilience in the Netherlands: a retrospective longitudinal cohort analysis using a dynamical systems perspective,2025,0
 10.1080/20008066.2025.2514888,ok,W4411458286,Does the emotional burden of participating in trauma-related surveys discourage future participation? A population-based study,2025,4
 10.1057/s41269-024-00346-6,ok,W4399391025,"Introduction: extremes and divides in electoral politics, the Dutch 2021 elections in particular",2024,3
-10.1177/02697580231215839,ok,W4390460076,"Risk factors for fraud victimization: The role of socio-demographics, personality, mental, general, and cognitive health, activities, and fraud knowledge",2023,76
-10.2139/ssrn.4991798,ok,W4415051760,Work Meaning and the Flexibility Puzzle,2025,12
+10.1177/02697580231215839,ok,W4390460076,"Risk factors for fraud victimization: The role of socio-demographics, personality, mental, general, and cognitive health, activities, and fraud knowledge",2023,78
+10.2139/ssrn.4991798,ok,W4415051760,Work Meaning and the Flexibility Puzzle,2025,13
 10.1080/13229400.2023.2181849,ok,W4322100945,Fathers stepping up? A cross-national comparison of fathers’ domestic labour and parents’ satisfaction with the division of domestic labour during the COVID-19 pandemic,2023,68
 10.1111/gwao.12951,ok,W4312182144,The influence of the COVID‐19 pandemic on changes in perceived work pressure for Dutch mothers and fathers,2022,14
 10.1016/j.janxdis.2023.102796,ok,W4388556626,Pre-event attachment anxiety and avoidance predict posttraumatic stress symptom severity – Results from a longitudinal population-based study,2023,8
 10.1177/08944393241254463,ok,W4396977434,Nonparticipation Bias in Accelerometer-Based Studies and the Use of Propensity Scores,2024,4
-10.1111/jomf.12950,ok,W4388935338,Extending theoretical explanations for gendered divisions of care during the COVID‐19 pandemic,2023,15
+10.1111/jomf.12950,ok,W4388935338,Extending theoretical explanations for gendered divisions of care during the COVID‐19 pandemic,2023,16
 10.1111/soin.12574,ok,W4387856056,What Role Do Occupational Differences Play in Subjective Working Conditions Throughout the COVID‐19 Pandemic?,2023,3
-10.1332/239788221X16890880355113,ok,W4386188600,Informal care trajectories over the lifecourse in the Netherlands,2023,13
+10.1332/239788221X16890880355113,ok,W4386188600,Informal care trajectories over the lifecourse in the Netherlands,2023,14
 10.1177/00332941241300949,ok,W4404579832,The Influence of the Big Five Personality Factors on Mental Health Before and During the COVID-19 Pandemic: A Prospective Study,2024,2
 10.1093/jeea/jvaf037,ok,W3160801821,Prospect Theory for Intertemporal Choice,2025,12
-10.1177/0143831X251331749,ok,W4409599629,"Why are employees most susceptible to automation least likely to retrain? Automation risks and inequalities in learning intention, perceived opportunities, and learning participation among employee groups",2025,8
-10.1093/pnasnexus/pgaf256,ok,W4413910021,"Ingroup preferences, segregation, and intergroup contact in neighborhoods and civic organizations",2025,8
+10.1177/0143831X251331749,ok,W4409599629,"Why are employees most susceptible to automation least likely to retrain? Automation risks and inequalities in learning intention, perceived opportunities, and learning participation among employee groups",2025,9
+10.1093/pnasnexus/pgaf256,ok,W4413910021,"Ingroup preferences, segregation, and intergroup contact in neighborhoods and civic organizations",2025,9
 10.4103/nah.nah_107_24,ok,W4408027206,Longitudinal Analysis of the Influence of Personality on Noise Annoyance and Bidirectional Effects between Noise and Health Outcomes,2025,0
 10.1017/pls.2025.10004,ok,W4411498488,"Poor mental health does not always reduce political participation: Wrong assumption, wrong samples, or wrong measures?",2025,5
 10.1186/s12877-025-06231-x,ok,W4412807805,Two-thirds of older people is interested in information meetings on end-of life care to stimulate advance care planning: a national survey,2025,2
@@ -212,7 +212,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1007/s10433-026-00958-1,ok,W7225988883,Positive informal caregiving experiences: do they buffer negative outcomes and when do they emerge?,2026,0
 10.2139/ssrn.5134004,ok,W4407545335,Willingness to Compete in Dirty Competitions,2026,2
 10.21203/rs.3.rs-10682202/v1,ok,W7221776549,Occupational Underutilization and the Social Concentration of Political Disaffection,2026,0
-10.1016/j.cosrev.2023.100571,ok,W4379743515,A survey of the European Open Science Cloud services for expanding the capacity and capabilities of multidisciplinary scientific applications,2023,25
+10.1016/j.cosrev.2023.100571,ok,W4379743515,A survey of the European Open Science Cloud services for expanding the capacity and capabilities of multidisciplinary scientific applications,2023,28
 10.2196/89446,ok,W7170931687,"Identifying Subgroups in Acceptance and Intended Use of Digital Technologies and the Role of Economic, Cultural, Social, and Person Capital: Latent Class Analysis",2026,0
 10.4121/8B039956-3898-45BC-A87E-86F011791F38.V1,ok,W7171939206,"Data and code underlying the publication: ""Why inequality does not always lead to segregation: the role of social housing in the Netherlands""",2026,1
 10.4121/9C99EFAE-E684-41B7-A272-BD83FA0CA96B,ok,W7160616498,"Survey Dataset Underlying the PhD Dissertation ""Environmental Justice Dimension of Heatwaves in Temperate Cities: Reconceptualising Urban Heat Vulnerability through Investigating Behavioural Adaptation""",2026,0
@@ -248,7 +248,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.14738/assrj.102.13983,ok,W4321479732,Examining the Effect of Perceived Price Fairness on Revisit Intention of Local Guests Sharia Hotel: Customer Satisfaction as Mediation,2023,5
 10.5040/9781718236011.ch-015,ok,W4392457196,Bouncing Back,2023,0
 10.1177/25152459231177713/v1/review3,ok,W4380434729,"Review for ""Beyond the Mean: Can We Improve the Predictive Power of Psychometric Scales?""",2022,0
-10.1177/00323217231173800,ok,W4378215977,Populist Democrats? Unpacking the Relationship Between Populist and Democratic Attitudes at the Citizen Level,2023,110
+10.1177/00323217231173800,ok,W4378215977,Populist Democrats? Unpacking the Relationship Between Populist and Democratic Attitudes at the Citizen Level,2023,111
 10.5553/tvv/.000089,ok,W4417238726,Onveiliger met WhatsApp-buurtpreventie? Verschillen in veiligheidsbeleving tussen deelnemers en niet-deelnemers,2025,0
 10.56028/aehssr.9.1.302.2024,ok,W4392759730,The Role of Social Media in Shaping Fertility Intentions Among Young Women in East Asian Cultures,2024,8
 10.1177/08944393241269406,ok,W4401855268,Understanding Narratives of Uncertainty in Fertility Intentions of Dutch Women: A Neural Topic Modeling Approach,2024,3
@@ -263,7 +263,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1080/13669877.2022.2128392,ok,W4301395011,Effects of comparative information when communicating personalized risks of treatment outcomes: an experimental study,2022,12
 10.1016/j.apnr.2024.151781,ok,W4392698961,"Personality characteristics of Dutch nurse anesthetists and surgical nurses when compared to the normative Dutch population, a quantitative survey study",2024,5
 10.1007/s12428-024-1974-x,ok,W4393385544,Betere zorg: De meerwaarde van preventief huisbezoek aan mensen met een migratieachtergrond,2024,0
-10.1111/1475-6765.12593,ok,W4367052331,"Those were the what? Contents of nostalgia, relative deprivation and radical right support",2024,54
+10.1111/1475-6765.12593,ok,W4367052331,"Those were the what? Contents of nostalgia, relative deprivation and radical right support",2024,55
 10.5553/nts/266665532025001,ok,W4410957277,"De strafbeschikking in beweging: van dagvaarden tenzij, naar de strafbeschikking tenzij?",2025,0
 10.31234/osf.io/kqhf7_v2,ok,W4411436484,Adversity is associated with lower general processing speed rather than executive functioning,2025,0
 10.5117/tva2025.2.009.veer,ok,W4413036869,Democratie in woelige tijden,2025,0
@@ -283,7 +283,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1111/pcn.13725,ok,W4401714987,The effects of potentially traumatic events on the recovery from pre‐existing anxiety and depression symptomatology and the risk of PTSD,2024,3
 10.1016/j.jad.2023.06.042,ok,W4381988000,"The prevalence of anxiety and depression symptoms (ADS), persistent and chronic ADS among the adult general population and specific subgroups before and during the COVID-19 pandemic until December 2021",2023,6
 10.1016/j.jad.2025.03.133,ok,W4408974214,"Recent potential traumatic events and high PTSD-symptom levels are not associated with an increase in negative beliefs or expectations about oneself: A prospective, comparative, population-based study",2025,1
-10.1177/00207640221140287,ok,W4310701597,To what extent do post-traumatic mental health and other problems reflect pre-existing problems? Findings from the prospective comparative population-based VICTIMS-study,2022,14
+10.1177/00207640221140287,ok,W4310701597,To what extent do post-traumatic mental health and other problems reflect pre-existing problems? Findings from the prospective comparative population-based VICTIMS-study,2022,15
 10.5117/tva2023.2.009.veld,ok,W4379514044,"Van mogen, naar moeten, naar willen: Thuiswerkbeleid, ervaringen en lessen van de FNV voor, tijdens en na corona",2023,1
 10.18174/579406,ok,W4313063033,Effect van verbredingsactiviteiten op het inkomen in de land- en tuinbouw,2022,2
 10.1177/14779714241267739,ok,W4402546995,Do household and childcare task divisions prospectively predict engagement in time-costly continuing education among Dutch working mothers and fathers?,2024,0
@@ -293,7 +293,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.5553/rdw/138064242023044001004,ok,W4384068344,Recht spreken én schrijven: Hoe (on)tevredenheid over de communicatie de acceptatie van de rechterlijke beslissing beïnvloedt,2023,4
 10.5553/jv/016758502025051004006,ok,W7116757421,DJI en de wetenschap: een duurzame verbintenis met wrijving,2025,0
 10.5117/tva2022.3.001.lipp,ok,W4296863896,Benut het talent van alle vrouwen op de Nederlandse arbeidsmarkt,2022,5
-10.1016/j.actpsy.2023.103847,ok,W4318761772,"The General Factor of Personality (GFP) is associated with higher salary, having a leadership position, and working in a social job",2023,9
+10.1016/j.actpsy.2023.103847,ok,W4318761772,"The General Factor of Personality (GFP) is associated with higher salary, having a leadership position, and working in a social job",2023,10
 10.1080/14616696.2023.2275593,ok,W4388551378,Does the prospect of further sovereignty loss fuel Euroscepticism? A population-based survey experiment,2023,1
 10.1007/s10433-024-00826-w,ok,W4403156439,Do middle-aged and older people underreport loneliness? experimental evidence from the Netherlands,2024,12
 10.1017/s0144686x25100135,ok,W4413066799,What do middle-aged and older people consider important dimensions of quality of life in later adulthood? Insights from a vignette experiment in the Netherlands,2025,0
@@ -314,14 +314,14 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1007/s10964-024-02093-5,ok,W4403348844,An Investigation of the Longitudinal Bidirectional Associations Between Interactive Versus Passive Social Media Behaviors and Youth Internalizing Difficulties. A Within-Person Approach,2024,26
 10.5117/tvgn2024.1.011.swie,ok,W4394884153,Homopolitiek in Nederland (1966-2023): De symbolische kracht van wetgeving,2024,0
 10.5117/tet2025.2.005.swan,ok,W4413493870,Het Genneps Dialectwoordenboek en de stand van zaken van de dialectlexicografie in Nederland,2025,0
-10.1016/j.envpol.2023.122540,ok,W4386649903,Changes in neighborhood physical and social environments matter for change in mental health: Longitudinal evidence from Dutch panel data,2023,21
+10.1016/j.envpol.2023.122540,ok,W4386649903,Changes in neighborhood physical and social environments matter for change in mental health: Longitudinal evidence from Dutch panel data,2023,22
 10.1016/j.envres.2024.120481,ok,W4404802450,Longitudinal mental health associations of relocation to supportive versus adverse neighborhood environments in the Netherlands,2024,5
 10.1093/law-mpeccol/e801.013.801,ok,W4404852848,Opposition Party,2024,0
 10.18174/659601,ok,W4402985136,Het gebruik van pluis in de Nederlandse visserij en aanbevelingen voor vervolgstappen om dit gebruik te reduceren,2024,1
 10.18174/670518,ok,W4402642063,Wettelijke Audit BasisregistratieTopografie 2023 : resultaten van de vijfde externe audit op de kwaliteit van de BRT,2024,1
 10.5553/henr/246893352025009001002,ok,W4416913946,Wonen met een beperking – autonomie en participatie centraal bij het recht op wonen volgens het VN-verdrag Handicap,2025,0
 10.5553/pa/259027332024030004013,ok,W4412518008,Niet (alleen) de patiënt centraal!,2024,0
-10.1057/s41269-023-00286-7,ok,W4320040162,Minding the political engagement gap: how discrimination and religion impact Dutch voters with an immigrant background,2023,38
+10.1057/s41269-023-00286-7,ok,W4320040162,Minding the political engagement gap: how discrimination and religion impact Dutch voters with an immigrant background,2023,39
 10.1161/strokeaha.123.042617,ok,W4380870855,Personality and Risk of Incident Stroke in 6 Prospective Studies,2023,33
 10.1093/geronb/gbae051,ok,W4393356213,Personality and Risk of Arthritis in Six Longitudinal Samples,2024,9
 10.1177/19485506231207673,ok,W4388090106,Don’t Drag Me Down: Valence Asymmetry in Well-Being Co-Development in Couples,2023,1
@@ -332,17 +332,17 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1111/manc.12485,ok,W4397023317,"Childcare, work from home and the evolution of mental health in times of COVID‐19: Evidence from the Netherlands",2024,11
 10.1093/esr/jcad072,ok,W4388686339,Populist partner: the influence of partner characteristics on populist radical right voting,2023,6
 10.1111/codi.16993,ok,W4396508128,Dissecting the surgeon's personality: cross‐cultural comparisons in Western Europe,2024,8
-10.1177/10731911221149949,ok,W4319462029,The Predictive Validity of Item Effect Variables in the Satisfaction With Life Scale for Psychological and Physical Health,2023,11
+10.1177/10731911221149949,ok,W4319462029,The Predictive Validity of Item Effect Variables in the Satisfaction With Life Scale for Psychological and Physical Health,2023,12
 10.1016/j.surge.2025.02.003,ok,W4407658359,Surgeon personality diversity across generations and subspecialties,2025,8
 10.38158/kjeus.28.3.2,ok,W4390582113,The impact of the size and the layout of living space on subjective well-being-cases from the UK and South Korea,2023,0
-10.1111/fire.12409,ok,W4401276848,Does time heal all wounds? Psychological responses to trauma and financial risk‐taking,2024,3
+10.1111/fire.12409,ok,W4401276848,Does time heal all wounds? Psychological responses to trauma and financial risk‐taking,2024,4
 10.5040/9781666994629.ch-4,ok,W4410674520,The Relationship between Income Inequality and Economic Growth in Developing Economies,2022,0
 10.1177/15270025251396496,ok,W4416382558,The Well-Being Value of Sport for Loneliness and Depression,2025,1
-10.1080/1369183x.2023.2252993,ok,W4386583325,Who is aging out of place? The role of migrant selectivity in international retirement migration,2023,22
+10.1080/1369183x.2023.2252993,ok,W4386583325,Who is aging out of place? The role of migrant selectivity in international retirement migration,2023,23
 10.5117/tva2024.2.001.sand,ok,W4399530520,Dynamiek op de Nederlandse arbeidsmarkt: De focus op onderbenutting,2024,1
-10.1080/01402382.2024.2336436,ok,W4396921171,Mainstream partisans’ affective response to (non) cooperation with populist radical right parties,2024,13
+10.1080/01402382.2024.2336436,ok,W4396921171,Mainstream partisans’ affective response to (non) cooperation with populist radical right parties,2024,14
 10.1093/esr/jcad041,ok,W4383618950,A distaste for insecurity: job preferences of young people in the transition to adulthood,2023,25
-10.1016/j.alcr.2023.100562,ok,W4385392074,Life-course insecurity among young adults: Evidence for variation by employment status?,2023,24
+10.1016/j.alcr.2023.100562,ok,W4385392074,Life-course insecurity among young adults: Evidence for variation by employment status?,2023,25
 10.1016/j.enpol.2023.113683,ok,W4383163204,Which (co-)ownership types in renewables are associated with the willingness to adopt energy-efficient technologies and energy-conscious behaviour? Data from German households,2023,15
 10.1007/s12480-025-2727-y,ok,W4416991797,"‘Het is heftig om te horen, maar het gaat niet om mij'",2025,0
 10.3389/frsps.2023.1303157,ok,W4389570311,Ideological predictors of anti-science attitudes: exploring the impact of group-based dominance and populism in North America and Western Europe,2023,10
@@ -350,7 +350,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.2139/ssrn.4114659,ok,W4225852888,Can Public Policy Increase Paternity Acknowledgment? Evidence from Earnings-Related Parental Leave,2022,3
 10.5117/mem2024.2.004.rast,ok,W4399285119,"Alleenstaande moeder, dubbele rol: Het verschil in effect van opleidingsniveau tussen alleenstaande moeders en moeders met partner op de depressieve symptomen van het volwassen kind",2024,0
 10.1177/08997640241241323,ok,W4394850020,Why Neighbors Would Help: A Vignette Experiment on Reciprocity in Informal Helping,2024,10
-10.1002/casp.70042,ok,W4406244893,Exploring the Morality of Tax Morale,2025,17
+10.1002/casp.70042,ok,W4406244893,Exploring the Morality of Tax Morale,2025,18
 10.1016/j.foodqual.2023.104914,ok,W4380740454,Social class differences in dietary intake are mediated by the relationship between health and taste: Findings from a cross-sectional and longitudinal study,2023,13
 10.1037/e509082025-001,ok,W4414060234,Dark tetrad personality traits seen in politicians and willingness to vote,2023,0
 10.1017/s1755773923000115,ok,W4365513184,Who benefits from the social democratic march to the middle?,2023,10
@@ -381,14 +381,14 @@ doi,status,openalex_id,title,year,cited_by_count
 10.5553/tvk/1871-41022025021002011,ok,W4412520160,Veilig huis en veilig thuis: Interview met Marieke Ferwerda en Heleen Homan van de NCG,2025,0
 10.1016/j.paid.2024.112578,ok,W4391774896,Stress-related growth in the early stages of the COVID-19 pandemic: Evidence from a panel study,2024,5
 10.1111/ssqu.13477,ok,W4405675356,Intergroup Contact Versus Competitive Threat: Does Immigration Change Immigration Votes? Evidence From Switzerland Using Objective Municipality‐Level Panel Data From 2010 to 2020,2024,0
-10.1111/apps.12510,ok,W4387520231,The permeation of loneliness into the workplace: An examination of robustness and persistence over time,2023,23
+10.1111/apps.12510,ok,W4387520231,The permeation of loneliness into the workplace: An examination of robustness and persistence over time,2023,24
 10.1111/1468-4446.13078,ok,W4390743926,What do stances on immigrants' welfare entitlement mean? Evidence from a correlational class analysis,2024,7
 10.1177/00323217241254711,ok,W4399044959,"How Attitudes on Gender Identity, Sexuality, and Core Populist Radical Right Values Combine in Diverging Ideological Constellations Among Populist Radical Right-Inclined Voters",2024,11
 10.1080/14616696.2023.2272263,ok,W4388483944,Does informing citizens about the non-meritocratic nature of inequality bolster support for a universal basic income? Evidence from a population-based survey experiment,2023,12
 10.2139/ssrn.4965382,ok,W4405234714,Mapping soil parent materials in a previously glaciated landscape: Potential for a machine learning approach for detailed nationwide mapping,2024,5
 10.20955/wp.2022.025,ok,W4296716480,Lifetime Work Hours and the Evolution of the Gender Wage Gap,2022,3
 10.1093/ser/mwad054,ok,W4387327436,"Looking up and down and round and round: a theoretical–empirical, individual-level analysis of income comparisons",2023,3
-10.1007/s11205-025-03564-3,ok,W4409289556,Socialized to (Dis)trust? A Panel Study into the Origins of Dispositional Institutional Trust,2025,23
+10.1007/s11205-025-03564-3,ok,W4409289556,Socialized to (Dis)trust? A Panel Study into the Origins of Dispositional Institutional Trust,2025,25
 10.5553/rdw/138064242024045001004,ok,W4399545995,De juridische emancipatie van slachtoffers van criminaliteit: Een systematische en kritische literatuurstudie van historische verklaringen,2024,0
 10.1016/j.paid.2024.112994,ok,W4404992789,Longitudinal analysis of the relation between changes in human values and social attitudes,2024,7
 10.1177/0034673x231215275,ok,W4388943489,Explanations for Individual Secularization: Exploring the Effects of Life Course Events on Religious Decline in the Netherlands Between 2009 and 2020,2023,7
@@ -403,7 +403,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.31235/osf.io/fdg8t_v4,ok,W4414563662,"Data Donation as a Method to Measure Physical Activity in Older Adults: Cross-Sectional Web Survey Assessing Consent Rates, Donation Success, and Bias",2025,10
 10.1038/s44271-023-00034-9,ok,W4389265860,Respondents with more extreme views show moderation of opinions in multi-year surveys in the USA and the Netherlands,2023,5
 10.29333/ejeph/12781,ok,W4313377720,Differences between self-reports and measurements of weight in a Dutch sample,2023,9
-10.1080/14036096.2022.2149617,ok,W4310223480,A Capability Approach to Evaluating well-being and Equality in Housing: Clear Conceptual Difference but Unclear Practical Difference?,2022,7
+10.1080/14036096.2022.2149617,ok,W4310223480,A Capability Approach to Evaluating well-being and Equality in Housing: Clear Conceptual Difference but Unclear Practical Difference?,2022,9
 10.7759/s44404-025-06652-2,ok,W4415742128,Climate Risk and Retirement Savings,2025,0
 10.5553/tfpp/295044302024002003002,ok,W4408595204,De impact van het werken met zedenplegers: Een studie naar persoonsgerelateerde factoren en de invloed van jaren werkervaring en veerkracht op secundaire traumatische stress,2024,0
 10.1111/caje.70008,ok,W4410110281,“The risks cannot be compensated”: The willingness to donate DNA for science and its relationship with economic preferences,2025,2
@@ -416,8 +416,8 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1016/j.ssmph.2024.101685,ok,W4399069073,The association between parenthood and health: A comparison of people in same-sex and different-sex relationships,2024,10
 10.1093/esr/jcae041,ok,W4404201637,How the educational level of confidants impacts our political attitudes?,2024,6
 10.1002/jcpy.1350,ok,W4362532221,Materialism and life satisfaction relations between and within people over time: Results of a three‐wave longitudinal study,2023,29
-10.1080/01402382.2021.2017612,ok,W4210264635,Political participation profiles,2022,51
-10.1111/padr.12620,ok,W4393077765,Societal Pessimism and the Transition to Parenthood: A Future Too Bleak to Have Children?,2024,71
+10.1080/01402382.2021.2017612,ok,W4210264635,Political participation profiles,2022,52
+10.1111/padr.12620,ok,W4393077765,Societal Pessimism and the Transition to Parenthood: A Future Too Bleak to Have Children?,2024,73
 10.5117/go2023.2.002.huls,ok,W4380372255,Self-efficacy en netwerkgedrag onder werkzoekenden: De rol van werkloosheidsstigma en het zoeken van hulpbronnen en uitdagingen,2023,0
 10.1016/j.electstud.2024.102868,ok,W4403284495,"The populist impulse: Cognitive reflection, populist attitudes and candidate preferences",2024,8
 10.1016/j.jeconom.2022.01.004,ok,W4213309448,Identification of unobserved distribution factors and preferences in the collective household model,2022,10
@@ -427,14 +427,14 @@ doi,status,openalex_id,title,year,cited_by_count
 10.28937/978-3-7873-3734-7,ok,W4318069238,Vorlesungen über die Philosophie der Kunst. Anhang. Editorischer Bericht und Anmerkungen,2023,0
 10.24078/onco.1970.1.27651,ok,W4392727435,"‘Zorg voor balans tussen werk, thuis en jezelf’",2024,0
 10.1080/01402382.2022.2087395,ok,W4283725938,"Does affective polarisation increase turnout? Evidence from Germany, The Netherlands and Spain",2022,130
-10.17549/gbfr.2022.27.5.115,ok,W4308880868,Does stock influencer on social media and financial well-being affect the stock market participation of the young generations during the Covid-19 pandemic?,2022,32
+10.17549/gbfr.2022.27.5.115,ok,W4308880868,Does stock influencer on social media and financial well-being affect the stock market participation of the young generations during the Covid-19 pandemic?,2022,33
 10.1080/09585192.2024.2429125,ok,W4404494246,"Fueling creativity: HR practices, work engagement, personality, and autonomy",2024,58
-10.1108/cdi-11-2023-0393,ok,W4401914985,“Follow the leader”: how inclusive leaders inspire followers to perform well through strengths use,2024,26
+10.1108/cdi-11-2023-0393,ok,W4401914985,“Follow the leader”: how inclusive leaders inspire followers to perform well through strengths use,2024,27
 10.1177/08902070231213805,ok,W4389051057,The factor structure of Big Five personality trait measures at the between- and within-person levels,2023,22
 10.5117/thg2024.4.006.groe,ok,W4404567297,Heeft Zuidoost-Utrecht er wel of geen tabak van? Een onderzoek naar de invloed van eeuwenlange tabaksteelt op het landschap van de Zuidoostelijke Utrechtse Heuvelrug,2024,0
 10.1016/j.alcr.2025.100671,ok,W4408733126,Gendered life-course trajectories of childcare and informal care in the Netherlands,2025,10
 10.1080/21582041.2022.2155867,ok,W4312219906,Does the COVID-pandemic affect the educational and financial inequality in weekly sport participation in the Netherlands?,2022,9
-10.1111/aphw.70027,ok,W4409436923,"Physical activity, health, and life satisfaction: Four panel studies demonstrate reciprocal effects",2025,14
+10.1111/aphw.70027,ok,W4409436923,"Physical activity, health, and life satisfaction: Four panel studies demonstrate reciprocal effects",2025,15
 10.4054/demres.2025.52.24,ok,W4409656743,"Examining the relationships between education, coresidential unions, and the fertility gap by simulating the reproductive life courses of Dutch women",2025,5
 10.21511/ee.16(1).2025.09,ok,W4409295235,Sustainable economic goals based on determinants of resource productivity in the Netherlands and Hungary,2025,12
 10.5553/bw/016571942024078004006,ok,W4404732124,Gluren bij de buren: hoe waarderen Nederlandse en Vlaamse gemeenteraadsleden diverse vormen van burgerparticipatie?,2024,0
@@ -448,14 +448,14 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1016/j.irfa.2023.102673,ok,W4366524897,Basic debt literacy and debt behavior,2023,37
 10.1177/00377686241260197,ok,W4399867212,What can women in classical sociology teach us about contemporary sociology of religion?,2024,2
 10.1093/oep/gpaf015,ok,W4410266278,"You’ll never walk alone: unemployment, social networks and leisure activities",2025,4
-10.3386/w34231,ok,W4414192471,Happier at Work? The Impact of Working at an Employee-Owned Firm and Working from Home on Job Satisfaction,2025,1
+10.3386/w34231,ok,W4414192471,Happier at Work? The Impact of Working at an Employee-Owned Firm and Working from Home on Job Satisfaction,2025,2
 10.2139/ssrn.5051180,ok,W4405360579,A machine learning ensemble approach to predict financial markets manipulation,2024,4
 10.1080/14616696.2023.2271982,ok,W4388126133,Subjective financial insecurity and support for European unification,2023,3
 10.1177/13684302241248001,ok,W4399435329,Effects of refugee settlement on citizens: A prospective longitudinal study of associations between perceived intergroup threat and mental health,2024,4
 10.29152/koiks.2023.54.4.613,ok,W4389744423,Relationship between Investment Experience and Welfare Attitudes in Korean Society: Focusing on the Insufficiency of Labor Income and the Importance of Investment Income,2023,0
 10.1007/s12440-023-00197-1,ok,W4376601686,"Relatie tot zichzelf, de baby, anderen en het systeem: een narratieve analyse van de overgang naar het ouderschap voor jonge moeders in pleegzorg",2023,0
 10.1037/t90357-000,ok,W4388628736,Dispositional Greed Scale--Spanish Version,2023,0
-10.21203/rs.3.rs-5982161/v1,ok,W4410419466,"Global burden of mental disorders in 204 countries and territories, 1990–2021: results from the global burden of disease study 2021",2025,380
+10.21203/rs.3.rs-5982161/v1,ok,W4410419466,"Global burden of mental disorders in 204 countries and territories, 1990–2021: results from the global burden of disease study 2021",2025,383
 10.1111/spsr.12561,ok,W4361214754,Political support through representation by the government. Evidence from Dutch panel data,2023,11
 10.1177/19485506231169811,ok,W4372342939,No Evidence for Transactional Effects Between Religiosity and Self-Esteem in a Secular Country,2023,6
 10.5553/ab/0165-13312022102004006,ok,W4229373410,Mediators weten elkaar nog niet te vinden,2022,0
@@ -488,7 +488,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.2307/jj.2354066.3,ok,W4375953328,FOREWORD: Helping Yourself Help Others,2023,0
 10.14361/9783839421772-012,ok,W4416395227,„Dissonantes Kulturerbe im Spiegel der Kunst“: Bericht zur Gastdozentur am Frankreichzentrum der Universität des Saarlandes mit Anbindung ans Institut für Kunstgeschichte,2025,0
 10.4324/9781003324638-21,ok,W4384694060,"Self-consciousness, objectivity and practical knowledge",2023,0
-10.1332/policypress/9781529221350.003.0010,ok,W4391119593,Financial Evaluation and the Future of Insurance Society,2023,0
+10.1332/policypress/9781529221350.003.0010,ok,W4362605605,Financial Evaluation and the Future of Insurance Society,2023,0
 10.4324/9781003401261-20,ok,W4392380464,Social Connections in Later Life,2024,0
 10.51202/9783181024102-21,ok,W4376460913,Transformation im Kontext von elektrifizierten Antrieben – Eine strategische Mehrebenenanalyse,2023,0
 10.1145/3555009.3555017,ok,W4293791424,What can we learn from recommendations of early-career engineers? Assessing computing and software engineering education using a career monitoring survey,2022,11
@@ -501,7 +501,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.64076/iedc251119.11,ok,W4416733421,Parenthood. Child–parent relationships,2025,0
 10.1257/mic.20200220,ok,W3005758803,Togetherness in the Household,2023,45
 10.52734/rpcv9443,ok,W4413141952,Missed opportunities to improve mental health care,2025,0
-10.1111/hex.13954,ok,W4390915810,Perceived weight stigma in healthcare settings among adults living with obesity: A cross‐sectional investigation of the relationship with patient characteristics and person‐centred care,2024,44
+10.1111/hex.13954,ok,W4390915810,Perceived weight stigma in healthcare settings among adults living with obesity: A cross‐sectional investigation of the relationship with patient characteristics and person‐centred care,2024,45
 10.1093/intqhc/mzae078,ok,W4401452203,The relationship between person-centred care and well-being and satisfaction with care of patients living with obesity,2024,12
 10.1111/ecca.12448,ok,W4307714816,Parental Childcare with Process Benefits,2022,4
 10.26481/umarof.2024010,ok,W3122710425,Schoolverlaters tussen onderwijs en arbeidsmarkt 2023,2024,2
@@ -525,14 +525,14 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1093/imammb/dqad009,ok,W4390531621,A Model of Individual BMI Trajectories,2024,4
 10.1007/s00181-023-02445-3,ok,W3123371576,Language proficiency of migrants: the relation with job satisfaction and skill matching,2023,49
 10.1111/jopy.12881,ok,W4386407287,Psychological change before and after religious conversion and deconversion,2023,33
-10.1177/09567976231185129,ok,W4386910334,Self-Esteem and Income Over Time,2023,29
+10.1177/09567976231185129,ok,W4386910334,Self-Esteem and Income Over Time,2023,31
 10.1007/s10902-023-00663-1,ok,W3128834838,Informal Caregivers and Life Satisfaction: Empirical Evidence from the Netherlands,2023,5
 10.31235/osf.io/wcktu,ok,W4383198571,Does inequality erode political trust?,2023,22
 10.5117/tvg2024.2.005.bek,ok,W4400559105,"Sociale ongelijkheid in een hoogmobiele wereld: Een post-covid, historisch perspectief op alledaagse mobiliteit",2024,0
 10.2139/ssrn.5194798,ok,W4408866832,Inequality Along the European Green Transition,2025,12
 10.1093/geroni/igaf122.1343,ok,W7118063564,The Employment Consequences of Disability After Age 50: Do Working Conditions Matter?,2025,0
 10.1111/add.16293,ok,W4384664941,Association between job satisfaction and current smoking and change in smoking behavior: a 16‐year longitudinal study in South Korea,2023,9
-10.1016/j.tele.2023.101954,ok,W4320913750,The public perceptions of algorithmic decision-making systems: Results from a large-scale survey,2023,104
+10.1016/j.tele.2023.101954,ok,W4320913750,The public perceptions of algorithmic decision-making systems: Results from a large-scale survey,2023,105
 10.2139/ssrn.4872886,ok,W7218136024,Are Gender Role Beliefs Entrenched? Empirical Evidence From the Netherlands During COVID-19,2024,0
 10.1111/pops.12904,ok,W4381511344,"How Prominent Cases of Sexual Harassment Influence Public Opinion Across Countries: The Cases of Cosby, Trump, and Weinstein",2023,3
 10.1093/humrep/deae108.823,ok,W4400308480,Demographic and family-based predictors of Dutch societal attitudes towards surrogacy,2024,1
@@ -541,12 +541,12 @@ doi,status,openalex_id,title,year,cited_by_count
 10.21125/edulearn.2024.1739,ok,W4400785899,RELATIONSHIPS BETWEEN PERSONALITY TRAITS OF UNIVERSITY STUDENTS AND SELF-ESTEEM,2024,0
 10.1080/13504851.2025.2610417,ok,W7117488997,Financial well-being and mental health: a reciprocal relationship?,2025,0
 10.1007/978-3-032-07005-0_4,ok,W4417187934,Ethical Implications in Building Longitudinal Data Infrastructures,2025,3
-10.1086/739081,ok,W4415051760,Work Meaning and the Flexibility Puzzle,2025,12
+10.1086/739081,ok,W4415051760,Work Meaning and the Flexibility Puzzle,2025,13
 10.2196/69799,ok,W4414563662,"Data Donation as a Method to Measure Physical Activity in Older Adults: Cross-Sectional Web Survey Assessing Consent Rates, Donation Success, and Bias",2025,10
 10.1037/pspp0000573,ok,W4414341152,Changes in psychological well-being across the transition to motherhood: Combining longitudinal and experience sampling methods.,2026,6
 10.1017/gov.2025.10,ok,W4412777020,Losers’ Dissent: How Election Results Shape Populists’ Satisfaction with Democracy,2025,5
 10.1080/13229400.2025.2526468,ok,W4412678920,The gendered division of housework in times of Covid-19: the role of essential worker status and work location,2025,0
-10.1787/678055dd-en,ok,W4389496224,Pensions at a Glance 2023: OECD and G20 Indicators,2023,682
+10.1787/678055dd-en,ok,W4389496224,Pensions at a Glance 2023: OECD and G20 Indicators,2023,687
 10.1177/0143831X251345707,ok,W4411441860,The political lessons of precarious work: How profiles of perceived income inadequacy and job insecurity relate to union membership and political trust,2025,6
 10.48550/arXiv.2505.11633,ok,W4417299781,Chatting with Papers: A Hybrid Approach Using LLMs and Knowledge Graphs,2025,5
 10.48550/arXiv.2504.05976,ok,W4411116625,A Knowledge Base for Arts and Inclusion - The Dataverse Data Archival Platform as a Knowledge Base Management System Enabling Multimodal Accessibility,2025,5
@@ -557,7 +557,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.26481/dis.20261030ck,ok,W7222268574,Analytical mass spectrometry-based approaches for biofilm-associated infections and orthopaedic applications,2026,0
 10.26481/dis.20261026ks,ok,W7221902554,Interfacing with 3D heritage: sustainable three-dimensional scholarship and research interfaces,2026,0
 10.1515/bfp-2026-0030,ok,W7211912215,Lost in Research Infrastructures – Reflections on European Research Infrastructures in the Humanities,2026,0
-10.48550/arXiv.2608.10946,ok,W7202286414,MARS: A framework for modelling register-based social networks,2026,4
+10.48550/arXiv.2608.10946,ok,W7202286414,MARS: A framework for modelling register-based social networks,2026,3
 10.5334/johd.571,ok,W7165578796,"Dataset Context(ualisation) in Documentation: Best Practices, Recommendations and Open Questions",2026,0
 10.48550/arXiv.2605.28481,ok,W7163875897,"Co‑creation of AI technology, empowering curators of cultural heritage information and guarding research commons",2026,2
 10.5281/zenodo.15528339,ok,W6931157624,SSHOC-NL Socio-Economic History Community FAIR Implementation Report,2025,1
@@ -579,7 +579,7 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1553/p-fzmf-d932,ok,W7164198974,Quantifying the postponement in the age at first attempt to conceive and its consequences,2026,0
 10.1017/thg.2026.10070,ok,W7162104065,Record Linkage as a Tool for Expanding Research Opportunities: Insights from the Netherlands Twin Register and National Health and Population Data in the Netherlands,2026,0
 10.31235/osf.io/zydm5_v1,ok,W7157883231,Assessing the Quality of Linked Data,2026,0
-10.48550/arXiv.2604.09638,ok,W7154354734,A Methodological Guide on Using Large Language Models for Reproducible Text Annotation in the Social Sciences and Humanities with Python and R,2026,2
+10.48550/arXiv.2604.09638,ok,W7154354734,Reproducible text annotation with large language models in the social sciences and humanities,2026,2
 10.1177/14651165261424664,ok,W7135075678,Filtering out Euroskepticism: Media influence and interpersonal communication in an agent-based model of Brexit opinion dynamics,2026,0
 10.1016/j.rssm.2026.101138,ok,W7130819081,The role of network isolation on language proficiency of children of migrants,2026,3
 10.1007/s11577-026-01050-3,ok,W7130509332,Causal Inferences from Digital Behavioral Data: Methodological Implications,2026,9
@@ -609,10 +609,10 @@ doi,status,openalex_id,title,year,cited_by_count
 10.23889/ijpds.v11i5.3650,ok,W7167516823,Reproducibility and robustness of research conducted with administrative data: lessons learnt from the CBS Replication Games,2026,0
 10.23889/ijpds.v11i5.3581,ok,W7167496132,ODISSEI: the Dutch National Infrastructure for Social Science,2026,0
 10.1177/19485506251414824,ok,W7128478160,Socioeconomic and Immigration Disparities in Ostracism: A Study of Statistical Outliers,2026,1
-10.1080/13501763.2025.2596122,ok,W4416895918,A sentence-based approach to measuring EU regulatory activity,2025,1
+10.1080/13501763.2025.2596122,ok,W4416895918,A sentence-based approach to measuring EU regulatory activity,2025,2
 10.48550/arXiv.2509.22136,ok,W4416830752,"Persistent Gaps, Partial Gains: A Population-Level Study of COVID-19 Learning Inequalities in the Netherlands",2025,2
 10.3368/jhr.0424-13521R2,ok,W4414143052,Exposure to Natives and Cultural Assimilation,2025,2
-10.48550/arXiv.2508.21236,ok,W4417408837,Population-scale network embeddings expose educational divides in network structure related to right-wing populist voting,2026,2
+10.48550/arXiv.2508.21236,ok,W4417408837,Population-scale network embeddings expose educational divides in network structure related to right-wing populist voting,2026,3
 10.1177/05390184241297742,ok,W4404859489,The potential of benchmark challenges in the social sciences,2024,7
 10.1038/s41598-024-82646-7,ok,W4405855339,Assessing COVID-19 transmission through school and family networks using population-level registry data from the Netherlands,2024,12
 10.48550/arXiv.2411.12451,ok,W4404573906,Empirical Privacy Evaluations of Generative and Predictive Machine Learning Models -- A review and challenges for practice,2024,2
@@ -634,11 +634,11 @@ doi,status,openalex_id,title,year,cited_by_count
 10.5281/zenodo.14622246,ok,W6893337331,ODISSEI and Semantic search with multilingually in data repositories,2024,1
 10.5281/zenodo.11044890,ok,W6892630944,Memo The ODISSEI Portal & The DANS Data Station Social Sciences and Humanities,2024,0
 10.1016/j.ecoinf.2026.103983,ok,W7202044618,A FAIR-compliant metadata template for ecosystem digital twins,2026,1
-10.3233/SSW240006,ok,W4402810096,Zero-Shot Topic Classification of Column Headers: Leveraging LLMs for Metadata Enrichment,2024,22
+10.3233/SSW240006,ok,W4402810096,Zero-Shot Topic Classification of Column Headers: Leveraging LLMs for Metadata Enrichment,2024,23
 10.1016/j.ssresearch.2024.103005,ok,W4393332986,Occupations and careers within organizations: Do organizations facilitate unequal wage growth?,2024,4
 10.1145/3587259.3627559,ok,W4389109157,Advancing data sharing and reusability for restricted access data on the Web: introducing the DataSet-Variable Ontology,2023,5
 10.5281/zenodo.6778444,ok,W6931294115,Transparent FAIRification of Restricted Access Data - ISWS 2022 Poster,2022,0
-10.7717/peerj-cs.1038,ok,W4285987923,Aligning restricted access data with FAIR: a systematic review,2022,31
+10.7717/peerj-cs.1038,ok,W4285987923,Aligning restricted access data with FAIR: a systematic review,2022,32
 10.5281/zenodo.4302096,ok,W3128066117,The ODISSEI Portal: Linking Survey and Administrative Data,2020,4
 10.48550/arxiv.2103.14679,ok,W3148076575,Secure Platform for Processing Sensitive Data on Shared HPC Systems,2021,16
 10.59490/abe.2020.15.5194,ok,W4388490753,Multiscale spatial contexts and neighbourhood effects,2020,7
@@ -649,51 +649,51 @@ doi,status,openalex_id,title,year,cited_by_count
 10.31219/osf.io/4am7e,ok,W4393151804,The Design of Welfare: Unraveling Taxpayers' Preferences,2024,4
 10.31235/osf.io/45hxg_v1,ok,W7214241075,The Unequal Toll of Loneliness on Electoral Participation: Longitudinal Evidence from The Netherlands,2026,0
 10.31234/osf.io/epx5m,ok,W4404083726,Individual Differences in Event-Related Personality Changes: A Systematic Review and Coordinated Data Analysis,2024,10
-10.1177/01461672221140355,ok,W4313226591,Greed: What Is It Good for?,2022,38
+10.1177/01461672221140355,ok,W4313226591,Greed: What Is It Good for?,2022,39
 10.6102/ZIS325_EXZ,ok,W6959016827,The Survey Attitude Scale,2022,2
-10.2478/jos-2020-0025,ok,W3046330016,Survey Nonresponse Trends and Fieldwork Effort in the 21st Century: Results of an International Study across Countries and Surveys,2020,181
+10.2478/jos-2020-0025,ok,W3046330016,Survey Nonresponse Trends and Fieldwork Effort in the 21st Century: Results of an International Study across Countries and Surveys,2020,182
 10.1007/978-3-030-47256-6_2,ok,W3093640439,Towards Survey Response Rate Theories That No Longer Pass Each Other Like Strangers in the Night,2020,54
 10.2478/jos-2020-0024,ok,W4229599487,Preface,2020,4
 10.1186/s42409-019-0012-x,ok,W2992359154,"Development of an international survey attitude scale: measurement equivalence, reliability, and predictive validity",2019,90
 10.1093/ijpor/edn006,ok,W2080424765,Measuring Public Opinions About Surveys,2008,72
 10.13140/RG.2.2.16658.73929/1,ok,W6922586326,Validating the Survey Attitude Scale (SAS): Are Measurements Comparable Among Different Samples of Highly Qualified from German Higher Education?,2022,0
 10.31234/osf.io/8dq4x,ok,W3034949221,Intuitive Thinking is Associated with Stronger Belief in Physiognomy and Confidence in the Accuracy of Facial Impressions,2025,15
-10.31235/osf.io/hf32q,ok,W3021418304,Inequality in homeschooling during the Corona crisis in the Netherlands. First results from the LISS Panel.,2020,291
+10.31235/osf.io/hf32q,ok,W3021418304,Inequality in homeschooling during the Corona crisis in the Netherlands. First results from the LISS Panel.,2020,292
 10.1111/jopy.70084,ok,W4415252889,Identifying Robust Longitudinal Transactions Between Loneliness and the Big Five Personality Traits,2026,1
 10.31234/osf.io/qwm8t_v1,ok,W4417528318,Emotional and Cognitive Empathy as Predictors of the Levels and Changes in Well-being and Health,2025,0
 10.1007/s11205-026-03825-9,ok,W7139978580,"A Gendered Aftermath? Medium-Term Implications of COVID-19 for Affective Well-Being Among Mothers and Fathers in Finland, Germany, Italy, and the Netherlands",2026,2
 10.1080/13501763.2025.2611890,ok,W7128521777,Bias perceptions and trust in public service institutions,2026,2
 10.1111/1468-4446.70020,ok,W4413030300,The Strength of Weak Ties? Understanding Educational Differences in Parents' Childcare Benefit Knowledge by Applying a Social Capital Approach,2025,1
-10.1332/23978821Y2023D000000021,ok,W4390317111,"Informal care trajectories: developments in care demands, intensity and complexity over the course of care episodes",2023,6
+10.1332/23978821Y2023D000000021,ok,W4390317111,"Informal care trajectories: developments in care demands, intensity and complexity over the course of care episodes",2023,7
 10.1080/14616696.2023.2207108,ok,W4382763101,Strategies of informal caregivers to adapt paid work,2023,32
 10.1007/s12144-021-02467-z,ok,W3216800833,Further tests of the scarcity and luxury hypotheses in dispositional greed: Evidence from two large-scale Dutch and American samples,2021,14
-10.1177/09589287221080411,ok,W4220976477,Unequal but balanced: Highly educated mothers’ perceptions of work–life balance during the COVID-19 lockdown in Finland and the Netherlands,2022,41
-10.1371/journal.pone.0242249,ok,W3108244190,"‘Intelligent’ lockdown, intelligent effects? Results from a survey on gender (in)equality in paid work, the division of childcare and household work, and quality of life among parents in the Netherlands during the Covid-19 lockdown",2020,287
-10.1016/j.jval.2021.09.004,ok,W3206074437,Do People Favor Artificial Intelligence Over Physicians? A Survey Among the General Population and Their View on Artificial Intelligence in Medicine,2021,147
-10.1002/jts5.78,ok,W3163791243,Longing for the “good old days” of our country: National nostalgia as a new master‐frame of populist radical right parties,2021,103
-10.1111/bjso.12567,ok,W4291124612,Collective nostalgia: Triggers and consequences for collective action intentions,2022,76
+10.1177/09589287221080411,ok,W4220976477,Unequal but balanced: Highly educated mothers’ perceptions of work–life balance during the COVID-19 lockdown in Finland and the Netherlands,2022,42
+10.1371/journal.pone.0242249,ok,W3108244190,"‘Intelligent’ lockdown, intelligent effects? Results from a survey on gender (in)equality in paid work, the division of childcare and household work, and quality of life among parents in the Netherlands during the Covid-19 lockdown",2020,289
+10.1016/j.jval.2021.09.004,ok,W3206074437,Do People Favor Artificial Intelligence Over Physicians? A Survey Among the General Population and Their View on Artificial Intelligence in Medicine,2021,148
+10.1002/jts5.78,ok,W3163791243,Longing for the “good old days” of our country: National nostalgia as a new master‐frame of populist radical right parties,2021,104
+10.1111/bjso.12567,ok,W4291124612,Collective nostalgia: Triggers and consequences for collective action intentions,2022,77
 10.1007/s10433-022-00713-2,ok,W4283270538,Testing the informal care model: intrapersonal change in care provision intensity during the first lockdown of the COVID-19 pandemic,2022,17
 10.1016/j.jacr.2020.09.042,ok,W3093064335,Artificial Intelligence in Screening Mammography: A Population Survey of Women’s Preferences,2020,110
-10.1016/j.joep.2021.102459,ok,W3209217291,The prospective associations between financial scarcity and financial avoidance,2021,74
+10.1016/j.joep.2021.102459,ok,W3209217291,The prospective associations between financial scarcity and financial avoidance,2021,75
 10.5117/MEM2021.3.003.ANDR,ok,W3199375143,De invloed van de coronacrisis op de relatieve verdeling van zorg door moeders en vaders: Een longitudinaal perspectief,2021,9
 10.1007/s12498-021-1360-z,ok,W3141180909,"Coronacrisis zorgt voor toegenomen werkdruk ouders, vooral bij moeders",2021,0
-10.1111/gwao.12725,ok,W3176379498,Are the gender gaps in informal caregiving intensity and burden closing due to the COVID‐19 pandemic? Evidence from the Netherlands,2021,35
+10.1111/gwao.12725,ok,W3176379498,Are the gender gaps in informal caregiving intensity and burden closing due to the COVID‐19 pandemic? Evidence from the Netherlands,2021,36
 10.1177/00323217211049299,ok,W3203740134,Are Populists Politically Intolerant? Citizens’ Populist Attitudes and Tolerance of Various Political Antagonists,2021,41
 10.3990/1.9789036552196,ok,W3184939744,Bij- en omscholing en automatisering in Nederland: kansen en beperkingen,2021,3
 10.14765/zzf.dok-2297,ok,W3185791708,Nostalgia and Populism. An Empirical Psychological Perspective,2021,7
 10.1007/s40865-026-00334-8,ok,W7249611463,"Changes in the Age-Crime Curve: A Multicohort Study of Participation, Frequency, and Conviction Groups",2026,0
 10.2139/ssrn.3818641,ok,W3194405484,Cities and tasks,2021,48
 10.15195/v10.a14,ok,W4382195745,"Money, Birth, Gender: Explaining Unequal Earnings Trajectories following Parenthood",2023,22
-10.1257/app.20230438,ok,W4411672007,Tax Incentives for Migrants with Mid-level Earnings: Evidence from the Netherlands,2025,11
-10.2139/ssrn.4232711,ok,W4411672007,Tax Incentives for Migrants with Mid-level Earnings: Evidence from the Netherlands,2025,11
-10.1007/s00148-024-01029-4,ok,W4398269967,"Less for more? Cuts to child benefits, family adjustments, and long-run child outcomes in larger families",2024,5
+10.1257/app.20230438,ok,W4411672007,Tax Incentives for Migrants with Mid-level Earnings: Evidence from the Netherlands,2025,12
+10.2139/ssrn.4232711,ok,W4411672007,Tax Incentives for Migrants with Mid-level Earnings: Evidence from the Netherlands,2025,12
+10.1007/s00148-024-01029-4,ok,W4398269967,"Less for more? Cuts to child benefits, family adjustments, and long-run child outcomes in larger families",2024,6
 10.2139/ssrn.4765030,ok,W4393033163,How does Life Expectancy Affect Wealth Accumulation and Labor Supply? Evidence from Genetic Testing,2024,2
-10.2139/ssrn.3767265,ok,W4399433282,Eco-innovation and (green) employment: A task-based approach to measuring the composition of work in firms,2024,84
-10.1016/j.jhealeco.2023.102831,ok,W3186294589,Does informal care delay nursing home entry? Evidence from Dutch linked survey and administrative data,2023,17
+10.2139/ssrn.3767265,ok,W4399433282,Eco-innovation and (green) employment: A task-based approach to measuring the composition of work in firms,2024,85
+10.1016/j.jhealeco.2023.102831,ok,W3186294589,Does informal care delay nursing home entry? Evidence from Dutch linked survey and administrative data,2023,18
 10.1016/j.jue.2021.103386,ok,W3194405484,Cities and tasks,2021,48
 10.67929/ecgi-fin-796-2021,ok,W3123251556,Corporate Financial Frictions and Employee Mental Health,2023,15
 10.2139/ssrn.3735777,ok,W3123251556,Corporate Financial Frictions and Employee Mental Health,2023,15
-10.1101/2023.01.26.23285029,ok,W4387497095,EVALUATING THE CAUSAL RELATIONSHIP BETWEEN EDUCATIONAL ATTAINMENT AND MENTAL HEALTH,2023,53
+10.1101/2023.01.26.23285029,ok,W4387497095,EVALUATING THE CAUSAL RELATIONSHIP BETWEEN EDUCATIONAL ATTAINMENT AND MENTAL HEALTH,2023,54
 10.1101/2020.09.15.296236,ok,W4292836782,Estimating effects of parents’ cognitive and non-cognitive skills on offspring education using polygenic scores,2022,110
 10.1017/S0022109023000595,ok,W3123251556,Corporate Financial Frictions and Employee Mental Health,2023,15
 10.2139/ssrn.3772659,ok,W3123251556,Corporate Financial Frictions and Employee Mental Health,2023,15
@@ -701,13 +701,13 @@ doi,status,openalex_id,title,year,cited_by_count
 10.48550/arXiv.2603.29059,ok,W7155643541,Embeddings of Nation-Level Social Networks,2026,0
 10.1177/08959048241309345,ok,W4407927564,Implementation Barriers and Program Effectiveness: A Quasi-Experimental Study on an Extended School Week,2025,2
 10.5463/thesis.847,ok,W4405356577,"Genetics, Human Capital Formation and the Intergenerational Transmission of Socioeconomic Status",2024,1
-10.1038/s44220-024-00245-x,ok,W4387497095,EVALUATING THE CAUSAL RELATIONSHIP BETWEEN EDUCATIONAL ATTAINMENT AND MENTAL HEALTH,2023,53
+10.1038/s44220-024-00245-x,ok,W4387497095,EVALUATING THE CAUSAL RELATIONSHIP BETWEEN EDUCATIONAL ATTAINMENT AND MENTAL HEALTH,2023,54
 10.1177/00031224241252079,ok,W4398208176,Doing Genders: Partner’s Gender and Labor Market Behavior,2024,22
 10.3390/ijerph21060767,ok,W4399672946,Does School Health Promotion Have Additional Value for Educational Performance? A Repeated Cross-Sectional Multilevel Study,2024,2
 10.1038/s41539-024-00225-x,ok,W4392363819,Gene-environment interaction analysis of school quality and educational inequality,2024,13
 10.1016/j.scitotenv.2022.155276,ok,W4223985155,"Daily space-time activities, multiple environmental exposures, and anxiety symptoms: A cross-sectional mobile phone-based sensing study",2022,45
 10.1186/s12889-023-16123-7,ok,W4383217068,School health promotion and the consumption of water and sugar-sweetened beverages in secondary schools: a cross-sectional multilevel study,2023,8
-10.1016/j.lanepe.2023.100749,ok,W4387589418,Diversity in the pathway from medical student to specialist in the Netherlands: a retrospective cohort study,2023,31
+10.1016/j.lanepe.2023.100749,ok,W4387589418,Diversity in the pathway from medical student to specialist in the Netherlands: a retrospective cohort study,2023,32
 10.1371/journal.pone.0292805,ok,W4387612040,Inequality of opportunity in selection procedures limits diversity in higher education: An intersectional study of Dutch selective higher education programs,2023,33
 10.1111/fare.12922,ok,W4382022199,Financial contributions to stepchildren: The role of gender and postdivorce family structure,2023,8
 10.26116/MW8B-NA04,ok,W6889785157,On the Behavioral Effects of Tax Policy,2023,1
@@ -727,5 +727,5 @@ doi,status,openalex_id,title,year,cited_by_count
 10.1016/j.scitotenv.2022.157329,ok,W4285400580,Living near coasts is associated with higher suicide rates among females but not males: A register-based linkage study in the Netherlands,2022,21
 10.1016/j.scitotenv.2020.140914,ok,W3043441880,"Outdoor light at night, air pollution and depressive symptoms: A cross-sectional study in the Netherlands",2020,114
 10.1016/j.healthplace.2021.102543,ok,W3135763198,Longitudinal exposure assessments of neighbourhood effects in health research: What can be learned from people's residential histories?,2021,22
-10.1016/j.jebo.2022.08.028,ok,W4295872822,Estimating the health value added by nursing homes,2022,15
+10.1016/j.jebo.2022.08.028,ok,W4295872822,Estimating the health value added by nursing homes,2022,16
 10.1177/17461979221084109,ok,W4294605519,Are schools’ qualification and civic outcomes related? The role of schools’ student composition and tracking,2022,9
